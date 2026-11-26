@@ -1,0 +1,45 @@
+# 准星右下方，使用 Xerr 现有 pixel 字体，不依赖 Quest。
+# 负 Y 向下；坐标变更后需要重新生成并分发资源包。
+defaults:
+  font: 'pixel'
+genlite_machine:
+  line0:
+    anchor:
+      x: 50
+      y: 50
+    x: 12
+    y: -20
+    layer: 30
+    value: '{{ get line0 }}'
+  line1:
+    anchor:
+      x: 50
+      y: 50
+    x: 12
+    y: -32
+    layer: 30
+    value: '{{ get line1 }}'
+  line2:
+    anchor:
+      x: 50
+      y: 50
+    x: 12
+    y: -44
+    layer: 30
+    value: '{{ get line2 }}'
+  line3:
+    anchor:
+      x: 50
+      y: 50
+    x: 12
+    y: -56
+    layer: 30
+    value: '{{ get line3 }}'
+  line4:
+    anchor:
+      x: 50
+      y: 50
+    x: 12
+    y: -68
+    layer: 30
+    value: '{{ get line4 }}'

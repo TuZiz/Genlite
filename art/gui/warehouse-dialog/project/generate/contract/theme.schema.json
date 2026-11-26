@@ -1,0 +1,310 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "defaults",
+    "palette",
+    "controls",
+    "hide-dialog-warning",
+    "hide-canvas-focus-outline",
+    "hide-native-focus-outline"
+  ],
+  "properties": {
+    "defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "font",
+        "font-size"
+      ],
+      "properties": {
+        "font": {
+          "type": "string",
+          "minLength": 1
+        },
+        "font-size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        }
+      }
+    },
+    "styles": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {
+          "font": {
+            "type": "string",
+            "minLength": 1
+          },
+          "font-size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 128
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4095
+          }
+        }
+      }
+    },
+    "oversample": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 8,
+      "default": 1
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+          "minLength": 7,
+          "maxLength": 7
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "close",
+        "form-error"
+      ],
+      "properties": {
+        "close": {
+          "$ref": "#/$defs/text"
+        },
+        "form-error": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "hide-dialog-warning": {
+      "type": "boolean"
+    },
+    "hide-canvas-focus-outline": {
+      "type": "boolean"
+    },
+    "hide-native-focus-outline": {
+      "type": "boolean"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "text": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format"
+          ],
+          "properties": {
+            "format": {
+              "type": "string",
+              "const": "literal"
+            },
+            "value": {
+              "type": "string"
+            },
+            "font": {
+              "type": "string"
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "bold": {
+              "type": "boolean",
+              "default": false
+            },
+            "italic": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset-y": {
+              "type": "integer",
+              "minimum": -8,
+              "maximum": 8,
+              "default": 0
+            },
+            "hover": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format",
+            "value"
+          ],
+          "properties": {
+            "format": {
+              "type": "string",
+              "const": "colored"
+            },
+            "value": {
+              "type": "string"
+            },
+            "font": {
+              "type": "string"
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "bold": {
+              "type": "boolean",
+              "default": false
+            },
+            "italic": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset-y": {
+              "type": "integer",
+              "minimum": -8,
+              "maximum": 8,
+              "default": 0
+            },
+            "hover": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format",
+            "value"
+          ],
+          "properties": {
+            "format": {
+              "type": "string",
+              "const": "simple"
+            },
+            "value": {
+              "type": "string"
+            },
+            "font": {
+              "type": "string"
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "bold": {
+              "type": "boolean",
+              "default": false
+            },
+            "italic": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset-y": {
+              "type": "integer",
+              "minimum": -8,
+              "maximum": 8,
+              "default": 0
+            },
+            "hover": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format",
+            "parts"
+          ],
+          "properties": {
+            "format": {
+              "type": "string",
+              "const": "parts"
+            },
+            "parts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "font": {
+              "type": "string"
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "bold": {
+              "type": "boolean",
+              "default": false
+            },
+            "italic": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset-y": {
+              "type": "integer",
+              "minimum": -8,
+              "maximum": 8,
+              "default": 0
+            },
+            "hover": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

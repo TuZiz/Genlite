@@ -51,7 +51,10 @@ final class ContainerMenuRenderer {
                 s.inventory.setItem(slot,stack);s.stock.put(slot,item);s.counts.put(slot,amount);
             } else {
                 var stack=config.contains(path+"item")?items.build(p,config.getString(path+"item"),1,0):new org.bukkit.inventory.ItemStack(Material.valueOf(config.getString(path+"material")));
-                stack.editMeta(meta -> meta.itemName(messages.render(config.getString(path+"name"),vars)));s.inventory.setItem(slot,stack);
+                stack.editMeta(meta -> {
+                    meta.itemName(messages.render(config.getString(path+"name"),vars));
+                    meta.lore(config.getStringList(path+"lore").stream().map(line -> messages.render(line,vars)).toList());
+                });s.inventory.setItem(slot,stack);
             }
         }
     }

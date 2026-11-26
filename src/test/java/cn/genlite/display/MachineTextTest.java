@@ -24,16 +24,25 @@ class MachineTextTest {
             var variables=text.variables(m,Map.of(m.id(),m),Set.of(m.id()));
             String title=plain(messages.render(menu.getString("title"),variables));
             String heading=plain(text.hologram(m,Map.of(m.id(),m),Set.of(m.id()))).split("\n")[0];
-            assertEquals(title,heading);
+            assertEquals(m.collectorType()?title+" · "+level+"级":title,heading);
             if(!m.collectorType()) {
                 String status=menu.getStringList("elements.S.lore").stream().map(s -> messages.render(s,variables))
                         .peek(this::assertNoItalic).map(this::plain).reduce("",String::concat);
                 int batch=loaded.rules().level(m).count();
                 int cost=loaded.rules().types().get(type).fuelPerItem();
-                assertTrue(status.contains("剩余燃料：35 / "));
+                assertTrue(status.contains("本机燃料：35 / "));
+                assertTrue(status.contains("能源来源：本机燃料"));
                 assertTrue(status.contains("预计还可生产："+(35/(batch*cost)*batch)+" 个 "+plain(messages.label(loaded.rules().types().get(type).output()))));
                 assertFalse(status.matches(".*<[a-z_]+>.*"));
                 assertFalse(String.join("",menu.getStringList("elements.F.lore")).contains("<fuel"));
+                for(boolean hidden:List.of(false,true)) {
+                    var toggleVariables=text.variables(m.hologram(hidden),Map.of(m.id(),m),Set.of(m.id()));
+                    String toggle=menu.getStringList("elements.H.lore").stream().map(s -> messages.render(s,toggleVariables))
+                            .peek(this::assertNoItalic).map(this::plain).reduce("",String::concat);
+                    assertTrue(toggle.contains("本机显示："+plain(messages.key(hidden?"no":"yes"))));
+                    assertFalse(toggle.contains("<hologram_visible>"));
+                    assertNoItalic(messages.render(menu.getString("elements.H.name"),toggleVariables));
+                }
                 variables.put("fuel_space",Component.text(loaded.rules().fuelSpace(m)));
                 variables.put("fuel_items",Component.text(m.fuel()/loaded.rules().fuelUnits(m)));
                 String fuel=fuelMenu.getStringList("elements.#.lore").stream().map(s -> messages.render(s,variables))

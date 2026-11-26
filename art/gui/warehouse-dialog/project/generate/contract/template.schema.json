@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "component"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "params": {
+      "type": "object"
+    },
+    "component": {
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

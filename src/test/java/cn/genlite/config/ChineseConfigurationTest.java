@@ -73,6 +73,6 @@ class ChineseConfigurationTest {
         yaml.set("elements.U.name","<#123456>自定义按钮");Files.writeString(file,yaml.saveToString());
         ChineseItemMigration.menu(file,yaml,ItemNames.bundled());
         assertEquals("初级升级单元",yaml.getString("elements.U.item"));assertEquals("<#123456>自定义按钮",yaml.getString("elements.U.name"));
-        assertEquals(List.of("####S####","##F###O##","###U#P###","####X####"),yaml.getStringList("shape"));
+        assertEquals(List.of("FFFF OOOO","FFFF OOOO","SSSSSSSSS","UUUPPP  H"),yaml.getStringList("shape"));
     }
 }

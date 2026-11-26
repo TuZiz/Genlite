@@ -70,7 +70,7 @@ public final class MachinePresence {
                     return;
                 }
                 if(!dream.active(m)) {engine.lease(m.id(),false);holograms.remove(m.id());return;}
-                boolean space=m.collectorType() || m.mode()!=OutputMode.DROP || GeneratorDropSpace.available(
+                boolean space=FuelPress.is(m) || m.collectorType() || m.mode()!=OutputMode.DROP || GeneratorDropSpace.available(
                         location.clone().add(0.5,1.05,0.5),engine.rules().types().get(m.type()).output(),engine.rules().level(m).count());
                 engine.lease(m.id(),match && space);
                 holograms.update(m,location,match);

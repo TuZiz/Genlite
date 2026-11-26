@@ -1,0 +1,29 @@
+level-wording-version: 1
+# 准星机器 HUD；布局坐标位于 Xerr/core/layout/genlite_machine.yml。
+schema-version: 1
+logistics-version: 1
+manual-binding-version: 1
+shared-energy-version: 1
+enabled: true
+
+# 每 4 tick 检查一次，最远 5 格，遇到遮挡立即隐藏。
+interval-ticks: 4
+distance: 5
+layout: 'genlite_machine'
+
+generator:
+  - '<#FFD680>✦ <machine> <#64748B>┃ <status>'
+  - '<#94A3B8>▸ 产出：<#E2E8F0><output_item> <#FFF6B7>×<count> <#64748B>/ <#94A3B8><seconds>秒'
+  - '<#94A3B8>▸ <fuel_source> <#94A3B8>· 可产 <#A8FF78><fuel_output> <#94A3B8>个'
+
+generator-detail:
+  - '<#FFD680>✦ <machine> <#64748B>┃ <status>'
+  - '<#94A3B8>├─ 产出：<#E2E8F0><output_item> <#FFF6B7>×<count> <#64748B>/ <#94A3B8><seconds>秒'
+  - '<#94A3B8>├─ <fuel_source> <#94A3B8>· 可产 <#A8FF78><fuel_output> <#94A3B8>个'
+  - '<#94A3B8>└─ 模式：<#78FFD6><mode>'
+  - '<#78E6BB><progress_bar> <#FFF6B7><progress>%'
+
+collector:
+  - '<#78FFD6>✦ <machine> <#64748B>┃ <#38BDF8><level>级'
+  - '<#94A3B8>├─ 绑定：<#A8FF78><bound_count> 台生成器'
+  - '<#94A3B8>└─ 能量：<#FFF6B7><fuel> <#64748B>· <supply_status>'

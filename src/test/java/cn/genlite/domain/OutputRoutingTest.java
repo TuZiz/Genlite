@@ -42,6 +42,9 @@ class OutputRoutingTest {
         var actions=new MachineActions(rules,(h,p) -> true);
         for (OutputMode mode:OutputMode.values()) {
             var m=generator.output(mode);var d=state(m);
+            if(mode==OutputMode.AUTO_SELL) {
+                actions.toggle(d,m.id(),m.owner(),"mode");assertEquals(OutputMode.DROP,d.machines.get(m.id()).mode());continue;
+            }
             assertEquals("collector-required",assertThrows(IllegalArgumentException.class,
                     () -> actions.toggle(d,m.id(),m.owner(),"mode")).getMessage());
             assertEquals(mode,d.machines.get(m.id()).mode());

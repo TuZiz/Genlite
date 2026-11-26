@@ -1,0 +1,68 @@
+<div id="genlite-warehouse-preview" class="viz-dotted-background">
+  <div class="warehouse-stage" aria-label="中央仓库页面预览">
+    <img class="warehouse-image" alt="中央仓库：上方为九格像素仓库，下方为原版灰色玩家物品栏和快捷栏。" src="__FIRST_PAGE__">
+    <div class="warehouse-items"></div>
+    <button class="warehouse-prev" type="button" aria-label="上一页" disabled></button>
+    <button class="warehouse-next" type="button" aria-label="下一页"></button>
+  </div>
+  <span class="warehouse-accessible" role="status" aria-live="polite">第 1 页，共 2 页。</span>
+  <script type="application/json" id="warehouse-preview-data">__PREVIEW_DATA__</script>
+</div>
+<style>
+  #genlite-warehouse-preview { padding:16px 0; }
+  #genlite-warehouse-preview .warehouse-stage { position:relative; width:min(100%,560px); margin:auto; }
+  #genlite-warehouse-preview .warehouse-image { display:block; width:100%; height:auto; image-rendering:pixelated; }
+  #genlite-warehouse-preview button { position:absolute; border:0; border-radius:0; background:transparent; padding:0; margin:0; cursor:inherit; }
+  #genlite-warehouse-preview .warehouse-prev,
+  #genlite-warehouse-preview .warehouse-next { top:49.55%; width:18.75%; height:5.1%; }
+  #genlite-warehouse-preview .warehouse-prev { left:5.68%; }
+  #genlite-warehouse-preview .warehouse-next { left:75.57%; }
+  #genlite-warehouse-preview button:not(:disabled):hover { background:rgba(246,223,167,0.09); }
+  #genlite-warehouse-preview .warehouse-accessible { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+</style>
+<script>
+(() => {
+  const root=document.getElementById('genlite-warehouse-preview');
+  const data=JSON.parse(document.getElementById('warehouse-preview-data').textContent);
+  const image=root.querySelector('.warehouse-image');
+  const prev=root.querySelector('.warehouse-prev');
+  const next=root.querySelector('.warehouse-next');
+  const items=root.querySelector('.warehouse-items');
+  const status=root.querySelector('[role="status"]');
+  let page=0;
+  const saved=window.openai?.widgetState?.privateContent?.page;
+  if(Number.isInteger(saved)) page=Math.max(0,Math.min(data.pages.length-1,saved));
+  function render() {
+    image.src=data.pages[page];
+    prev.disabled=page===0;
+    next.disabled=page===data.pages.length-1;
+    status.textContent=`第 ${page+1} 页，共 ${data.pages.length} 页。`;
+    items.replaceChildren();
+    data.items.slice(page*9,page*9+9).forEach((item,index) => {
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='cursor-interaction';
+      button.setAttribute('aria-label',`${item.name}，库存 ${item.count} 个`);
+      button.setAttribute('data-tooltip',`${item.name} · ${item.count} 个`);
+      button.style.left=`${(16+(index%3)*108)/352*100}%`;
+      button.style.top=`${(42+Math.floor(index/3)*56)/444*100}%`;
+      button.style.width=`${104/352*100}%`;
+      button.style.height=`${52/444*100}%`;
+      button.addEventListener('click',()=>{status.textContent=`${item.name}，库存 ${item.count} 个。`;});
+      items.append(button);
+    });
+  }
+  function turn(delta) {
+    page=Math.max(0,Math.min(data.pages.length-1,page+delta));
+    render();
+    window.openai?.setWidgetState?.({modelContent:{warehousePreviewPage:page+1},privateContent:{page}})?.catch(()=>{});
+  }
+  prev.addEventListener('click',()=>turn(-1));
+  next.addEventListener('click',()=>turn(1));
+  window.addEventListener('openai:set_globals',event=>{
+    const value=event.detail?.globals?.widgetState?.privateContent?.page;
+    if(Number.isInteger(value)) {page=Math.max(0,Math.min(data.pages.length-1,value));render();}
+  });
+  render();
+})();
+</script>

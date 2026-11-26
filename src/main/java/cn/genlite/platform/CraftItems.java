@@ -61,7 +61,7 @@ public final class CraftItems {
     public ItemStack build(Player player,String id,int amount,int level) {
         id=names.resolve(id);
         ItemStack item;
-        if (id.startsWith("genlite:")) {
+        if (!id.startsWith("minecraft:")) {
             var definition=CraftEngineItems.byId(id);
             if (definition==null) throw new IllegalStateException("CraftEngine missing item "+id);
             item=player==null ? definition.buildBukkitItem() : definition.buildBukkitItem(player);

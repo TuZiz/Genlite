@@ -1,0 +1,33 @@
+schema-version: 1
+shared-energy-version: 1
+title: '<#FFB75E>物流核心燃料仓'
+
+shape:
+  - 'FFFFFFFFF'
+  - 'FFFFFFFFF'
+  - 'FFFFFFFFF'
+  - '####B####'
+
+elements:
+  F:
+    action: fuel-slot
+
+  '#':
+    material: GRAY_STAINED_GLASS_PANE
+    name: ''
+    lore:
+      - '<#C2E9FB>可用燃料：<fuel_item>'
+      - '<#C2E9FB>燃料库存：<#FFF6B7><fuel_items> / <fuel_capacity_items> 个'
+      - '<#C2E9FB>还可存入：<#A8FF78><fuel_space> 个'
+      - '<#C2E9FB>统一供能：<supply_status>'
+      - '<#C2E9FB>已绑定：<#A8FF78><bound_count> 台生成器'
+      - '<#C2E9FB>剩余能量：<#FFF6B7><fuel> / <fuel_capacity>'
+      - '<#C2E9FB>每个燃料：<#FFF6B7><fuel_energy_per_item> 能量'
+      - '<#90A4AE>生成器直接扣核心能量，不转入生成器燃料仓'
+      - '<#FFF9C4>支持放入、取回、Shift 点击及拖拽'
+    action: info
+
+  B:
+    material: ARROW
+    name: '<#89F7FE>返回物流核心'
+    action: back

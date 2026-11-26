@@ -7,11 +7,11 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 import java.util.*;
 
-/** Migrate the user's layout in place: no claims, one output control, bottom-center close. */
+/** Migrate container controls while preserving unrelated configuration and comments. */
 public final class ContainerConfigurationMigration {
     private ContainerConfigurationMigration() {}
     public static void upgrade(Path file,String name,YamlConfiguration yaml,InputStream resource) throws Exception {
-        int expected=(name.equals("lang/zh_cn.yml")||name.equals("gui/generator.yml"))?4:name.equals("gui/collector.yml")?3:2;
+        int expected=(name.equals("lang/zh_cn.yml")||name.equals("gui/generator.yml"))?4:(name.equals("gui/collector.yml")||name.equals("gui/warehouse.yml"))?3:2;
         int current=yaml.getInt("schema-version");
         if(current==expected) {if(resource!=null) resource.close();return;}
         if(current<1 || current>expected) {if(resource!=null) resource.close();throw new IllegalArgumentException(name+":schema-version="+current+" unsupported");}
@@ -20,7 +20,12 @@ public final class ContainerConfigurationMigration {
         switch(name) {
             case "gui/generator.yml" -> generator(yaml,defaults);
             case "gui/collector.yml","gui/warehouse.yml" -> {
-                yaml.set("shape",defaults.getStringList("shape"));yaml.set("elements",null);copy(defaults,yaml,"elements");
+                if(name.equals("gui/warehouse.yml") && current==2) {
+                    // Revision 2 already has the bottom-center control: replace only its old close action.
+                    copy(defaults,yaml,"elements.X");
+                } else {
+                    yaml.set("shape",defaults.getStringList("shape"));yaml.set("elements",null);copy(defaults,yaml,"elements");
+                }
             }
             case "lang/zh_cn.yml" -> {for(String key:List.of("queued","usage","unsupported-item","inventory-full","empty")) yaml.set(key,defaults.getString(key));}
             case "warehouse.yml" -> { /* Slot count now describes resource types, keeping the configured value. */ }

@@ -1,0 +1,29 @@
+schema-version: 1
+items:
+  'genlite:fuel_press': # 燃料压制机
+    material: 'paper'
+    model: 'genlite:item/fuel_press'
+    data:
+      item_name: '<#E8BA7A>燃料压制机'
+      lore:
+        - '<#D4C9BB>将稻草压成生成器可用的燃料。'
+        - ''
+        - '<#E8BA7A>3 份稻草 <#9D8C77>· 30 秒 <#D4C9BB>→ <#E8BA7A>2 个普通燃料'
+        - ''
+        - '<#CABBAA>右键打开操作界面'
+    behavior:
+      type: 'block_item'
+      block: 'genlite:fuel_press'
+blocks:
+  'genlite:fuel_press': # 燃料压制机
+    settings:
+      hardness: 2
+      resistance: 6
+      push_reaction: 'block'
+      can_occlude: false
+      tags:
+        - 'minecraft:mineable/pickaxe'
+    state:
+      auto_state: 'note_block'
+      model:
+        path: 'genlite:block/fuel_press'

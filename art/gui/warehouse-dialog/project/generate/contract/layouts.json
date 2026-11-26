@@ -1,0 +1,2733 @@
+{
+  "contract-version": 18,
+  "menus": {
+    "genlite:warehouse-preview": {
+      "home": {
+        "mode": "canvas",
+        "skin": null,
+        "lists": [],
+        "title": {
+          "offset-y": 0,
+          "parts": []
+        },
+        "width": 480,
+        "height": 306,
+        "layout-owner": "rafter-compiler",
+        "native-layout-owner": "native-client",
+        "frame": null,
+        "modal": null,
+        "native-body-position": "after-canvas",
+        "native-components": [],
+        "scene": [
+          {
+            "id": "panel",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 0,
+            "y": 0,
+            "width": 480,
+            "height": 306,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[0]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe",
+              "source-asset": "rafter:warehouse/panel",
+              "requested-width": 480,
+              "requested-height": 306,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 0
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 12,
+            "width": 80,
+            "height": 20,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[1]"
+            },
+            "origins": []
+          },
+          {
+            "id": "subtitle",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 38,
+            "width": 110,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[2]"
+            },
+            "origins": []
+          },
+          {
+            "id": "global",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 364,
+            "y": 23,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[3]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 446,
+            "y": 22,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[4]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 438,
+            "y": 18,
+            "width": 24,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[5]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-0",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 63,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[6]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 63
+            }
+          },
+          {
+            "id": "icon-0",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 72,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[7]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/6b99e797829b8ed389bc95505594db28d8fcce371ef1b87740264559f39f4179",
+              "source-asset": "rafter:warehouse/mechanical_parts",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 72
+            }
+          },
+          {
+            "id": "name-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 72,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[8]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 90,
+            "width": 30,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[9]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 92,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[10]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-0",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 63,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[11]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-1",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 63,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[12]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 63
+            }
+          },
+          {
+            "id": "icon-1",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 72,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[13]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/88c15ba00d1c217aea65a52417888c673b447fc8f2e3f620968a7d8b218dafbd",
+              "source-asset": "rafter:warehouse/copper_coil",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 72
+            }
+          },
+          {
+            "id": "name-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 72,
+            "width": 30,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[14]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 90,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[15]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 92,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[16]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-1",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 63,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[17]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-2",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 120,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[18]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 117
+            }
+          },
+          {
+            "id": "icon-2",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 129,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[19]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/e8a256c7bbe96c1b8a739ffac408f0230a89b89abc3340ab0796fe0fd0a53461",
+              "source-asset": "rafter:warehouse/gear",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 126
+            }
+          },
+          {
+            "id": "name-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 129,
+            "width": 20,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[20]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 147,
+            "width": 15,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[21]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 149,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[22]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-2",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 117,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[23]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-3",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 120,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[24]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 117
+            }
+          },
+          {
+            "id": "icon-3",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 129,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[25]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/8bf37365673e6a730f1af24d95d8908b5999934ada6dc090bf25b803581d3e05",
+              "source-asset": "rafter:warehouse/machine_frame",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 126
+            }
+          },
+          {
+            "id": "name-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 129,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[26]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 147,
+            "width": 15,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[27]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 149,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[28]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-3",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 117,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[29]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-4",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 177,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[30]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 171
+            }
+          },
+          {
+            "id": "icon-4",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 186,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[31]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954",
+              "source-asset": "rafter:warehouse/storage_module",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 180
+            }
+          },
+          {
+            "id": "name-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 186,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[32]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 204,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[33]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 206,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[34]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-4",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 180,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[35]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-5",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 177,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[36]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 171
+            }
+          },
+          {
+            "id": "icon-5",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 186,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[37]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac",
+              "source-asset": "rafter:warehouse/fuel",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 180
+            }
+          },
+          {
+            "id": "name-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 186,
+            "width": 80,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[38]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 204,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[39]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 206,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[40]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-5",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 180,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[41]"
+            },
+            "origins": []
+          },
+          {
+            "id": "previous",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 22,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[42]"
+            },
+            "origins": []
+          },
+          {
+            "id": "page",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 56,
+            "y": 271,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[43]"
+            },
+            "origins": []
+          },
+          {
+            "id": "next",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 108,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[44]"
+            },
+            "origins": []
+          },
+          {
+            "id": "next-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 99,
+            "y": 261,
+            "width": 27,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[45]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selection",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 146,
+            "y": 271,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[46]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[47]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 392,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[48]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 282,
+            "y": 261,
+            "width": 79,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[49]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 372,
+            "y": 261,
+            "width": 88,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[50]"
+            },
+            "origins": []
+          },
+          {
+            "id": "notice",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 291,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.home.elements[51]"
+            },
+            "origins": []
+          }
+        ],
+        "popups": {},
+        "hidden-underlay": {}
+      },
+      "next": {
+        "mode": "canvas",
+        "skin": null,
+        "lists": [],
+        "title": {
+          "offset-y": 0,
+          "parts": []
+        },
+        "width": 480,
+        "height": 306,
+        "layout-owner": "rafter-compiler",
+        "native-layout-owner": "native-client",
+        "frame": null,
+        "modal": null,
+        "native-body-position": "after-canvas",
+        "native-components": [],
+        "scene": [
+          {
+            "id": "panel",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 0,
+            "y": 0,
+            "width": 480,
+            "height": 306,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[0]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe",
+              "source-asset": "rafter:warehouse/panel",
+              "requested-width": 480,
+              "requested-height": 306,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 0
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 12,
+            "width": 80,
+            "height": 20,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[1]"
+            },
+            "origins": []
+          },
+          {
+            "id": "subtitle",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 38,
+            "width": 110,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[2]"
+            },
+            "origins": []
+          },
+          {
+            "id": "global",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 364,
+            "y": 23,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[3]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 446,
+            "y": 22,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[4]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 438,
+            "y": 18,
+            "width": 24,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[5]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-0",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 63,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[6]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 63
+            }
+          },
+          {
+            "id": "icon-0",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 72,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[7]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/a59d174e0a5b6497acdb9501bcf6e0b3c1056dd9057e48fd32fe58de5d18f100",
+              "source-asset": "rafter:warehouse/refined_alloy",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 72
+            }
+          },
+          {
+            "id": "name-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 72,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[8]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 90,
+            "width": 15,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[9]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-0",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 92,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[10]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-0",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 63,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[11]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-1",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 63,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[12]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 63
+            }
+          },
+          {
+            "id": "icon-1",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 72,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[13]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/3da1d496df61266b058434bd121a504b716c30b7eb4aa6246f3b1d147aef4c92",
+              "source-asset": "rafter:warehouse/industrial_chip",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 72
+            }
+          },
+          {
+            "id": "name-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 72,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[14]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 90,
+            "width": 15,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[15]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-1",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 92,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[16]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-1",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 63,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[17]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-2",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 120,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[18]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 117
+            }
+          },
+          {
+            "id": "icon-2",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 129,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[19]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/118cf72434c179786d3e373e09234f5cc262f200b43a5991176ccf704487f65c",
+              "source-asset": "rafter:warehouse/energy_cell",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 126
+            }
+          },
+          {
+            "id": "name-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 129,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[20]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 147,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[21]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-2",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 149,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[22]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-2",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 117,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[23]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-3",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 120,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[24]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 117
+            }
+          },
+          {
+            "id": "icon-3",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 129,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[25]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/a58965c0f03aad19e501d807a3a128a5671f711d2c6573d03434c9bc786e06f5",
+              "source-asset": "rafter:warehouse/basic_upgrade_unit",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 3,
+              "transport-y": 126
+            }
+          },
+          {
+            "id": "name-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 129,
+            "width": 60,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[26]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 147,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[27]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-3",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 149,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[28]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-3",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 117,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[29]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-4",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 177,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[30]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 171
+            }
+          },
+          {
+            "id": "icon-4",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 32,
+            "y": 186,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[31]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3",
+              "source-asset": "rafter:warehouse/ancient_core",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 180
+            }
+          },
+          {
+            "id": "name-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 186,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[32]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 76,
+            "y": 204,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[33]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-4",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 201,
+            "y": 206,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[34]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-4",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 180,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[35]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selected-5",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 177,
+            "width": 214,
+            "height": 49,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[36]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a",
+              "source-asset": "rafter:warehouse/selected",
+              "requested-width": 214,
+              "requested-height": 49,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 171
+            }
+          },
+          {
+            "id": "icon-5",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 258,
+            "y": 186,
+            "width": 32,
+            "height": 32,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[37]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa",
+              "source-asset": "rafter:warehouse/mana_shard",
+              "requested-width": 32,
+              "requested-height": 32,
+              "fit": "contain",
+              "transport-top-padding": 6,
+              "transport-y": 180
+            }
+          },
+          {
+            "id": "name-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 186,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[38]"
+            },
+            "origins": []
+          },
+          {
+            "id": "count-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 204,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[39]"
+            },
+            "origins": []
+          },
+          {
+            "id": "unit-5",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 427,
+            "y": 206,
+            "width": 10,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[40]"
+            },
+            "origins": []
+          },
+          {
+            "id": "row-5",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 246,
+            "y": 180,
+            "width": 214,
+            "height": 45,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[41]"
+            },
+            "origins": []
+          },
+          {
+            "id": "previous",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 22,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[42]"
+            },
+            "origins": []
+          },
+          {
+            "id": "page",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 56,
+            "y": 271,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[43]"
+            },
+            "origins": []
+          },
+          {
+            "id": "next",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 108,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[44]"
+            },
+            "origins": []
+          },
+          {
+            "id": "previous-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 18,
+            "y": 261,
+            "width": 27,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[45]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selection",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 146,
+            "y": 271,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[46]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[47]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 392,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[48]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 282,
+            "y": 261,
+            "width": 79,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[49]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 372,
+            "y": 261,
+            "width": 88,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[50]"
+            },
+            "origins": []
+          },
+          {
+            "id": "notice",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 291,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.next.elements[51]"
+            },
+            "origins": []
+          }
+        ],
+        "popups": {},
+        "hidden-underlay": {}
+      },
+      "empty": {
+        "mode": "canvas",
+        "skin": null,
+        "lists": [],
+        "title": {
+          "offset-y": 0,
+          "parts": []
+        },
+        "width": 480,
+        "height": 306,
+        "layout-owner": "rafter-compiler",
+        "native-layout-owner": "native-client",
+        "frame": null,
+        "modal": null,
+        "native-body-position": "after-canvas",
+        "native-components": [],
+        "scene": [
+          {
+            "id": "panel",
+            "type": "image",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 0,
+            "y": 0,
+            "width": 480,
+            "height": 306,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[0]"
+            },
+            "origins": [],
+            "image": {
+              "asset": "rafter:_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b",
+              "source-asset": "rafter:warehouse/empty",
+              "requested-width": 480,
+              "requested-height": 306,
+              "fit": "contain",
+              "transport-top-padding": 0,
+              "transport-y": 0
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 12,
+            "width": 80,
+            "height": 20,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[1]"
+            },
+            "origins": []
+          },
+          {
+            "id": "subtitle",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 38,
+            "width": 105,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[2]"
+            },
+            "origins": []
+          },
+          {
+            "id": "global",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 364,
+            "y": 23,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[3]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 446,
+            "y": 22,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[4]"
+            },
+            "origins": []
+          },
+          {
+            "id": "close-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 438,
+            "y": 18,
+            "width": 24,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[5]"
+            },
+            "origins": []
+          },
+          {
+            "id": "empty-title",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 200,
+            "y": 122,
+            "width": 60,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[6]"
+            },
+            "origins": []
+          },
+          {
+            "id": "empty-help",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 175,
+            "y": 146,
+            "width": 110,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[7]"
+            },
+            "origins": []
+          },
+          {
+            "id": "previous",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 22,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[8]"
+            },
+            "origins": []
+          },
+          {
+            "id": "page",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 56,
+            "y": 271,
+            "width": 25,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[9]"
+            },
+            "origins": []
+          },
+          {
+            "id": "next",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 108,
+            "y": 270,
+            "width": 5,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[10]"
+            },
+            "origins": []
+          },
+          {
+            "id": "selection",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 146,
+            "y": 271,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[11]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 302,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[12]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 392,
+            "y": 269,
+            "width": 40,
+            "height": 10,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[13]"
+            },
+            "origins": []
+          },
+          {
+            "id": "deposit-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 282,
+            "y": 261,
+            "width": 79,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[14]"
+            },
+            "origins": []
+          },
+          {
+            "id": "withdraw-hit",
+            "type": "hit-area",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 372,
+            "y": 261,
+            "width": 88,
+            "height": 27,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[15]"
+            },
+            "origins": []
+          },
+          {
+            "id": "notice",
+            "type": "text",
+            "hit-target": null,
+            "row-scope": null,
+            "overflow": "error",
+            "text": {
+              "offset-y": 0,
+              "parts": []
+            },
+            "x": 20,
+            "y": 291,
+            "width": 1,
+            "height": 1,
+            "source": {
+              "file": "core\\menus\\warehouse.yml",
+              "path": "$.pages.empty.elements[16]"
+            },
+            "origins": []
+          }
+        ],
+        "popups": {},
+        "hidden-underlay": {}
+      }
+    }
+  }
+}

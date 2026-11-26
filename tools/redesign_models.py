@@ -4,6 +4,7 @@ import json
 import yaml
 import sys
 from quote_text import quote_file
+from collector_carrier import AUTO_STATE
 
 ROOT=Path(__file__).resolve().parents[1]
 PACK=ROOT/'craftengine/genlite'
@@ -64,7 +65,7 @@ def geometry(name):
             c([1,12,1],[15,14,15],'smooth'),c([3,14,3],[13,15,13],'coal'),
             c([4,4,1.5],[12,10,2],'mouth'),c([2,10.5,1.7],[4,11.5,2],'lamp')]
 
-names=[] if '--binding-only' in sys.argv else ['resource_collector'] if '--collector-only' in sys.argv else ['cobblestone_generator','timber_generator','iron_generator','resource_collector','basic_smelter']
+names=[] if '--binding-only' in sys.argv else ['resource_collector'] if '--collector-only' in sys.argv else ['cobblestone_generator','timber_generator','iron_generator','resource_collector']
 for name in names:
     for state in ['paused','running','no_fuel']:
         tex=dict(textures);tex['lamp']='genlite:block/lamp_'+state
@@ -75,8 +76,12 @@ for name in names:
     # Explicit item model wrapper inherits full cuboid geometry and display transforms.
     item=MODELS/'item'/f'{name}.json';item.parent.mkdir(exist_ok=True)
     item.write_text(json.dumps({'parent':f'genlite:block/{name}_paused'},indent=2)+'\n',encoding='utf-8')
-    config=PACK/'configuration/machines'/f"{ {'cobblestone_generator':'原石生成器','timber_generator':'木材生成器','iron_generator':'铁生成器','resource_collector':'普通收集器'}.get(name,name)}.yml";data=yaml.safe_load(config.read_text(encoding='utf-8'))
-    if name!='basic_smelter':
+    config=PACK/'configuration/机器/起步机器.yml';data=yaml.safe_load(config.read_text(encoding='utf-8'))
+    if name=='resource_collector':
+        for key,appearance in data['blocks']['genlite:'+name]['states']['appearances'].items():
+            appearance.pop('state',None)
+            appearance['auto_state']=AUTO_STATE
+    elif name!='basic_smelter':
         for appearance in data['blocks']['genlite:'+name]['states']['appearances'].values(): appearance['auto_state']='non_tintable_leaves'
     definition=data['items']['genlite:'+name];definition.pop('texture',None);definition['model']='genlite:item/'+name
     definition['material']={'cobblestone_generator':'cobblestone','timber_generator':'oak_log','iron_generator':'iron_block','resource_collector':'chest','basic_smelter':'furnace'}[name]

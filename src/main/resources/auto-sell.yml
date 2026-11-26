@@ -1,0 +1,6 @@
+# 自动出售仅处理新产物；使用 StarMarket 当前系统回收价，Vault 金币归机器放置者。
+schema-version: 1
+# 关闭后停止选择与生产新出售订单，已保存的订单仍继续结算。
+enabled: true
+# 生成器解锁自动出售的等级，范围 1~5；无需绑定物流核心。
+unlock-level: 3

@@ -1,0 +1,3 @@
+Rafter-dialog.jar offline adapter
+[{check=documents-assets-text-layout, status=checked}, {check=kether-syntax, status=not-required, scripts=0, reason=Requires target TabooLib Kether environment; no script executed offline}, {check=extension-availability-and-arguments, status=not-required, extensions=[]}, {check=business-actions-and-minecraft-client, status=not-executed}]
+Diagnostics: []

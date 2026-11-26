@@ -1,0 +1,4334 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "entry",
+    "pages"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_.:/-]*(?![\\s\\S])",
+      "minLength": 1
+    },
+    "entry": {
+      "type": "string"
+    },
+    "permission": {
+      "type": "string"
+    },
+    "state": {
+      "type": "object"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/dataSource"
+      },
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+      }
+    },
+    "pages": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/page"
+      },
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9_.:/-]*(?![\\s\\S])"
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "text": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "format"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "literal"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "binding": {
+                  "$ref": "#/$defs/binding"
+                },
+                "font": {
+                  "type": "string"
+                },
+                "font-size": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 128
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+                  "minLength": 7,
+                  "maxLength": 7
+                },
+                "bold": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "italic": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "offset-y": {
+                  "type": "integer",
+                  "minimum": -8,
+                  "maximum": 8,
+                  "default": 0
+                },
+                "hover": {
+                  "$ref": "#/$defs/text"
+                }
+              },
+              "not": {
+                "required": [
+                  "value",
+                  "binding"
+                ]
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "format",
+                "value"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "colored"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "font": {
+                  "type": "string"
+                },
+                "font-size": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 128
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+                  "minLength": 7,
+                  "maxLength": 7
+                },
+                "bold": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "italic": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "offset-y": {
+                  "type": "integer",
+                  "minimum": -8,
+                  "maximum": 8,
+                  "default": 0
+                },
+                "hover": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "format",
+                "value"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "simple"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "font": {
+                  "type": "string"
+                },
+                "font-size": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 128
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+                  "minLength": 7,
+                  "maxLength": 7
+                },
+                "bold": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "italic": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "offset-y": {
+                  "type": "integer",
+                  "minimum": -8,
+                  "maximum": 8,
+                  "default": 0
+                },
+                "hover": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "format",
+                "parts"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "parts"
+                },
+                "parts": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "font": {
+                  "type": "string"
+                },
+                "font-size": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 128
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+                  "minLength": 7,
+                  "maxLength": 7
+                },
+                "bold": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "italic": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "offset-y": {
+                  "type": "integer",
+                  "minimum": -8,
+                  "maximum": 8,
+                  "default": 0
+                },
+                "hover": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "binding": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "document"
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "item"
+            },
+            "key": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "source"
+            },
+            "source": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string",
+              "enum": [
+                "size",
+                "count"
+              ]
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source",
+            "state",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "record"
+            },
+            "source": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "list"
+            },
+            "list": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string",
+              "enum": [
+                "total",
+                "page",
+                "pages",
+                "has-next",
+                "has-previous",
+                "selected",
+                "count"
+              ]
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "args"
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "state"
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "data"
+            },
+            "key": {
+              "type": "string"
+            },
+            "args": {
+              "type": "object"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "papi"
+            },
+            "key": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "script"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "kether"
+            },
+            "script": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "action": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source",
+            "field",
+            "value"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "set-record"
+            },
+            "source": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source",
+            "field"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "toggle-record"
+            },
+            "source": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "select-item"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "list",
+            "step"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "page-list"
+            },
+            "list": {
+              "type": "string"
+            },
+            "step": {
+              "type": "integer",
+              "minimum": -2147483648,
+              "maximum": 2147483647,
+              "enum": [
+                -1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "page"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "open-page"
+            },
+            "page": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "popup"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "open-popup"
+            },
+            "popup": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "close-popup"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "back"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "close"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "submit"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "state"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "set-state"
+            },
+            "state": {
+              "type": "string"
+            },
+            "value": {},
+            "binding": {
+              "$ref": "#/$defs/binding"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "value"
+              ]
+            },
+            {
+              "required": [
+                "binding"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "state"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "toggle-state"
+            },
+            "state": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "provider"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "provider"
+            },
+            "provider": {
+              "type": "string"
+            },
+            "args": {
+              "type": "object"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "script"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "kether"
+            },
+            "script": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "binding"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "at-least"
+            },
+            "binding": {
+              "$ref": "#/$defs/binding"
+            },
+            "value": {
+              "type": "number"
+            },
+            "compare": {
+              "$ref": "#/$defs/binding"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "value"
+              ],
+              "not": {
+                "required": [
+                  "compare"
+                ]
+              }
+            },
+            {
+              "required": [
+                "compare"
+              ],
+              "not": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "binding"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "equals"
+            },
+            "binding": {
+              "$ref": "#/$defs/binding"
+            },
+            "value": {},
+            "compare": {
+              "$ref": "#/$defs/binding"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "value"
+              ],
+              "not": {
+                "required": [
+                  "compare"
+                ]
+              }
+            },
+            {
+              "required": [
+                "compare"
+              ],
+              "not": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "value"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "constant"
+            },
+            "value": {
+              "type": "boolean"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "permission"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "permission"
+            },
+            "permission": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "state",
+            "value"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "state-equals"
+            },
+            "state": {
+              "type": "string"
+            },
+            "value": {}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "provider"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "provider"
+            },
+            "provider": {
+              "type": "string"
+            },
+            "args": {
+              "type": "object"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "script"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "kether"
+            },
+            "script": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "conditions"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "all"
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/condition"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "conditions"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "any"
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/condition"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "condition"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "not"
+            },
+            "condition": {
+              "$ref": "#/$defs/condition"
+            }
+          }
+        }
+      ]
+    },
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "when",
+        "override"
+      ],
+      "properties": {
+        "when": {
+          "$ref": "#/$defs/condition"
+        },
+        "override": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "$ref": "#/$defs/text"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            },
+            "asset": {
+              "type": "string"
+            },
+            "fill": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "track": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7
+            },
+            "skin": {
+              "$ref": "#/$defs/button-skin"
+            },
+            "item": {
+              "type": "string"
+            },
+            "show-tooltip": {
+              "type": "boolean"
+            },
+            "show-count": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "node": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "text"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "binding": {
+              "$ref": "#/$defs/binding"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "actions"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "hit-area"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 9,
+              "maximum": 4095,
+              "multipleOf": 9
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "target": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            }
+          },
+          "if": {
+            "required": [
+              "target"
+            ]
+          },
+          "then": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "x"
+                  ]
+                },
+                {
+                  "required": [
+                    "y"
+                  ]
+                },
+                {
+                  "required": [
+                    "width"
+                  ]
+                },
+                {
+                  "required": [
+                    "height"
+                  ]
+                }
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "width",
+              "height"
+            ]
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "elements"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "group"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "elements": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/canvasNode"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "source",
+            "template",
+            "page-state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "list"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "template": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object"
+            },
+            "page-state": {
+              "type": "string"
+            },
+            "selection-state": {
+              "type": "string"
+            },
+            "page-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64,
+              "default": 6
+            },
+            "row-height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "slots": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/list-slot"
+              },
+              "minItems": 1,
+              "maxItems": 64
+            },
+            "filter": {
+              "$ref": "#/$defs/list-filter"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "row-height"
+              ],
+              "not": {
+                "required": [
+                  "slots"
+                ]
+              }
+            },
+            {
+              "required": [
+                "slots"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "row-height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "page-size"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "asset"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "image"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "asset": {
+              "type": "string"
+            },
+            "fit": {
+              "type": "string",
+              "enum": [
+                "contain",
+                "cover",
+                "stretch"
+              ]
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "required": [
+                  "width",
+                  "height"
+                ]
+              },
+              "then": {
+                "required": [
+                  "fit"
+                ]
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "fit"
+                ]
+              },
+              "then": {
+                "required": [
+                  "width"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "style"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "width",
+            "height",
+            "value",
+            "max"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "meter"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "value": {
+              "$ref": "#/$defs/binding"
+            },
+            "max": {
+              "$ref": "#/$defs/binding"
+            },
+            "fill": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7,
+              "default": "#FFFFFF"
+            },
+            "track": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7,
+              "default": "#333333"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "item"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "item"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "item": {
+              "type": "string"
+            },
+            "show-tooltip": {
+              "type": "boolean",
+              "default": true
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "actions"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "button"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "skin": {
+              "$ref": "#/$defs/button-skin"
+            },
+            "role": {
+              "type": "string",
+              "enum": [
+                "action",
+                "exit"
+              ],
+              "default": "action"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "input"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "state": {
+              "type": "string"
+            },
+            "max-length": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4096,
+              "default": 64
+            },
+            "multiline": {
+              "type": "boolean",
+              "default": false
+            },
+            "label-visible": {
+              "type": "boolean",
+              "default": true
+            },
+            "multiline-height": {
+              "type": "integer",
+              "minimum": 20,
+              "maximum": 512,
+              "default": 48
+            },
+            "max-lines": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64,
+              "default": 3
+            },
+            "appearance": {
+              "$ref": "#/$defs/input-appearance"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          },
+          "dependentSchemas": {
+            "multiline-height": {
+              "required": [
+                "multiline"
+              ],
+              "properties": {
+                "multiline": {
+                  "const": true
+                }
+              }
+            },
+            "max-lines": {
+              "required": [
+                "multiline"
+              ],
+              "properties": {
+                "multiline": {
+                  "const": true
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "checkbox"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "state": {
+              "type": "string"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state",
+            "options"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "select"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "state": {
+              "type": "string"
+            },
+            "options": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/text"
+              },
+              "minProperties": 1,
+              "maxProperties": 64
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "slider"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "state": {
+              "type": "string"
+            },
+            "min": {
+              "type": "number",
+              "default": 0.0
+            },
+            "max": {
+              "type": "number",
+              "default": 100.0
+            },
+            "step": {
+              "type": "number",
+              "default": 1.0
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "key"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "template"
+            },
+            "key": {
+              "type": "string"
+            },
+            "params": {
+              "type": "object"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            }
+          }
+        }
+      ]
+    },
+    "popup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "elements"
+      ],
+      "properties": {
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/canvasNode"
+          },
+          "minItems": 1
+        },
+        "hide-underlay": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true,
+          "default": []
+        }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset"
+      ],
+      "properties": {
+        "asset": {
+          "type": "string",
+          "pattern": "^rafter:(?!\\.{1,2}(?:/|$))(?!.*?/\\.{1,2}(?:/|$))[a-z0-9_./-]+(?![\\s\\S])"
+        },
+        "padding": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 64,
+          "default": 12
+        },
+        "inset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4,
+          "default": 4
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 90,
+          "maximum": 2048
+        }
+      }
+    },
+    "modal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset",
+        "background"
+      ],
+      "properties": {
+        "asset": {
+          "type": "string",
+          "pattern": "^rafter:(?!\\.{1,2}(?:/|$))(?!.*?/\\.{1,2}(?:/|$))[a-z0-9_./-]+(?![\\s\\S])"
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+          "minLength": 7,
+          "maxLength": 7
+        },
+        "dim": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "default": 0.52
+        },
+        "top": {
+          "type": "integer",
+          "minimum": -4095,
+          "maximum": 4095,
+          "default": 1
+        },
+        "content-top": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4095,
+          "default": 35
+        },
+        "button-gap": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 128,
+          "default": 24
+        },
+        "feedback": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+        },
+        "clear": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rect"
+          }
+        }
+      }
+    },
+    "input-appearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "background": {
+          "type": "string",
+          "enum": [
+            "native",
+            "transparent"
+          ],
+          "default": "native"
+        },
+        "text-color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+          "minLength": 7,
+          "maxLength": 7
+        }
+      }
+    },
+    "list-filter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {},
+        "state": {
+          "type": "string",
+          "minLength": 1
+        },
+        "when": {
+          "$ref": "#/$defs/condition"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "state"
+          ]
+        }
+      ]
+    },
+    "list-slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "y"
+      ],
+      "properties": {
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 864,
+          "default": 0
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4095,
+          "default": 0
+        },
+        "params": {
+          "type": "object"
+        }
+      }
+    },
+    "record": {
+      "type": "object"
+    },
+    "slotContent": {
+      "type": "object"
+    },
+    "dataSource": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "document"
+            },
+            "key": {
+              "type": "string"
+            },
+            "id-field": {
+              "type": "string",
+              "minLength": 1,
+              "default": "id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "data"
+            },
+            "key": {
+              "type": "string"
+            },
+            "args": {
+              "type": "object"
+            },
+            "id-field": {
+              "type": "string",
+              "minLength": 1,
+              "default": "id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "args"
+            },
+            "key": {
+              "type": "string"
+            },
+            "id-field": {
+              "type": "string",
+              "minLength": 1,
+              "default": "id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "state"
+            },
+            "key": {
+              "type": "string"
+            },
+            "id-field": {
+              "type": "string",
+              "minLength": 1,
+              "default": "id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "source",
+            "state",
+            "key"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "record"
+            },
+            "source": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "key": {
+              "type": "string",
+              "minLength": 1
+            },
+            "id-field": {
+              "type": "string",
+              "minLength": 1,
+              "default": "id"
+            }
+          }
+        }
+      ]
+    },
+    "rect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        }
+      }
+    },
+    "button-skin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset"
+      ],
+      "properties": {
+        "asset": {
+          "type": "string",
+          "pattern": "^rafter:(?!\\.{1,2}(?:/|$))(?!.*?/\\.{1,2}(?:/|$))[a-z0-9_./-]+(?![\\s\\S])"
+        },
+        "inset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4,
+          "default": 1
+        },
+        "label-offset-x": {
+          "type": "integer",
+          "minimum": -432,
+          "maximum": 432,
+          "default": 0
+        }
+      }
+    },
+    "nativeNode": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "text"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "binding": {
+              "$ref": "#/$defs/binding"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "source",
+            "template",
+            "page-state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "list"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "template": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object"
+            },
+            "page-state": {
+              "type": "string"
+            },
+            "selection-state": {
+              "type": "string"
+            },
+            "page-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64,
+              "default": 6
+            },
+            "filter": {
+              "$ref": "#/$defs/list-filter"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "row-height"
+              ],
+              "not": {
+                "required": [
+                  "slots"
+                ]
+              }
+            },
+            {
+              "required": [
+                "slots"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "row-height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "page-size"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "asset"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "image"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "asset": {
+              "type": "string"
+            },
+            "fit": {
+              "type": "string",
+              "enum": [
+                "contain",
+                "cover",
+                "stretch"
+              ]
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "required": [
+                  "width",
+                  "height"
+                ]
+              },
+              "then": {
+                "required": [
+                  "fit"
+                ]
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "fit"
+                ]
+              },
+              "then": {
+                "required": [
+                  "width"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "style"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "item"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "item"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "item": {
+              "type": "string"
+            },
+            "show-tooltip": {
+              "type": "boolean",
+              "default": true
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "actions"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "button"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "skin": {
+              "$ref": "#/$defs/button-skin"
+            },
+            "role": {
+              "type": "string",
+              "enum": [
+                "action",
+                "exit"
+              ],
+              "default": "action"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "input"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "state": {
+              "type": "string"
+            },
+            "max-length": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4096,
+              "default": 64
+            },
+            "multiline": {
+              "type": "boolean",
+              "default": false
+            },
+            "label-visible": {
+              "type": "boolean",
+              "default": true
+            },
+            "multiline-height": {
+              "type": "integer",
+              "minimum": 20,
+              "maximum": 512,
+              "default": 48
+            },
+            "max-lines": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64,
+              "default": 3
+            },
+            "appearance": {
+              "$ref": "#/$defs/input-appearance"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          },
+          "dependentSchemas": {
+            "multiline-height": {
+              "required": [
+                "multiline"
+              ],
+              "properties": {
+                "multiline": {
+                  "const": true
+                }
+              }
+            },
+            "max-lines": {
+              "required": [
+                "multiline"
+              ],
+              "properties": {
+                "multiline": {
+                  "const": true
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "checkbox"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "state": {
+              "type": "string"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state",
+            "options"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "select"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "state": {
+              "type": "string"
+            },
+            "options": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/text"
+              },
+              "minProperties": 1,
+              "maxProperties": 64
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "slider"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "state": {
+              "type": "string"
+            },
+            "min": {
+              "type": "number",
+              "default": 0.0
+            },
+            "max": {
+              "type": "number",
+              "default": 100.0
+            },
+            "step": {
+              "type": "number",
+              "default": 1.0
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "key"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "template"
+            },
+            "key": {
+              "type": "string"
+            },
+            "params": {
+              "type": "object"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            }
+          }
+        }
+      ]
+    },
+    "canvasNode": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "text"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "binding": {
+              "$ref": "#/$defs/binding"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            },
+            "align": {
+              "type": "string",
+              "enum": [
+                "left",
+                "center",
+                "right"
+              ],
+              "default": "left"
+            },
+            "overflow": {
+              "type": "string",
+              "enum": [
+                "error",
+                "clip"
+              ],
+              "default": "error"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "actions"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "hit-area"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 9,
+              "maximum": 4095,
+              "multipleOf": 9
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "target": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "if": {
+            "required": [
+              "target"
+            ]
+          },
+          "then": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "x"
+                  ]
+                },
+                {
+                  "required": [
+                    "y"
+                  ]
+                },
+                {
+                  "required": [
+                    "width"
+                  ]
+                },
+                {
+                  "required": [
+                    "height"
+                  ]
+                }
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "width",
+              "height"
+            ]
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "elements"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "group"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "elements": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/canvasNode"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "source",
+            "template",
+            "page-state"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "list"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "template": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object"
+            },
+            "page-state": {
+              "type": "string"
+            },
+            "selection-state": {
+              "type": "string"
+            },
+            "page-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64,
+              "default": 6
+            },
+            "row-height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "slots": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/list-slot"
+              },
+              "minItems": 1,
+              "maxItems": 64
+            },
+            "filter": {
+              "$ref": "#/$defs/list-filter"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "row-height"
+              ],
+              "not": {
+                "required": [
+                  "slots"
+                ]
+              }
+            },
+            {
+              "required": [
+                "slots"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "row-height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "page-size"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "asset"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "image"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "asset": {
+              "type": "string"
+            },
+            "fit": {
+              "type": "string",
+              "enum": [
+                "contain",
+                "cover",
+                "stretch"
+              ]
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "required": [
+                  "width",
+                  "height"
+                ]
+              },
+              "then": {
+                "required": [
+                  "fit"
+                ]
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "fit"
+                ]
+              },
+              "then": {
+                "required": [
+                  "width"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "height"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "style"
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "width",
+            "height",
+            "value",
+            "max"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "meter"
+            },
+            "text": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 864
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4095
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "value": {
+              "$ref": "#/$defs/binding"
+            },
+            "max": {
+              "$ref": "#/$defs/binding"
+            },
+            "fill": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7,
+              "default": "#FFFFFF"
+            },
+            "track": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}(?![\\s\\S])",
+              "minLength": 7,
+              "maxLength": 7,
+              "default": "#333333"
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "font": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font-size": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "item"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "item"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            },
+            "item": {
+              "type": "string"
+            },
+            "show-tooltip": {
+              "type": "boolean",
+              "default": true
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/variant"
+              },
+              "maxItems": 32
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/action"
+              }
+            },
+            "tooltip": {
+              "$ref": "#/$defs/text"
+            },
+            "show-count": {
+              "type": "boolean",
+              "default": true
+            },
+            "size": {
+              "type": "integer",
+              "minimum": 18,
+              "maximum": 864,
+              "multipleOf": 18,
+              "default": 18
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "type",
+            "key"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "const": "template"
+            },
+            "key": {
+              "type": "string"
+            },
+            "params": {
+              "type": "object"
+            },
+            "visible": {
+              "$ref": "#/$defs/condition"
+            },
+            "enabled": {
+              "$ref": "#/$defs/condition"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 864,
+              "default": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4095,
+              "default": 0
+            }
+          }
+        }
+      ]
+    },
+    "page": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "type": "string",
+              "const": "native"
+            },
+            "title": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "skin": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object"
+            },
+            "content": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/slotContent"
+              },
+              "propertyNames": {
+                "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+              }
+            },
+            "frame": {
+              "$ref": "#/$defs/frame"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 90,
+              "maximum": 864,
+              "default": 360
+            },
+            "components": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/nativeNode"
+              }
+            },
+            "columns": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2147483647,
+              "default": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "not": {
+                  "required": [
+                    "skin"
+                  ]
+                }
+              },
+              "then": {
+                "required": [
+                  "components"
+                ]
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "skin"
+                ]
+              },
+              "then": {
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "title"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "frame"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "modal"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "width"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "columns"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "components"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "elements"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "popups"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "native-body-position"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "height"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "type": "string",
+              "const": "canvas"
+            },
+            "title": {
+              "$ref": "#/$defs/text",
+              "default": ""
+            },
+            "skin": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object"
+            },
+            "content": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/slotContent"
+              },
+              "propertyNames": {
+                "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+              }
+            },
+            "frame": {
+              "$ref": "#/$defs/frame"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 90,
+              "maximum": 864,
+              "default": 432
+            },
+            "elements": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/canvasNode"
+              }
+            },
+            "components": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/nativeNode"
+              }
+            },
+            "popups": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/popup"
+              },
+              "propertyNames": {
+                "pattern": "^[a-z0-9][a-z0-9_.-]*(?![\\s\\S])"
+              }
+            },
+            "modal": {
+              "$ref": "#/$defs/modal"
+            },
+            "columns": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2147483647,
+              "default": 1
+            },
+            "native-body-position": {
+              "type": "string",
+              "enum": [
+                "before-canvas",
+                "after-canvas"
+              ],
+              "default": "after-canvas"
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 9,
+              "maximum": 4095,
+              "multipleOf": 9
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "not": {
+                  "required": [
+                    "skin"
+                  ]
+                }
+              },
+              "then": {
+                "required": [
+                  "elements"
+                ]
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "skin"
+                ]
+              },
+              "then": {
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "title"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "frame"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "modal"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "width"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "columns"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "components"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "elements"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "popups"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "native-body-position"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "height"
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "popups"
+                ],
+                "properties": {
+                  "popups": {
+                    "minProperties": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "components": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "required": [
+                  "modal"
+                ]
+              },
+              "then": {
+                "required": [
+                  "components"
+                ],
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "frame"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "height"
+                      ]
+                    }
+                  ]
+                },
+                "properties": {
+                  "popups": {
+                    "maxProperties": 0
+                  },
+                  "native-body-position": {
+                    "const": "after-canvas"
+                  },
+                  "components": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

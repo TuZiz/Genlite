@@ -1,0 +1,9 @@
+{
+  "font-sha256": "e2dc97873d719bd50924329e89b0e3659c69bcac5c884007f6eab709fc1749a9",
+  "same-as-xerr": true,
+  "pack-files": 477,
+  "pack-json-parsed": true,
+  "engine": "installed Rafter-dialog.jar",
+  "runtime-tested": false,
+  "business-actions-executed": false
+}

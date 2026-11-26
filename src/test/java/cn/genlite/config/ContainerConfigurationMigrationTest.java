@@ -19,12 +19,26 @@ class ContainerConfigurationMigrationTest {
         assertFalse(y.contains("elements.C"));assertFalse(y.contains("elements.M"));assertEquals("preserved",y.getString("custom-field"));
         String once=Files.readString(path);ContainerConfigurationMigration.upgrade(path,"gui/generator.yml",y,null);assertEquals(once,Files.readString(path));
     }
-    @Test void collectorAndWarehouseHaveOnlyStockAndCloseActions() throws Exception {
+    @Test void collectorClosesAndWarehouseReturnsToOverview() throws Exception {
         for(String name:List.of("collector","warehouse")) {
             Path path=directory.resolve(name+".yml");var y=new YamlConfiguration();y.load(Path.of("src/main/resources/gui/"+name+".yml").toFile());y.set("schema-version",1);y.save(path.toFile());
             ContainerConfigurationMigration.upgrade(path,"gui/"+name+".yml",y,getClass().getResourceAsStream("/gui/"+name+".yml"));
             Set<String> actions=new HashSet<>();for(String key:y.getConfigurationSection("elements").getKeys(false)) actions.add(y.getString("elements."+key+".action"));
-            assertEquals(Set.of("stock","close"),actions);assertEquals('X',y.getStringList("shape").getLast().charAt(4));
+            assertEquals(Set.of("stock",name.equals("warehouse")?"overview":"close"),actions);assertEquals('X',y.getStringList("shape").getLast().charAt(4));
         }
+    }
+    @Test void warehouseRevisionTwoKeepsCustomLayoutTextUnknownKeysAndComments() throws Exception {
+        Path path=directory.resolve("warehouse-custom.yml");var y=new YamlConfiguration();y.options().parseComments(true);
+        y.load(Path.of("src/main/resources/gui/warehouse.yml").toFile());y.set("schema-version",2);
+        y.set("elements.X.action","close");y.set("elements.O.name","<#AABBCC>自定义库存");
+        y.set("custom-field",42);y.setComments("custom-field",List.of("保留自定义注释"));y.save(path.toFile());
+        String before=Files.readString(path);var shape=y.getStringList("shape");
+        ContainerConfigurationMigration.upgrade(path,"gui/warehouse.yml",y,getClass().getResourceAsStream("/gui/warehouse.yml"));
+        assertEquals(3,y.getInt("schema-version"));assertEquals(shape,y.getStringList("shape"));
+        assertEquals("overview",y.getString("elements.X.action"));assertEquals("ARROW",y.getString("elements.X.material"));
+        assertEquals("<#AABBCC>自定义库存",y.getString("elements.O.name"));assertEquals(42,y.getInt("custom-field"));
+        assertTrue(Files.readString(path).contains("保留自定义注释"));
+        assertEquals(before,Files.readString(path.resolveSibling(path.getFileName()+".container-v2.bak")));
+        String once=Files.readString(path);ContainerConfigurationMigration.upgrade(path,"gui/warehouse.yml",y,null);assertEquals(once,Files.readString(path));
     }
 }

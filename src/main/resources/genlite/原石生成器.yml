@@ -12,6 +12,7 @@ base-value: 6
 
 # 实际物品名称与 Lore 由 CraftEngine 定义。
 ce-item-version: 1
+shared-energy-version: 1
 
 # 全息字每秒更新一次；height 为相对方块底面的高度，范围 1..4 格。
 # 支持 <machine> <level> <status> <fuel> <fuel_capacity> <input> <seconds> <count> <value> <used_slots> <slots> <mode> <binding> <locked> <paused>
@@ -23,7 +24,7 @@ hologram:
   lines:
     - '<machine>'
     - '<status> <#5C6B73>| <#E0F7FA><mode>'
-    - '<#FFB75E>🔥 <#FFE0B2>燃料：<#FFF6B7><fuel><#7F8C8D>/<#FFB75E><fuel_capacity>'
+    - '<#FFB75E>能源：<fuel_source> <#94A3B8>· <available_energy>'
 
 # 每个燃料物品兑换的燃料单位；只在实际生产时消耗。
 fuel:

@@ -202,3 +202,8 @@ DSB 价值以机器 UUID 和持久 revision 提交绝对值，拆除提交 value
 - MachineHolograms 创建 TextDisplay 时关闭文字阴影、关闭默认背景并显式设置 ARGB 00000000 全透明背景；文字内容、位置、朝向与家园开关逻辑不变，依然在机器所有权区域创建实体。
 - Maven -Dtest=MachineTextTest,HomeHologramSettingsTest package 通过；正式 JAR 只含运行代码与资源，无 Paper/Bukkit API、JUnit 或源码。新 JAR 已备份后同步到 plugins/update/Genlite-1.0.0.jar，并回读确认 SHA-256 一致，活动 JAR 不变。
 - 未启动、重载服务器，未读写机器/玩家存档；实际客户端视觉待正常重启后验收。部署记录见 target/verification/hologram-no-shadow-deployment.json。
+# Minecraft 26.2 编译兼容检查（2026-11-01）
+
+构建基线改为 Paper API 26.2.build.126-stable，插件 api-version 改为 26.2，Java 仍为 25。移开旧 classes/test-classes 后重新编译打包，135 项测试通过，无失败、错误或跳过。未新增版本适配层或改动业务 API。
+
+本地 CraftEngine 26.9.2 包含 v26_2 适配代码；DreamSkyblock 1.0-SNAPSHOT 描述为 api-version 26.2、folia-supported false。这些是静态证据，不代表已完成服务端运行验收。未启动、停止或重载服务器，未读取或修改玩家/机器存档；26.2 实服 GUI、放置/拆卸、生产传输及资源包显示待验收，26.3 本轮未重复验证，Folia 不作实测兼容承诺。

@@ -21,7 +21,7 @@ class RetiredSmeltersTest {
         var rules=TestRules.load();assertEquals(4,rules.types().size());assertFalse(rules.types().containsKey("basic_smelter"));
         assertEquals("minecraft:iron_ingot",rules.types().get("iron_generator").output());
         for(var entry:rules.types().entrySet()) for(var costs:entry.getValue().upgrades().values()) {
-            if(entry.getKey().equals("resource_collector")) assertTrue(costs.keySet().stream().allMatch(id -> id.startsWith("minecraft:")));
+            if(entry.getKey().equals("resource_collector")) assertTrue(costs.keySet().stream().allMatch(id -> id.startsWith("genlite:")));
             else assertEquals(Set.of("genlite:basic_upgrade_unit"),costs.keySet());
         }
     }

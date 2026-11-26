@@ -1,79 +1,148 @@
+level-wording-version: 1
 # ==========================================
 #          GenLite 全局语言与标签配置
 #   统一全服视觉色彩，移除斜体冗余标签
 # ==========================================
 schema-version: 4
+warehouse-overview-version: 1
+warehouse-overview:
+  empty: '<#C5D0C3>仓库暂无物品'
 fuel-info-version: 1
 presentation-version: 1
 upgrade-item-version: 1
 fuel-menu-version: 1
+hologram-settings-version: 1
+logistics-version: 1
+manual-binding-version: 1
+shared-energy-version: 1
 
-# ── 错误与限制提示 (柔和珊瑚红 #FF6B6B + 冰晶白正文 #E0F7FA) ──
-permission: '<#FF6B6B>✖ <#E0F7FA>你没有权限操作这台机器。'
-locked: '<#FF6B6B>🔒 <#E0F7FA>机器已锁定，仅 <#FFD700>放置者 <#E0F7FA>本人可操作。'
-unavailable: '<#FF6B6B>✖ <#E0F7FA>系统尚未就绪或数据保存失败，请稍后重试。'
-missing: '<#FF6B6B>✖ <#E0F7FA>目标机器已不存在或已被拆除。'
-full: '<#FF6B6B>✖ <#E0F7FA>机器内部存储空间已满，请及时清理。'
-invalid-shell: '<#FF6B6B>⚠ <#E0F7FA>机器数据校验异常或尚未完成拆除，请联系管理员处理。'
-range: '<#FF6B6B>✖ <#E0F7FA>超出连接范围！仅限同岛屿 <#FFB75E>8×8 <#E0F7FA>内且高度差不超过 <#FFB75E>4 格 <#E0F7FA>的收集器。'
-world: '<#FF6B6B>✖ <#E0F7FA>该机器仅限在 <#FFD700>个人家园 <#E0F7FA>内放置使用。'
-materials: '<#FF6B6B>✖ <#E0F7FA>升级所需材料不足，请悬停升级按钮查看详情。'
-inventory-full: '<#FF6B6B>✖ <#E0F7FA>背包空间不足！未装下的物品已保留在原容器，其余将在腾出空位后自动发放。'
-unsupported-item: '<#FF6B6B>✖ <#E0F7FA>仅支持存入标准原版资源，无法存入带有附魔、耐久或特殊属性的数据物品。'
-fuel-invalid: '<#FFB75E>请放入这台生成器使用的燃料，其他物品无法填充。'
+# ── 错误与限制提示 (珊瑚红 #FF6B6B + 亮灰白正文 #E2E8F0) ──
+permission: '<#FF6B6B>✖ <#E2E8F0>你没有权限操作这台机器。'
+locked: '<#FF6B6B>🔒 <#E2E8F0>机器已锁定，仅 <#FFF6B7>放置者 <#E2E8F0>本人可操作。'
+unavailable: '<#FF6B6B>✖ <#E2E8F0>系统尚未就绪或数据保存失败，请稍后重试。'
+missing: '<#FF6B6B>✖ <#E2E8F0>目标机器已不存在或已被拆除。'
+full: '<#FF6B6B>✖ <#E2E8F0>机器内部存储空间已满，请及时清理。'
+invalid-shell: '<#FF6B6B>⚠ <#E2E8F0>机器数据校验异常或尚未完成拆除，请联系管理员处理。'
+range: '<#FF6B6B>✖ <#E2E8F0>请绑定<#FFF6B7>同一空岛、同一世界<#E2E8F0>内的一台生产机器和一个物流核心。'
+world: '<#FF6B6B>✖ <#E2E8F0>该机器仅限在 <#FFF6B7>个人家园 <#E2E8F0>内放置使用。'
+materials: '<#FF6B6B>✖ <#E2E8F0>升级所需材料不足，请悬停升级按钮查看详情。'
+inventory-full: '<#FF6B6B>✖ <#E2E8F0>背包空间不足！未装下的物品已保留在原容器，其余将在腾出空位后自动发放。'
+unsupported-item: '<#FF6B6B>✖ <#E2E8F0>仅支持存入标准原版资源，无法存入带有附魔、耐久或特殊属性的数据物品。'
+fuel-invalid: '<#FF6B6B>✖ <#E2E8F0>请放入该设备支持的专用燃料，其他物品无法填充。'
 
-# ── 警告与冷却提示 (暖金 #FFB75E + 冰晶白正文 #E0F7FA) ──
-busy: '<#FFB75E>⏳ <#E0F7FA>操作正在处理中，请勿频繁点击。'
-empty: '<#89F7FE>ℹ <#C2E9FB>当前容器内没有可以取出的物品。'
-max-level: '<#FFB75E>✦ <#E0F7FA>该机器已达 <#FFD700>最高等级<#E0F7FA>，或暂不支持升级。'
-quarantined: '<#FFB75E>⚠ <#E0F7FA>检测到异常中断的发放记录，已触发防刷保护锁定，请联系管理员核实。'
+# ── 警告与冷却提示 (暖金 #FFB75E + 亮灰白正文 #E2E8F0) ──
+busy: '<#FFB75E>⏳ <#E2E8F0>操作正在处理中，请勿频繁点击。'
+empty: '<#89F7FE>ℹ <#E2E8F0>当前容器内没有可以取出的物品。'
+max-level: '<#FFB75E>✦ <#E2E8F0>该机器已达 <#FFF6B7>最高等级<#E2E8F0>，或暂不支持升级。'
+quarantined: '<#FFB75E>⚠ <#E2E8F0>检测到异常中断的发放记录，已触发防刷保护锁定，请联系管理员核实。'
+collector-required: '<#E8C878>▪ <#E2E8F0>自动入库需先绑定物流核心；<#E8C878>自动出售<#E2E8F0>的解锁条件可在输出按钮查看。'
+supply-locked: '<#FFB75E>🔒 <#E2E8F0>需将物流核心升至 <#FFF6B7>2级 <#E2E8F0>后，方可解锁燃料仓与统一供能。'
 
-# ── 成功与引导提示 (薄荷绿 #A8FF78 + 冰蓝高亮 #89F7FE) ──
-done: '<#A8FF78>✔ <#E0F7FA>操作已成功执行。'
-selected: '<#A8FF78>✔ <#E0F7FA>已选定当前机器，请持绑定工具 <#FFF9C4>[右键] <#E0F7FA>目标生成器或收集器。'
-bound: '<#A8FF78>🔗 <#E0F7FA>设备连接成功！请前往生成器面板将输出模式切换为 <#89F7FE>[传输至收集器]<#E0F7FA>。'
-queued: '<#A8FF78>✔ <#E0F7FA>待发物品已进入队列，将在背包腾出空间时自动放入。'
+# ── 成功与引导提示 (薄荷绿 #A8FF78 + 亮黄交互 #FFF6B7) ──
+done: '<#A8FF78>✔ <#E2E8F0>操作已成功执行。'
+selected: '<#A8FF78>✔ <#E2E8F0>已选定当前机器，持绑定工具 <#FFF6B7>右键<#E2E8F0>另一端设备完成绑定。'
+bound: '<#A8FF78>✔ <#E2E8F0>设备绑定成功！产出模式已自动切换为 <#78FFD6>自动入库<#E2E8F0>。'
+queued: '<#A8FF78>✔ <#E2E8F0>待发物品已进入队列，将在背包腾出空间时自动放入。'
 
 # ── 指令与全息字提示 ──
-usage: '<#FFB75E>✦ <#FFF9C4>/genlite warehouse <#E0F7FA>打开中央仓库 <#7F8C8D>| <#FFF9C4>/genlite give <物品ID> [数量] <#E0F7FA>管理发放'
+usage: '<#FFB75E>✦ <#FFF6B7>/genlite warehouse <#E2E8F0>打开中央仓库 <#64748B>┃ <#FFF6B7>/genlite give <物品ID> [数量] <#E2E8F0>管理发放'
 holograms:
-  enabled: '<#A8FF78>✔ <#E0F7FA>已开启本家园的机器全息悬浮字。'
-  disabled: '<#90A4AE>✖ <#C2E9FB>已关闭本家园的机器全息悬浮字，机器将继续照常运行。'
-  no-home: '<#FF6B6B>✖ <#E0F7FA>仅限 <#FFD700>家园主人 <#E0F7FA>可切换本家园的机器全息字显示。'
-  failed: '<#FF6B6B>✖ <#E0F7FA>全息字设置保存失败，请稍后重试或联系管理员。'
-hologram-settings-version: 1
+  enabled: '<#A8FF78>✔ <#E2E8F0>已开启本家园的机器全息悬浮字。'
+  disabled: '<#94A3B8>✖ <#CBD5E1>已关闭本家园的机器全息悬浮字，机器将继续照常运行。'
+  no-home: '<#FF6B6B>✖ <#E2E8F0>仅限 <#FFF6B7>家园主人 <#E2E8F0>可切换本家园的机器全息字显示。'
+  failed: '<#FF6B6B>✖ <#E2E8F0>全息字设置保存失败，请稍后重试或联系管理员。'
 
-# ── 状态与模式标签 (适用于 GUI 菜单与全息字显示) ──
+# ── 状态、模式与物流标签 (内嵌于 GUI 菜单与准星 HUD) ──
 status:
   running: '<#A8FF78>● 运转中'
-  paused: '<#90A4AE>⏸ 已暂停'
+  paused: '<#94A3B8>⏸ 已暂停'
+  sale_pending: '<#E8C878>正在结算'
+  sale_unavailable: '<#E58A82>出售暂停'
   no_fuel: '<#FF6B6B>⚡ 燃料耗尽'
 
 mode:
+  auto_sell: '<#8BCB88>自动出售'
   drop: '<#FFB75E>⏏ 原地掉落'
-  warehouse: '<#89F7FE>📥 存入中央仓库'
-  collector: '<#78FFD6>🔗 传输至收集器'
+  warehouse: '<#89F7FE>📦 自动入库'
+  collector: '<#78FFD6>✦ 自动入库'
+
+logistics:
+  locked: '<#64748B>🔒 <#94A3B8>2级 解锁'
+  enabled: '<#A8FF78>● 已开启'
+  disabled: '<#94A3B8>○ 已关闭'
 
 'yes': '<#A8FF78>✔ 是'
-'no': '<#90A4AE>✖ 否'
-none: '<#7F8C8D>未绑定'
+'no': '<#94A3B8>✖ 否'
+none: '<#64748B>未接入'
 
-# ── 升级材料与物品标签 (与菜单面板前缀、色系保持一致) ──
-cost-line: ' <#89F7FE>▪ <item> <#7F8C8D>×<#FFD700><amount>'
-upgrade-cost-line: ' <#89F7FE>▪ <item> <#C2E9FB>需 <#FFD700><amount> <#C2E9FB>个 <#7F8C8D>(拥有: <#A8FF78><owned><#7F8C8D>)'
+# ── 升级材料与物品标签 (与菜单面板 U 升级按钮无缝衔接) ──
+cost-line: '  <#64748B>├─ <item> <#64748B>×<#FFF6B7><amount>'
+upgrade-cost-line: '  <#64748B>▪ <item> <#94A3B8>需 <#FFF6B7><amount> <#94A3B8>个 <#64748B>(拥有: <#A8FF78><owned><#64748B>)'
 
 item-labels:
   genlite:fuel: '<#FFB75E>普通燃料[煤炭级]'
   genlite:basic_upgrade_unit: '<#78FFD6>初级升级单元'
-  minecraft:cobblestone: '<#E0F7FA>原石'
+  minecraft:cobblestone: '<#CBD5E1>原石'
   minecraft:oak_log: '<#FFB75E>橡木原木'
-  minecraft:iron_ingot: '<#FFFFFF>铁锭'
+  minecraft:iron_ingot: '<#F8FAFC>铁锭'
   minecraft:chest: '<#FFE082>箱子'
   genlite:gear: '<#FFB75E>铁环'
   genlite:copper_coil: '<#FF8E53>铜丝'
-  genlite:mechanical_parts: '<#FFD700>铁片'
+  genlite:mechanical_parts: '<#FFF6B7>铁片'
   genlite:storage_module: '<#89F7FE>木箱'
-  genlite:industrial_chip: '<#A1C4FD>晶片'
+  genlite:industrial_chip: '<#38BDF8>晶片'
   genlite:refined_alloy: '<#D4A5FF>合金'
-  genlite:ancient_core: '<#FF8E8E>远古核心'
-collector-required: '<#FFB75E>请先使用绑定工具绑定有效收集器，再切换传输方式。'
+  genlite:ancient_core: '<#FF6B6B>远古核心'
+
+energy:
+  local: '<#FFF6B7>本机燃料'
+  core: '<#78FFD6>物流核心'
+
+# 自动出售：价格跟随 StarMarket；不使用玩家挂单价。
+auto-sell-version: 2
+sale-notice-version: 3
+sale-unavailable: '<#E58A82>✖ <#E2E8F0>该产物暂不能自动出售。<#94A3B8>请管理员检查交易行回收价与 Vault 金币服务。'
+sale-buffer: '<#E8C878>▪ <#E2E8F0>机器仍有缓存产物。<#94A3B8>请先切回原地掉落，等缓存排出后再开启自动出售。'
+sale-recovery-invalid: '<#E58A82>✖ <#E2E8F0>这笔记录不存在或无需人工核对。<#94A3B8>使用 /genlite sales pending 查看。'
+sale:
+  notices:
+    enabled: '<#8BCB88>✓ <#CBD5E1>已开启自动出售收益提示，<#E8C878>每 10 分钟<#CBD5E1>汇总一次。'
+    disabled: '<#94A3B8>○ <#CBD5E1>已关闭自动出售收益提示，<#94A3B8>出售和金币到账不受影响。'
+  income-summary: '<#00F5D4><bold>+<amount></bold> <#64748B>│ <#CBD5E1>当前余额：<#FBBF24><bold><balance></bold> <#64748B>（自动出售）'
+  no-price: '<#94A3B8>暂不可售'
+  owner-unknown: '<#CBD5E1>放置者（姓名未缓存）'
+  state:
+    ready: '<#8BCB88>运行中'
+    locked: '<#E8C878>升级后解锁'
+    disabled: '<#94A3B8>功能已关闭'
+    unavailable: '<#E58A82>回收服务不可用'
+    settling: '<#E8C878>等待入账'
+    checking: '<#E8C878>结算待核对'
+  pending-empty: '<#8BCB88>✓ <#E2E8F0>当前没有待结算记录。'
+  pending-heading: '<#E8C878>▪ 自动出售待结算 <#94A3B8>（最多显示 20 笔）'
+  pending-line: '<#E8C878><request> <#94A3B8>│ <state><newline><#94A3B8>收款 UUID <#CBD5E1><payee> <#94A3B8>· <#E8C878><coins> 金币'
+  pending-more: '<#94A3B8>还有更多待结算记录，完整编号请查看服务端状态文件与日志。'
+  recovered: '<#8BCB88>✓ <#E2E8F0>核对决定已保存。<#94A3B8>received 记为已入账；retry 将重试原金额。'
+  help-heading: '<#E8C878>▪ 自动出售结算管理'
+  help-pending: '<#E8C878>/genlite sales pending <#94A3B8>查看待结算记录'
+  help-retry: '<#E8C878>/genlite sales resolve 〈编号〉 retry <#94A3B8>确认未入账后重试'
+  help-received: '<#E8C878>/genlite sales resolve 〈编号〉 received <#94A3B8>确认已入账，不再支付'
+  help-warning: '<#E58A82>先核对经济流水。<#CBD5E1>无法确认是否入账时，请保留记录，勿盲目重试。'
+
+# 燃料压制机的准星提示和机顶全息字。剩余秒数与库存由机器状态提供。
+fuel-press:
+  bind-required: '<#E8C878>▪ <#E2E8F0>请用<#FFF6B7>绑定工具<#E2E8F0>连接压制机和已解锁燃料仓的物流核心。'
+  bound: '<#A8FF78>✔ <#E2E8F0>压制机已绑定，输出已切换到 <#78FFD6>核心燃料仓<#E2E8F0>。'
+  status:
+    pressing: '<#A8D88A>压制中 <#E9C489>· 剩 <remaining> 秒'
+    needs_straw: '<#E9C489>待投料 <#D8CBBB>· 还差 <missing> 份'
+    full: '<#F2A68F>成品已满 <#D8CBBB>· 请取出燃料'
+    paused: '<#ADB7AF>已暂停'
+  hud:
+    - '<machine> <#74847A>┃ <status>'
+    - '<#E9C489><batch_input> 稻草 <#A7B0A9>→ <#E9C489><batch_output> 普通燃料 <#A7B0A9>· 每批 <batch_seconds> 秒'
+    - '<#CBD5CC>待压稻草 <#FAE1A9><input>/<capacity> <#74847A>┃ <#CBD5CC>可取燃料 <#FAE1A9><buffer>/<capacity>'
+  hologram:
+    - '<machine>'
+    - '<status>'
+    - '<#E9C489>稻草 <input> <#74847A>│ <#E9C489>燃料 <buffer>'

@@ -1,0 +1,31 @@
+{
+  "menu": "genlite:warehouse-preview",
+  "page": "next",
+  "fidelity": "offline-design-proof-not-minecraft-screenshot",
+  "actions": "not-executed",
+  "used-stubs": [],
+  "approximations": [
+    "Client viewport, scrolling, hover and GUI scaling are not simulated"
+  ],
+  "source-fingerprints": {
+    "config.yml": "19a399713934be8a0e15e1784ad941c7a208f5cb8516fae9806bdf64a53f5870",
+    "core/menus/warehouse.yml": "6fe7a2d249a359305982be1865ad7b1fad6ec5f4233b4aa97ea9a42ffe68a206",
+    "core/ui/fonts/fusion_pixel.ttf": "e2dc97873d719bd50924329e89b0e3659c69bcac5c884007f6eab709fc1749a9",
+    "core/ui/images/warehouse/ancient_core.png": "7a4f8f2584cd42c0066d77b2e47367fde50d20f6202a6e53e7bcb237b81ba799",
+    "core/ui/images/warehouse/basic_upgrade_unit.png": "7c12ba373bf6b68e9ac05e3c6c693e3b8f8be500abca1fb696d2c0ea726ef5e9",
+    "core/ui/images/warehouse/copper_coil.png": "e8c33036acc00ecae0dfcff87901231792bd5da6286d2272a446e5c84c913f1a",
+    "core/ui/images/warehouse/empty.png": "31a8536130806d3604c7a4045925f9103484b18ee048e92fe2a4f14de8119094",
+    "core/ui/images/warehouse/energy_cell.png": "a1493622c1bd2b340c53b5e949853a2e0cb09f7f8a079a522b6f4fb82dafa18a",
+    "core/ui/images/warehouse/fuel.png": "5ce854042c33c7d9e13357ae238e804cec486a31573ef69c0b60d83954cd06d8",
+    "core/ui/images/warehouse/gear.png": "a35a4b065ed0b8a1c42bdfff7896528637a6c8d82e05156c072965b061e218da",
+    "core/ui/images/warehouse/industrial_chip.png": "225220aa61bc42bb99008e02e10c8ed0ec9a308a1042b7edc4a30e3dda11669e",
+    "core/ui/images/warehouse/machine_frame.png": "a8b2eefe61d0823ee3b19980cdc1e17f159286ea2b3ebff2cde9410cecd6c5f5",
+    "core/ui/images/warehouse/mana_shard.png": "b716d1ceac4c46168312a1b570e0df9cf42f7144517d8b23a7660acb4dc68ce5",
+    "core/ui/images/warehouse/mechanical_parts.png": "2bf10c4550690608ca74c2da8b952eff1a45e4598de1c2f29e3c4a2853359a64",
+    "core/ui/images/warehouse/panel.png": "02769618047195c0032ce172efacc7415684dcfcdc7e9a565faa77c55bd5a766",
+    "core/ui/images/warehouse/refined_alloy.png": "c8b99c54beb60782401a691ac4109139ecf7a7e9a1d90f2da04d02c6b235a623",
+    "core/ui/images/warehouse/selected.png": "c90617db47807bb3e1ecb083100143386742446abbf16b995641cf05c986a145",
+    "core/ui/images/warehouse/storage_module.png": "95bc941b120695708c8471cbfe6c87c1f9e02f005eed387fe6a043d3ad27a44d",
+    "core/ui/theme.yml": "c33ec3cbac6b2e68fc1fbab33adb4e1a5ac8f30da6135cba14729d0f72988bb3"
+  }
+}

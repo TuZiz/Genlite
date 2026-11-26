@@ -1,12 +1,17 @@
 name: Genlite
 version: 1.0.0
 main: cn.genlite.GenlitePlugin
-api-version: '26.3'
+api-version: '26.2'
 folia-supported: true
 depend:
   - CraftEngine
 softdepend:
+  - Vault
+  - Ecolink
+  - StarMarket
+  - PlayerVault
   - DreamSkyblock
+  - Xerr
 commands:
   genlite:
     description: '生成器与收集器'

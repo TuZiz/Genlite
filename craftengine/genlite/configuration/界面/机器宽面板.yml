@@ -1,0 +1,3513 @@
+# 四行机器宽面板，旧版字形保留在原资源文件。
+'schema-version': 1
+'images':
+  'genlite:machine_wide_char_0_0':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_0.png'
+    'char': '􆐀'
+  'genlite:machine_wide_char_1_0':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_0.png'
+    'char': '􆔀'
+  'genlite:machine_wide_char_2_0':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_0.png'
+    'char': '􆘀'
+  'genlite:machine_wide_char_3_0':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_0.png'
+    'char': '􆜀'
+  'genlite:machine_wide_char_0_1':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_1.png'
+    'char': '􆐁'
+  'genlite:machine_wide_char_1_1':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_1.png'
+    'char': '􆔁'
+  'genlite:machine_wide_char_2_1':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_1.png'
+    'char': '􆘁'
+  'genlite:machine_wide_char_3_1':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_1.png'
+    'char': '􆜁'
+  'genlite:machine_wide_char_0_2':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_2.png'
+    'char': '􆐂'
+  'genlite:machine_wide_char_1_2':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_2.png'
+    'char': '􆔂'
+  'genlite:machine_wide_char_2_2':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_2.png'
+    'char': '􆘂'
+  'genlite:machine_wide_char_3_2':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_2.png'
+    'char': '􆜂'
+  'genlite:machine_wide_char_0_3':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_3.png'
+    'char': '􆐃'
+  'genlite:machine_wide_char_1_3':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_3.png'
+    'char': '􆔃'
+  'genlite:machine_wide_char_2_3':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_3.png'
+    'char': '􆘃'
+  'genlite:machine_wide_char_3_3':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_3.png'
+    'char': '􆜃'
+  'genlite:machine_wide_char_0_4':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_4.png'
+    'char': '􆐄'
+  'genlite:machine_wide_char_1_4':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_4.png'
+    'char': '􆔄'
+  'genlite:machine_wide_char_2_4':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_4.png'
+    'char': '􆘄'
+  'genlite:machine_wide_char_3_4':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_4.png'
+    'char': '􆜄'
+  'genlite:machine_wide_char_0_5':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_5.png'
+    'char': '􆐅'
+  'genlite:machine_wide_char_1_5':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_5.png'
+    'char': '􆔅'
+  'genlite:machine_wide_char_2_5':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_5.png'
+    'char': '􆘅'
+  'genlite:machine_wide_char_3_5':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_5.png'
+    'char': '􆜅'
+  'genlite:machine_wide_char_0_6':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_6.png'
+    'char': '􆐆'
+  'genlite:machine_wide_char_1_6':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_6.png'
+    'char': '􆔆'
+  'genlite:machine_wide_char_2_6':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_6.png'
+    'char': '􆘆'
+  'genlite:machine_wide_char_3_6':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_6.png'
+    'char': '􆜆'
+  'genlite:machine_wide_char_0_7':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_7.png'
+    'char': '􆐇'
+  'genlite:machine_wide_char_1_7':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_7.png'
+    'char': '􆔇'
+  'genlite:machine_wide_char_2_7':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_7.png'
+    'char': '􆘇'
+  'genlite:machine_wide_char_3_7':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_7.png'
+    'char': '􆜇'
+  'genlite:machine_wide_char_0_8':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_8.png'
+    'char': '􆐈'
+  'genlite:machine_wide_char_1_8':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_8.png'
+    'char': '􆔈'
+  'genlite:machine_wide_char_2_8':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_8.png'
+    'char': '􆘈'
+  'genlite:machine_wide_char_3_8':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_8.png'
+    'char': '􆜈'
+  'genlite:machine_wide_char_0_9':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_9.png'
+    'char': '􆐉'
+  'genlite:machine_wide_char_1_9':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_9.png'
+    'char': '􆔉'
+  'genlite:machine_wide_char_2_9':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_9.png'
+    'char': '􆘉'
+  'genlite:machine_wide_char_3_9':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_9.png'
+    'char': '􆜉'
+  'genlite:machine_wide_char_0_10':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_10.png'
+    'char': '􆐊'
+  'genlite:machine_wide_char_1_10':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_10.png'
+    'char': '􆔊'
+  'genlite:machine_wide_char_2_10':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_10.png'
+    'char': '􆘊'
+  'genlite:machine_wide_char_3_10':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_10.png'
+    'char': '􆜊'
+  'genlite:machine_wide_char_0_11':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_11.png'
+    'char': '􆐋'
+  'genlite:machine_wide_char_1_11':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_11.png'
+    'char': '􆔋'
+  'genlite:machine_wide_char_2_11':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_11.png'
+    'char': '􆘋'
+  'genlite:machine_wide_char_3_11':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_11.png'
+    'char': '􆜋'
+  'genlite:machine_wide_char_0_12':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_12.png'
+    'char': '􆐌'
+  'genlite:machine_wide_char_1_12':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_12.png'
+    'char': '􆔌'
+  'genlite:machine_wide_char_2_12':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_12.png'
+    'char': '􆘌'
+  'genlite:machine_wide_char_3_12':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_12.png'
+    'char': '􆜌'
+  'genlite:machine_wide_char_0_13':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_13.png'
+    'char': '􆐍'
+  'genlite:machine_wide_char_1_13':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_13.png'
+    'char': '􆔍'
+  'genlite:machine_wide_char_2_13':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_13.png'
+    'char': '􆘍'
+  'genlite:machine_wide_char_3_13':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_13.png'
+    'char': '􆜍'
+  'genlite:machine_wide_char_0_14':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_14.png'
+    'char': '􆐎'
+  'genlite:machine_wide_char_1_14':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_14.png'
+    'char': '􆔎'
+  'genlite:machine_wide_char_2_14':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_14.png'
+    'char': '􆘎'
+  'genlite:machine_wide_char_3_14':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_14.png'
+    'char': '􆜎'
+  'genlite:machine_wide_char_0_15':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_15.png'
+    'char': '􆐏'
+  'genlite:machine_wide_char_1_15':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_15.png'
+    'char': '􆔏'
+  'genlite:machine_wide_char_2_15':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_15.png'
+    'char': '􆘏'
+  'genlite:machine_wide_char_3_15':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_15.png'
+    'char': '􆜏'
+  'genlite:machine_wide_char_0_16':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_16.png'
+    'char': '􆐐'
+  'genlite:machine_wide_char_1_16':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_16.png'
+    'char': '􆔐'
+  'genlite:machine_wide_char_2_16':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_16.png'
+    'char': '􆘐'
+  'genlite:machine_wide_char_3_16':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_16.png'
+    'char': '􆜐'
+  'genlite:machine_wide_char_0_17':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_17.png'
+    'char': '􆐑'
+  'genlite:machine_wide_char_1_17':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_17.png'
+    'char': '􆔑'
+  'genlite:machine_wide_char_2_17':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_17.png'
+    'char': '􆘑'
+  'genlite:machine_wide_char_3_17':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_17.png'
+    'char': '􆜑'
+  'genlite:machine_wide_char_0_18':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_18.png'
+    'char': '􆐒'
+  'genlite:machine_wide_char_1_18':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_18.png'
+    'char': '􆔒'
+  'genlite:machine_wide_char_2_18':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_18.png'
+    'char': '􆘒'
+  'genlite:machine_wide_char_3_18':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_18.png'
+    'char': '􆜒'
+  'genlite:machine_wide_char_0_19':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_19.png'
+    'char': '􆐓'
+  'genlite:machine_wide_char_1_19':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_19.png'
+    'char': '􆔓'
+  'genlite:machine_wide_char_2_19':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_19.png'
+    'char': '􆘓'
+  'genlite:machine_wide_char_3_19':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_19.png'
+    'char': '􆜓'
+  'genlite:machine_wide_char_0_20':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_20.png'
+    'char': '􆐔'
+  'genlite:machine_wide_char_1_20':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_20.png'
+    'char': '􆔔'
+  'genlite:machine_wide_char_2_20':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_20.png'
+    'char': '􆘔'
+  'genlite:machine_wide_char_3_20':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_20.png'
+    'char': '􆜔'
+  'genlite:machine_wide_char_0_21':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_21.png'
+    'char': '􆐕'
+  'genlite:machine_wide_char_1_21':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_21.png'
+    'char': '􆔕'
+  'genlite:machine_wide_char_2_21':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_21.png'
+    'char': '􆘕'
+  'genlite:machine_wide_char_3_21':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_21.png'
+    'char': '􆜕'
+  'genlite:machine_wide_char_0_22':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_22.png'
+    'char': '􆐖'
+  'genlite:machine_wide_char_1_22':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_22.png'
+    'char': '􆔖'
+  'genlite:machine_wide_char_2_22':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_22.png'
+    'char': '􆘖'
+  'genlite:machine_wide_char_3_22':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_22.png'
+    'char': '􆜖'
+  'genlite:machine_wide_char_0_23':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_23.png'
+    'char': '􆐗'
+  'genlite:machine_wide_char_1_23':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_23.png'
+    'char': '􆔗'
+  'genlite:machine_wide_char_2_23':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_23.png'
+    'char': '􆘗'
+  'genlite:machine_wide_char_3_23':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_23.png'
+    'char': '􆜗'
+  'genlite:machine_wide_char_0_24':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_24.png'
+    'char': '􆐘'
+  'genlite:machine_wide_char_1_24':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_24.png'
+    'char': '􆔘'
+  'genlite:machine_wide_char_2_24':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_24.png'
+    'char': '􆘘'
+  'genlite:machine_wide_char_3_24':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_24.png'
+    'char': '􆜘'
+  'genlite:machine_wide_char_0_25':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_25.png'
+    'char': '􆐙'
+  'genlite:machine_wide_char_1_25':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_25.png'
+    'char': '􆔙'
+  'genlite:machine_wide_char_2_25':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_25.png'
+    'char': '􆘙'
+  'genlite:machine_wide_char_3_25':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_25.png'
+    'char': '􆜙'
+  'genlite:machine_wide_char_0_26':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_26.png'
+    'char': '􆐚'
+  'genlite:machine_wide_char_1_26':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_26.png'
+    'char': '􆔚'
+  'genlite:machine_wide_char_2_26':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_26.png'
+    'char': '􆘚'
+  'genlite:machine_wide_char_3_26':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_26.png'
+    'char': '􆜚'
+  'genlite:machine_wide_char_0_27':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_27.png'
+    'char': '􆐛'
+  'genlite:machine_wide_char_1_27':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_27.png'
+    'char': '􆔛'
+  'genlite:machine_wide_char_2_27':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_27.png'
+    'char': '􆘛'
+  'genlite:machine_wide_char_3_27':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_27.png'
+    'char': '􆜛'
+  'genlite:machine_wide_char_0_28':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_28.png'
+    'char': '􆐜'
+  'genlite:machine_wide_char_1_28':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_28.png'
+    'char': '􆔜'
+  'genlite:machine_wide_char_2_28':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_28.png'
+    'char': '􆘜'
+  'genlite:machine_wide_char_3_28':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_28.png'
+    'char': '􆜜'
+  'genlite:machine_wide_char_0_29':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_29.png'
+    'char': '􆐝'
+  'genlite:machine_wide_char_1_29':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_29.png'
+    'char': '􆔝'
+  'genlite:machine_wide_char_2_29':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_29.png'
+    'char': '􆘝'
+  'genlite:machine_wide_char_3_29':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_29.png'
+    'char': '􆜝'
+  'genlite:machine_wide_char_0_30':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_30.png'
+    'char': '􆐞'
+  'genlite:machine_wide_char_1_30':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_30.png'
+    'char': '􆔞'
+  'genlite:machine_wide_char_2_30':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_30.png'
+    'char': '􆘞'
+  'genlite:machine_wide_char_3_30':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_30.png'
+    'char': '􆜞'
+  'genlite:machine_wide_char_0_31':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_31.png'
+    'char': '􆐟'
+  'genlite:machine_wide_char_1_31':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_31.png'
+    'char': '􆔟'
+  'genlite:machine_wide_char_2_31':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_31.png'
+    'char': '􆘟'
+  'genlite:machine_wide_char_3_31':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_31.png'
+    'char': '􆜟'
+  'genlite:machine_wide_char_0_32':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_32.png'
+    'char': '􆐠'
+  'genlite:machine_wide_char_1_32':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_32.png'
+    'char': '􆔠'
+  'genlite:machine_wide_char_2_32':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_32.png'
+    'char': '􆘠'
+  'genlite:machine_wide_char_3_32':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_32.png'
+    'char': '􆜠'
+  'genlite:machine_wide_char_0_33':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_33.png'
+    'char': '􆐡'
+  'genlite:machine_wide_char_1_33':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_33.png'
+    'char': '􆔡'
+  'genlite:machine_wide_char_2_33':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_33.png'
+    'char': '􆘡'
+  'genlite:machine_wide_char_3_33':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_33.png'
+    'char': '􆜡'
+  'genlite:machine_wide_char_0_34':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_34.png'
+    'char': '􆐢'
+  'genlite:machine_wide_char_1_34':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_34.png'
+    'char': '􆔢'
+  'genlite:machine_wide_char_2_34':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_34.png'
+    'char': '􆘢'
+  'genlite:machine_wide_char_3_34':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_34.png'
+    'char': '􆜢'
+  'genlite:machine_wide_char_0_35':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_35.png'
+    'char': '􆐣'
+  'genlite:machine_wide_char_1_35':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_35.png'
+    'char': '􆔣'
+  'genlite:machine_wide_char_2_35':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_35.png'
+    'char': '􆘣'
+  'genlite:machine_wide_char_3_35':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_35.png'
+    'char': '􆜣'
+  'genlite:machine_wide_char_0_36':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_36.png'
+    'char': '􆐤'
+  'genlite:machine_wide_char_1_36':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_36.png'
+    'char': '􆔤'
+  'genlite:machine_wide_char_2_36':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_36.png'
+    'char': '􆘤'
+  'genlite:machine_wide_char_3_36':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_36.png'
+    'char': '􆜤'
+  'genlite:machine_wide_char_0_37':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_37.png'
+    'char': '􆐥'
+  'genlite:machine_wide_char_1_37':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_37.png'
+    'char': '􆔥'
+  'genlite:machine_wide_char_2_37':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_37.png'
+    'char': '􆘥'
+  'genlite:machine_wide_char_3_37':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_37.png'
+    'char': '􆜥'
+  'genlite:machine_wide_char_0_38':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_38.png'
+    'char': '􆐦'
+  'genlite:machine_wide_char_1_38':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_38.png'
+    'char': '􆔦'
+  'genlite:machine_wide_char_2_38':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_38.png'
+    'char': '􆘦'
+  'genlite:machine_wide_char_3_38':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_38.png'
+    'char': '􆜦'
+  'genlite:machine_wide_char_0_39':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_39.png'
+    'char': '􆐧'
+  'genlite:machine_wide_char_1_39':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_39.png'
+    'char': '􆔧'
+  'genlite:machine_wide_char_2_39':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_39.png'
+    'char': '􆘧'
+  'genlite:machine_wide_char_3_39':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_39.png'
+    'char': '􆜧'
+  'genlite:machine_wide_char_0_40':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_40.png'
+    'char': '􆐨'
+  'genlite:machine_wide_char_1_40':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_40.png'
+    'char': '􆔨'
+  'genlite:machine_wide_char_2_40':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_40.png'
+    'char': '􆘨'
+  'genlite:machine_wide_char_3_40':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_40.png'
+    'char': '􆜨'
+  'genlite:machine_wide_char_0_41':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_41.png'
+    'char': '􆐩'
+  'genlite:machine_wide_char_1_41':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_41.png'
+    'char': '􆔩'
+  'genlite:machine_wide_char_2_41':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_41.png'
+    'char': '􆘩'
+  'genlite:machine_wide_char_3_41':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_41.png'
+    'char': '􆜩'
+  'genlite:machine_wide_char_0_42':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_42.png'
+    'char': '􆐪'
+  'genlite:machine_wide_char_1_42':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_42.png'
+    'char': '􆔪'
+  'genlite:machine_wide_char_2_42':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_42.png'
+    'char': '􆘪'
+  'genlite:machine_wide_char_3_42':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_42.png'
+    'char': '􆜪'
+  'genlite:machine_wide_char_0_43':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_43.png'
+    'char': '􆐫'
+  'genlite:machine_wide_char_1_43':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_43.png'
+    'char': '􆔫'
+  'genlite:machine_wide_char_2_43':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_43.png'
+    'char': '􆘫'
+  'genlite:machine_wide_char_3_43':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_43.png'
+    'char': '􆜫'
+  'genlite:machine_wide_char_0_44':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_44.png'
+    'char': '􆐬'
+  'genlite:machine_wide_char_1_44':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_44.png'
+    'char': '􆔬'
+  'genlite:machine_wide_char_2_44':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_44.png'
+    'char': '􆘬'
+  'genlite:machine_wide_char_3_44':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_44.png'
+    'char': '􆜬'
+  'genlite:machine_wide_char_0_45':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_45.png'
+    'char': '􆐭'
+  'genlite:machine_wide_char_1_45':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_45.png'
+    'char': '􆔭'
+  'genlite:machine_wide_char_2_45':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_45.png'
+    'char': '􆘭'
+  'genlite:machine_wide_char_3_45':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_45.png'
+    'char': '􆜭'
+  'genlite:machine_wide_char_0_46':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_46.png'
+    'char': '􆐮'
+  'genlite:machine_wide_char_1_46':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_46.png'
+    'char': '􆔮'
+  'genlite:machine_wide_char_2_46':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_46.png'
+    'char': '􆘮'
+  'genlite:machine_wide_char_3_46':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_46.png'
+    'char': '􆜮'
+  'genlite:machine_wide_char_0_47':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_47.png'
+    'char': '􆐯'
+  'genlite:machine_wide_char_1_47':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_47.png'
+    'char': '􆔯'
+  'genlite:machine_wide_char_2_47':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_47.png'
+    'char': '􆘯'
+  'genlite:machine_wide_char_3_47':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_47.png'
+    'char': '􆜯'
+  'genlite:machine_wide_char_0_48':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_48.png'
+    'char': '􆐰'
+  'genlite:machine_wide_char_1_48':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_48.png'
+    'char': '􆔰'
+  'genlite:machine_wide_char_2_48':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_48.png'
+    'char': '􆘰'
+  'genlite:machine_wide_char_3_48':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_48.png'
+    'char': '􆜰'
+  'genlite:machine_wide_char_0_49':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_49.png'
+    'char': '􆐱'
+  'genlite:machine_wide_char_1_49':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_49.png'
+    'char': '􆔱'
+  'genlite:machine_wide_char_2_49':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_49.png'
+    'char': '􆘱'
+  'genlite:machine_wide_char_3_49':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_49.png'
+    'char': '􆜱'
+  'genlite:machine_wide_char_0_50':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_50.png'
+    'char': '􆐲'
+  'genlite:machine_wide_char_1_50':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_50.png'
+    'char': '􆔲'
+  'genlite:machine_wide_char_2_50':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_50.png'
+    'char': '􆘲'
+  'genlite:machine_wide_char_3_50':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_50.png'
+    'char': '􆜲'
+  'genlite:machine_wide_char_0_51':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_51.png'
+    'char': '􆐳'
+  'genlite:machine_wide_char_1_51':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_51.png'
+    'char': '􆔳'
+  'genlite:machine_wide_char_2_51':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_51.png'
+    'char': '􆘳'
+  'genlite:machine_wide_char_3_51':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_51.png'
+    'char': '􆜳'
+  'genlite:machine_wide_char_0_52':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_52.png'
+    'char': '􆐴'
+  'genlite:machine_wide_char_1_52':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_52.png'
+    'char': '􆔴'
+  'genlite:machine_wide_char_2_52':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_52.png'
+    'char': '􆘴'
+  'genlite:machine_wide_char_3_52':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_52.png'
+    'char': '􆜴'
+  'genlite:machine_wide_char_0_53':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_53.png'
+    'char': '􆐵'
+  'genlite:machine_wide_char_1_53':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_53.png'
+    'char': '􆔵'
+  'genlite:machine_wide_char_2_53':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_53.png'
+    'char': '􆘵'
+  'genlite:machine_wide_char_3_53':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_53.png'
+    'char': '􆜵'
+  'genlite:machine_wide_char_0_54':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_54.png'
+    'char': '􆐶'
+  'genlite:machine_wide_char_1_54':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_54.png'
+    'char': '􆔶'
+  'genlite:machine_wide_char_2_54':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_54.png'
+    'char': '􆘶'
+  'genlite:machine_wide_char_3_54':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_54.png'
+    'char': '􆜶'
+  'genlite:machine_wide_char_0_55':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_55.png'
+    'char': '􆐷'
+  'genlite:machine_wide_char_1_55':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_55.png'
+    'char': '􆔷'
+  'genlite:machine_wide_char_2_55':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_55.png'
+    'char': '􆘷'
+  'genlite:machine_wide_char_3_55':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_55.png'
+    'char': '􆜷'
+  'genlite:machine_wide_char_0_56':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_56.png'
+    'char': '􆐸'
+  'genlite:machine_wide_char_1_56':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_56.png'
+    'char': '􆔸'
+  'genlite:machine_wide_char_2_56':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_56.png'
+    'char': '􆘸'
+  'genlite:machine_wide_char_3_56':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_56.png'
+    'char': '􆜸'
+  'genlite:machine_wide_char_0_57':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_57.png'
+    'char': '􆐹'
+  'genlite:machine_wide_char_1_57':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_57.png'
+    'char': '􆔹'
+  'genlite:machine_wide_char_2_57':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_57.png'
+    'char': '􆘹'
+  'genlite:machine_wide_char_3_57':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_57.png'
+    'char': '􆜹'
+  'genlite:machine_wide_char_0_58':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_58.png'
+    'char': '􆐺'
+  'genlite:machine_wide_char_1_58':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_58.png'
+    'char': '􆔺'
+  'genlite:machine_wide_char_2_58':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_58.png'
+    'char': '􆘺'
+  'genlite:machine_wide_char_3_58':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_58.png'
+    'char': '􆜺'
+  'genlite:machine_wide_char_0_59':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_59.png'
+    'char': '􆐻'
+  'genlite:machine_wide_char_1_59':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_59.png'
+    'char': '􆔻'
+  'genlite:machine_wide_char_2_59':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_59.png'
+    'char': '􆘻'
+  'genlite:machine_wide_char_3_59':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_59.png'
+    'char': '􆜻'
+  'genlite:machine_wide_char_0_60':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_60.png'
+    'char': '􆐼'
+  'genlite:machine_wide_char_1_60':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_60.png'
+    'char': '􆔼'
+  'genlite:machine_wide_char_2_60':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_60.png'
+    'char': '􆘼'
+  'genlite:machine_wide_char_3_60':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_60.png'
+    'char': '􆜼'
+  'genlite:machine_wide_char_0_61':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_61.png'
+    'char': '􆐽'
+  'genlite:machine_wide_char_1_61':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_61.png'
+    'char': '􆔽'
+  'genlite:machine_wide_char_2_61':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_61.png'
+    'char': '􆘽'
+  'genlite:machine_wide_char_3_61':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_61.png'
+    'char': '􆜽'
+  'genlite:machine_wide_char_0_62':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_62.png'
+    'char': '􆐾'
+  'genlite:machine_wide_char_1_62':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_62.png'
+    'char': '􆔾'
+  'genlite:machine_wide_char_2_62':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_62.png'
+    'char': '􆘾'
+  'genlite:machine_wide_char_3_62':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_62.png'
+    'char': '􆜾'
+  'genlite:machine_wide_char_0_63':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_63.png'
+    'char': '􆐿'
+  'genlite:machine_wide_char_1_63':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_63.png'
+    'char': '􆔿'
+  'genlite:machine_wide_char_2_63':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_63.png'
+    'char': '􆘿'
+  'genlite:machine_wide_char_3_63':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_63.png'
+    'char': '􆜿'
+  'genlite:machine_wide_char_0_64':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_64.png'
+    'char': '􆑀'
+  'genlite:machine_wide_char_1_64':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_64.png'
+    'char': '􆕀'
+  'genlite:machine_wide_char_2_64':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_64.png'
+    'char': '􆙀'
+  'genlite:machine_wide_char_3_64':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_64.png'
+    'char': '􆝀'
+  'genlite:machine_wide_char_0_65':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_65.png'
+    'char': '􆑁'
+  'genlite:machine_wide_char_1_65':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_65.png'
+    'char': '􆕁'
+  'genlite:machine_wide_char_2_65':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_65.png'
+    'char': '􆙁'
+  'genlite:machine_wide_char_3_65':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_65.png'
+    'char': '􆝁'
+  'genlite:machine_wide_char_0_66':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_66.png'
+    'char': '􆑂'
+  'genlite:machine_wide_char_1_66':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_66.png'
+    'char': '􆕂'
+  'genlite:machine_wide_char_2_66':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_66.png'
+    'char': '􆙂'
+  'genlite:machine_wide_char_3_66':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_66.png'
+    'char': '􆝂'
+  'genlite:machine_wide_char_0_67':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_67.png'
+    'char': '􆑃'
+  'genlite:machine_wide_char_1_67':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_67.png'
+    'char': '􆕃'
+  'genlite:machine_wide_char_2_67':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_67.png'
+    'char': '􆙃'
+  'genlite:machine_wide_char_3_67':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_67.png'
+    'char': '􆝃'
+  'genlite:machine_wide_char_0_68':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_68.png'
+    'char': '􆑄'
+  'genlite:machine_wide_char_1_68':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_68.png'
+    'char': '􆕄'
+  'genlite:machine_wide_char_2_68':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_68.png'
+    'char': '􆙄'
+  'genlite:machine_wide_char_3_68':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_68.png'
+    'char': '􆝄'
+  'genlite:machine_wide_char_0_69':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_69.png'
+    'char': '􆑅'
+  'genlite:machine_wide_char_1_69':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_69.png'
+    'char': '􆕅'
+  'genlite:machine_wide_char_2_69':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_69.png'
+    'char': '􆙅'
+  'genlite:machine_wide_char_3_69':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_69.png'
+    'char': '􆝅'
+  'genlite:machine_wide_char_0_70':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_70.png'
+    'char': '􆑆'
+  'genlite:machine_wide_char_1_70':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_70.png'
+    'char': '􆕆'
+  'genlite:machine_wide_char_2_70':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_70.png'
+    'char': '􆙆'
+  'genlite:machine_wide_char_3_70':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_70.png'
+    'char': '􆝆'
+  'genlite:machine_wide_char_0_71':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_71.png'
+    'char': '􆑇'
+  'genlite:machine_wide_char_1_71':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_71.png'
+    'char': '􆕇'
+  'genlite:machine_wide_char_2_71':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_71.png'
+    'char': '􆙇'
+  'genlite:machine_wide_char_3_71':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_71.png'
+    'char': '􆝇'
+  'genlite:machine_wide_char_0_72':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_72.png'
+    'char': '􆑈'
+  'genlite:machine_wide_char_1_72':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_72.png'
+    'char': '􆕈'
+  'genlite:machine_wide_char_2_72':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_72.png'
+    'char': '􆙈'
+  'genlite:machine_wide_char_3_72':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_72.png'
+    'char': '􆝈'
+  'genlite:machine_wide_char_0_73':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_73.png'
+    'char': '􆑉'
+  'genlite:machine_wide_char_1_73':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_73.png'
+    'char': '􆕉'
+  'genlite:machine_wide_char_2_73':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_73.png'
+    'char': '􆙉'
+  'genlite:machine_wide_char_3_73':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_73.png'
+    'char': '􆝉'
+  'genlite:machine_wide_char_0_74':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_74.png'
+    'char': '􆑊'
+  'genlite:machine_wide_char_1_74':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_74.png'
+    'char': '􆕊'
+  'genlite:machine_wide_char_2_74':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_74.png'
+    'char': '􆙊'
+  'genlite:machine_wide_char_3_74':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_74.png'
+    'char': '􆝊'
+  'genlite:machine_wide_char_0_75':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_75.png'
+    'char': '􆑋'
+  'genlite:machine_wide_char_1_75':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_75.png'
+    'char': '􆕋'
+  'genlite:machine_wide_char_2_75':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_75.png'
+    'char': '􆙋'
+  'genlite:machine_wide_char_3_75':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_75.png'
+    'char': '􆝋'
+  'genlite:machine_wide_char_0_76':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_76.png'
+    'char': '􆑌'
+  'genlite:machine_wide_char_1_76':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_76.png'
+    'char': '􆕌'
+  'genlite:machine_wide_char_2_76':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_76.png'
+    'char': '􆙌'
+  'genlite:machine_wide_char_3_76':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_76.png'
+    'char': '􆝌'
+  'genlite:machine_wide_char_0_77':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_77.png'
+    'char': '􆑍'
+  'genlite:machine_wide_char_1_77':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_77.png'
+    'char': '􆕍'
+  'genlite:machine_wide_char_2_77':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_77.png'
+    'char': '􆙍'
+  'genlite:machine_wide_char_3_77':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_77.png'
+    'char': '􆝍'
+  'genlite:machine_wide_char_0_78':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_78.png'
+    'char': '􆑎'
+  'genlite:machine_wide_char_1_78':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_78.png'
+    'char': '􆕎'
+  'genlite:machine_wide_char_2_78':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_78.png'
+    'char': '􆙎'
+  'genlite:machine_wide_char_3_78':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_78.png'
+    'char': '􆝎'
+  'genlite:machine_wide_char_0_79':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_79.png'
+    'char': '􆑏'
+  'genlite:machine_wide_char_1_79':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_79.png'
+    'char': '􆕏'
+  'genlite:machine_wide_char_2_79':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_79.png'
+    'char': '􆙏'
+  'genlite:machine_wide_char_3_79':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_79.png'
+    'char': '􆝏'
+  'genlite:machine_wide_char_0_80':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_80.png'
+    'char': '􆑐'
+  'genlite:machine_wide_char_1_80':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_80.png'
+    'char': '􆕐'
+  'genlite:machine_wide_char_2_80':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_80.png'
+    'char': '􆙐'
+  'genlite:machine_wide_char_3_80':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_80.png'
+    'char': '􆝐'
+  'genlite:machine_wide_char_0_81':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_81.png'
+    'char': '􆑑'
+  'genlite:machine_wide_char_1_81':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_81.png'
+    'char': '􆕑'
+  'genlite:machine_wide_char_2_81':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_81.png'
+    'char': '􆙑'
+  'genlite:machine_wide_char_3_81':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_81.png'
+    'char': '􆝑'
+  'genlite:machine_wide_char_0_82':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_82.png'
+    'char': '􆑒'
+  'genlite:machine_wide_char_1_82':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_82.png'
+    'char': '􆕒'
+  'genlite:machine_wide_char_2_82':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_82.png'
+    'char': '􆙒'
+  'genlite:machine_wide_char_3_82':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_82.png'
+    'char': '􆝒'
+  'genlite:machine_wide_char_0_83':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_83.png'
+    'char': '􆑓'
+  'genlite:machine_wide_char_1_83':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_83.png'
+    'char': '􆕓'
+  'genlite:machine_wide_char_2_83':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_83.png'
+    'char': '􆙓'
+  'genlite:machine_wide_char_3_83':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_83.png'
+    'char': '􆝓'
+  'genlite:machine_wide_char_0_84':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_84.png'
+    'char': '􆑔'
+  'genlite:machine_wide_char_1_84':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_84.png'
+    'char': '􆕔'
+  'genlite:machine_wide_char_2_84':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_84.png'
+    'char': '􆙔'
+  'genlite:machine_wide_char_3_84':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_84.png'
+    'char': '􆝔'
+  'genlite:machine_wide_char_0_85':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_85.png'
+    'char': '􆑕'
+  'genlite:machine_wide_char_1_85':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_85.png'
+    'char': '􆕕'
+  'genlite:machine_wide_char_2_85':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_85.png'
+    'char': '􆙕'
+  'genlite:machine_wide_char_3_85':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_85.png'
+    'char': '􆝕'
+  'genlite:machine_wide_char_0_86':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_86.png'
+    'char': '􆑖'
+  'genlite:machine_wide_char_1_86':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_86.png'
+    'char': '􆕖'
+  'genlite:machine_wide_char_2_86':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_86.png'
+    'char': '􆙖'
+  'genlite:machine_wide_char_3_86':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_86.png'
+    'char': '􆝖'
+  'genlite:machine_wide_char_0_87':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_87.png'
+    'char': '􆑗'
+  'genlite:machine_wide_char_1_87':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_87.png'
+    'char': '􆕗'
+  'genlite:machine_wide_char_2_87':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_87.png'
+    'char': '􆙗'
+  'genlite:machine_wide_char_3_87':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_87.png'
+    'char': '􆝗'
+  'genlite:machine_wide_char_0_88':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_88.png'
+    'char': '􆑘'
+  'genlite:machine_wide_char_1_88':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_88.png'
+    'char': '􆕘'
+  'genlite:machine_wide_char_2_88':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_88.png'
+    'char': '􆙘'
+  'genlite:machine_wide_char_3_88':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_88.png'
+    'char': '􆝘'
+  'genlite:machine_wide_char_0_89':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_89.png'
+    'char': '􆑙'
+  'genlite:machine_wide_char_1_89':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_89.png'
+    'char': '􆕙'
+  'genlite:machine_wide_char_2_89':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_89.png'
+    'char': '􆙙'
+  'genlite:machine_wide_char_3_89':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_89.png'
+    'char': '􆝙'
+  'genlite:machine_wide_char_0_90':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_90.png'
+    'char': '􆑚'
+  'genlite:machine_wide_char_1_90':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_90.png'
+    'char': '􆕚'
+  'genlite:machine_wide_char_2_90':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_90.png'
+    'char': '􆙚'
+  'genlite:machine_wide_char_3_90':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_90.png'
+    'char': '􆝚'
+  'genlite:machine_wide_char_0_91':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_91.png'
+    'char': '􆑛'
+  'genlite:machine_wide_char_1_91':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_91.png'
+    'char': '􆕛'
+  'genlite:machine_wide_char_2_91':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_91.png'
+    'char': '􆙛'
+  'genlite:machine_wide_char_3_91':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_91.png'
+    'char': '􆝛'
+  'genlite:machine_wide_char_0_92':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_92.png'
+    'char': '􆑜'
+  'genlite:machine_wide_char_1_92':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_92.png'
+    'char': '􆕜'
+  'genlite:machine_wide_char_2_92':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_92.png'
+    'char': '􆙜'
+  'genlite:machine_wide_char_3_92':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_92.png'
+    'char': '􆝜'
+  'genlite:machine_wide_char_0_93':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_93.png'
+    'char': '􆑝'
+  'genlite:machine_wide_char_1_93':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_93.png'
+    'char': '􆕝'
+  'genlite:machine_wide_char_2_93':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_93.png'
+    'char': '􆙝'
+  'genlite:machine_wide_char_3_93':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_93.png'
+    'char': '􆝝'
+  'genlite:machine_wide_char_0_94':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_94.png'
+    'char': '􆑞'
+  'genlite:machine_wide_char_1_94':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_94.png'
+    'char': '􆕞'
+  'genlite:machine_wide_char_2_94':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_94.png'
+    'char': '􆙞'
+  'genlite:machine_wide_char_3_94':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_94.png'
+    'char': '􆝞'
+  'genlite:machine_wide_char_0_95':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_95.png'
+    'char': '􆑟'
+  'genlite:machine_wide_char_1_95':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_95.png'
+    'char': '􆕟'
+  'genlite:machine_wide_char_2_95':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_95.png'
+    'char': '􆙟'
+  'genlite:machine_wide_char_3_95':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_95.png'
+    'char': '􆝟'
+  'genlite:machine_wide_char_0_96':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_96.png'
+    'char': '􆑠'
+  'genlite:machine_wide_char_1_96':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_96.png'
+    'char': '􆕠'
+  'genlite:machine_wide_char_2_96':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_96.png'
+    'char': '􆙠'
+  'genlite:machine_wide_char_3_96':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_96.png'
+    'char': '􆝠'
+  'genlite:machine_wide_char_0_97':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_97.png'
+    'char': '􆑡'
+  'genlite:machine_wide_char_1_97':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_97.png'
+    'char': '􆕡'
+  'genlite:machine_wide_char_2_97':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_97.png'
+    'char': '􆙡'
+  'genlite:machine_wide_char_3_97':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_97.png'
+    'char': '􆝡'
+  'genlite:machine_wide_char_0_98':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_98.png'
+    'char': '􆑢'
+  'genlite:machine_wide_char_1_98':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_98.png'
+    'char': '􆕢'
+  'genlite:machine_wide_char_2_98':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_98.png'
+    'char': '􆙢'
+  'genlite:machine_wide_char_3_98':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_98.png'
+    'char': '􆝢'
+  'genlite:machine_wide_char_0_99':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_99.png'
+    'char': '􆑣'
+  'genlite:machine_wide_char_1_99':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_99.png'
+    'char': '􆕣'
+  'genlite:machine_wide_char_2_99':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_99.png'
+    'char': '􆙣'
+  'genlite:machine_wide_char_3_99':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_99.png'
+    'char': '􆝣'
+  'genlite:machine_wide_char_0_100':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_100.png'
+    'char': '􆑤'
+  'genlite:machine_wide_char_1_100':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_100.png'
+    'char': '􆕤'
+  'genlite:machine_wide_char_2_100':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_100.png'
+    'char': '􆙤'
+  'genlite:machine_wide_char_3_100':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_100.png'
+    'char': '􆝤'
+  'genlite:machine_wide_char_0_101':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_101.png'
+    'char': '􆑥'
+  'genlite:machine_wide_char_1_101':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_101.png'
+    'char': '􆕥'
+  'genlite:machine_wide_char_2_101':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_101.png'
+    'char': '􆙥'
+  'genlite:machine_wide_char_3_101':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_101.png'
+    'char': '􆝥'
+  'genlite:machine_wide_char_0_102':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_102.png'
+    'char': '􆑦'
+  'genlite:machine_wide_char_1_102':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_102.png'
+    'char': '􆕦'
+  'genlite:machine_wide_char_2_102':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_102.png'
+    'char': '􆙦'
+  'genlite:machine_wide_char_3_102':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_102.png'
+    'char': '􆝦'
+  'genlite:machine_wide_char_0_103':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_103.png'
+    'char': '􆑧'
+  'genlite:machine_wide_char_1_103':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_103.png'
+    'char': '􆕧'
+  'genlite:machine_wide_char_2_103':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_103.png'
+    'char': '􆙧'
+  'genlite:machine_wide_char_3_103':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_103.png'
+    'char': '􆝧'
+  'genlite:machine_wide_char_0_104':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_104.png'
+    'char': '􆑨'
+  'genlite:machine_wide_char_1_104':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_104.png'
+    'char': '􆕨'
+  'genlite:machine_wide_char_2_104':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_104.png'
+    'char': '􆙨'
+  'genlite:machine_wide_char_3_104':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_104.png'
+    'char': '􆝨'
+  'genlite:machine_wide_char_0_105':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_105.png'
+    'char': '􆑩'
+  'genlite:machine_wide_char_1_105':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_105.png'
+    'char': '􆕩'
+  'genlite:machine_wide_char_2_105':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_105.png'
+    'char': '􆙩'
+  'genlite:machine_wide_char_3_105':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_105.png'
+    'char': '􆝩'
+  'genlite:machine_wide_char_0_106':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_106.png'
+    'char': '􆑪'
+  'genlite:machine_wide_char_1_106':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_106.png'
+    'char': '􆕪'
+  'genlite:machine_wide_char_2_106':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_106.png'
+    'char': '􆙪'
+  'genlite:machine_wide_char_3_106':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_106.png'
+    'char': '􆝪'
+  'genlite:machine_wide_char_0_107':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_107.png'
+    'char': '􆑫'
+  'genlite:machine_wide_char_1_107':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_107.png'
+    'char': '􆕫'
+  'genlite:machine_wide_char_2_107':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_107.png'
+    'char': '􆙫'
+  'genlite:machine_wide_char_3_107':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_107.png'
+    'char': '􆝫'
+  'genlite:machine_wide_char_0_108':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_108.png'
+    'char': '􆑬'
+  'genlite:machine_wide_char_1_108':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_108.png'
+    'char': '􆕬'
+  'genlite:machine_wide_char_2_108':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_108.png'
+    'char': '􆙬'
+  'genlite:machine_wide_char_3_108':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_108.png'
+    'char': '􆝬'
+  'genlite:machine_wide_char_0_109':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_109.png'
+    'char': '􆑭'
+  'genlite:machine_wide_char_1_109':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_109.png'
+    'char': '􆕭'
+  'genlite:machine_wide_char_2_109':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_109.png'
+    'char': '􆙭'
+  'genlite:machine_wide_char_3_109':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_109.png'
+    'char': '􆝭'
+  'genlite:machine_wide_char_0_110':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_110.png'
+    'char': '􆑮'
+  'genlite:machine_wide_char_1_110':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_110.png'
+    'char': '􆕮'
+  'genlite:machine_wide_char_2_110':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_110.png'
+    'char': '􆙮'
+  'genlite:machine_wide_char_3_110':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_110.png'
+    'char': '􆝮'
+  'genlite:machine_wide_char_0_111':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_111.png'
+    'char': '􆑯'
+  'genlite:machine_wide_char_1_111':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_111.png'
+    'char': '􆕯'
+  'genlite:machine_wide_char_2_111':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_111.png'
+    'char': '􆙯'
+  'genlite:machine_wide_char_3_111':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_111.png'
+    'char': '􆝯'
+  'genlite:machine_wide_char_0_112':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_112.png'
+    'char': '􆑰'
+  'genlite:machine_wide_char_1_112':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_112.png'
+    'char': '􆕰'
+  'genlite:machine_wide_char_2_112':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_112.png'
+    'char': '􆙰'
+  'genlite:machine_wide_char_3_112':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_112.png'
+    'char': '􆝰'
+  'genlite:machine_wide_char_0_113':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_113.png'
+    'char': '􆑱'
+  'genlite:machine_wide_char_1_113':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_113.png'
+    'char': '􆕱'
+  'genlite:machine_wide_char_2_113':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_113.png'
+    'char': '􆙱'
+  'genlite:machine_wide_char_3_113':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_113.png'
+    'char': '􆝱'
+  'genlite:machine_wide_char_0_114':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_114.png'
+    'char': '􆑲'
+  'genlite:machine_wide_char_1_114':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_114.png'
+    'char': '􆕲'
+  'genlite:machine_wide_char_2_114':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_114.png'
+    'char': '􆙲'
+  'genlite:machine_wide_char_3_114':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_114.png'
+    'char': '􆝲'
+  'genlite:machine_wide_char_0_115':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_115.png'
+    'char': '􆑳'
+  'genlite:machine_wide_char_1_115':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_115.png'
+    'char': '􆕳'
+  'genlite:machine_wide_char_2_115':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_115.png'
+    'char': '􆙳'
+  'genlite:machine_wide_char_3_115':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_115.png'
+    'char': '􆝳'
+  'genlite:machine_wide_char_0_116':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_116.png'
+    'char': '􆑴'
+  'genlite:machine_wide_char_1_116':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_116.png'
+    'char': '􆕴'
+  'genlite:machine_wide_char_2_116':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_116.png'
+    'char': '􆙴'
+  'genlite:machine_wide_char_3_116':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_116.png'
+    'char': '􆝴'
+  'genlite:machine_wide_char_0_117':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_117.png'
+    'char': '􆑵'
+  'genlite:machine_wide_char_1_117':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_117.png'
+    'char': '􆕵'
+  'genlite:machine_wide_char_2_117':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_117.png'
+    'char': '􆙵'
+  'genlite:machine_wide_char_3_117':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_117.png'
+    'char': '􆝵'
+  'genlite:machine_wide_char_0_118':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_118.png'
+    'char': '􆑶'
+  'genlite:machine_wide_char_1_118':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_118.png'
+    'char': '􆕶'
+  'genlite:machine_wide_char_2_118':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_118.png'
+    'char': '􆙶'
+  'genlite:machine_wide_char_3_118':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_118.png'
+    'char': '􆝶'
+  'genlite:machine_wide_char_0_119':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_119.png'
+    'char': '􆑷'
+  'genlite:machine_wide_char_1_119':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_119.png'
+    'char': '􆕷'
+  'genlite:machine_wide_char_2_119':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_119.png'
+    'char': '􆙷'
+  'genlite:machine_wide_char_3_119':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_119.png'
+    'char': '􆝷'
+  'genlite:machine_wide_char_0_120':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_120.png'
+    'char': '􆑸'
+  'genlite:machine_wide_char_1_120':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_120.png'
+    'char': '􆕸'
+  'genlite:machine_wide_char_2_120':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_120.png'
+    'char': '􆙸'
+  'genlite:machine_wide_char_3_120':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_120.png'
+    'char': '􆝸'
+  'genlite:machine_wide_char_0_121':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_121.png'
+    'char': '􆑹'
+  'genlite:machine_wide_char_1_121':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_121.png'
+    'char': '􆕹'
+  'genlite:machine_wide_char_2_121':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_121.png'
+    'char': '􆙹'
+  'genlite:machine_wide_char_3_121':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_121.png'
+    'char': '􆝹'
+  'genlite:machine_wide_char_0_122':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_122.png'
+    'char': '􆑺'
+  'genlite:machine_wide_char_1_122':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_122.png'
+    'char': '􆕺'
+  'genlite:machine_wide_char_2_122':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_122.png'
+    'char': '􆙺'
+  'genlite:machine_wide_char_3_122':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_122.png'
+    'char': '􆝺'
+  'genlite:machine_wide_char_0_123':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_123.png'
+    'char': '􆑻'
+  'genlite:machine_wide_char_1_123':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_123.png'
+    'char': '􆕻'
+  'genlite:machine_wide_char_2_123':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_123.png'
+    'char': '􆙻'
+  'genlite:machine_wide_char_3_123':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_123.png'
+    'char': '􆝻'
+  'genlite:machine_wide_char_0_124':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_124.png'
+    'char': '􆑼'
+  'genlite:machine_wide_char_1_124':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_124.png'
+    'char': '􆕼'
+  'genlite:machine_wide_char_2_124':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_124.png'
+    'char': '􆙼'
+  'genlite:machine_wide_char_3_124':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_124.png'
+    'char': '􆝼'
+  'genlite:machine_wide_char_0_125':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_125.png'
+    'char': '􆑽'
+  'genlite:machine_wide_char_1_125':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_125.png'
+    'char': '􆕽'
+  'genlite:machine_wide_char_2_125':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_125.png'
+    'char': '􆙽'
+  'genlite:machine_wide_char_3_125':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_125.png'
+    'char': '􆝽'
+  'genlite:machine_wide_char_0_126':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_126.png'
+    'char': '􆑾'
+  'genlite:machine_wide_char_1_126':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_126.png'
+    'char': '􆕾'
+  'genlite:machine_wide_char_2_126':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_126.png'
+    'char': '􆙾'
+  'genlite:machine_wide_char_3_126':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_126.png'
+    'char': '􆝾'
+  'genlite:machine_wide_char_0_127':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_127.png'
+    'char': '􆑿'
+  'genlite:machine_wide_char_1_127':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_127.png'
+    'char': '􆕿'
+  'genlite:machine_wide_char_2_127':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_127.png'
+    'char': '􆙿'
+  'genlite:machine_wide_char_3_127':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_127.png'
+    'char': '􆝿'
+  'genlite:machine_wide_char_0_128':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_128.png'
+    'char': '􆒀'
+  'genlite:machine_wide_char_1_128':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_128.png'
+    'char': '􆖀'
+  'genlite:machine_wide_char_2_128':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_128.png'
+    'char': '􆚀'
+  'genlite:machine_wide_char_3_128':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_128.png'
+    'char': '􆞀'
+  'genlite:machine_wide_char_0_129':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_129.png'
+    'char': '􆒁'
+  'genlite:machine_wide_char_1_129':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_129.png'
+    'char': '􆖁'
+  'genlite:machine_wide_char_2_129':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_129.png'
+    'char': '􆚁'
+  'genlite:machine_wide_char_3_129':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_129.png'
+    'char': '􆞁'
+  'genlite:machine_wide_char_0_130':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_130.png'
+    'char': '􆒂'
+  'genlite:machine_wide_char_1_130':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_130.png'
+    'char': '􆖂'
+  'genlite:machine_wide_char_2_130':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_130.png'
+    'char': '􆚂'
+  'genlite:machine_wide_char_3_130':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_130.png'
+    'char': '􆞂'
+  'genlite:machine_wide_char_0_131':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_131.png'
+    'char': '􆒃'
+  'genlite:machine_wide_char_1_131':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_131.png'
+    'char': '􆖃'
+  'genlite:machine_wide_char_2_131':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_131.png'
+    'char': '􆚃'
+  'genlite:machine_wide_char_3_131':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_131.png'
+    'char': '􆞃'
+  'genlite:machine_wide_char_0_132':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_132.png'
+    'char': '􆒄'
+  'genlite:machine_wide_char_1_132':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_132.png'
+    'char': '􆖄'
+  'genlite:machine_wide_char_2_132':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_132.png'
+    'char': '􆚄'
+  'genlite:machine_wide_char_3_132':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_132.png'
+    'char': '􆞄'
+  'genlite:machine_wide_char_0_133':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_133.png'
+    'char': '􆒅'
+  'genlite:machine_wide_char_1_133':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_133.png'
+    'char': '􆖅'
+  'genlite:machine_wide_char_2_133':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_133.png'
+    'char': '􆚅'
+  'genlite:machine_wide_char_3_133':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_133.png'
+    'char': '􆞅'
+  'genlite:machine_wide_char_0_134':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_134.png'
+    'char': '􆒆'
+  'genlite:machine_wide_char_1_134':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_134.png'
+    'char': '􆖆'
+  'genlite:machine_wide_char_2_134':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_134.png'
+    'char': '􆚆'
+  'genlite:machine_wide_char_3_134':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_134.png'
+    'char': '􆞆'
+  'genlite:machine_wide_char_0_135':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_135.png'
+    'char': '􆒇'
+  'genlite:machine_wide_char_1_135':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_135.png'
+    'char': '􆖇'
+  'genlite:machine_wide_char_2_135':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_135.png'
+    'char': '􆚇'
+  'genlite:machine_wide_char_3_135':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine/char_135.png'
+    'char': '􆞇'
+  'genlite:machine_wide_char_0_136':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_136.png'
+    'char': '􆒈'
+  'genlite:machine_wide_char_1_136':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_136.png'
+    'char': '􆖈'
+  'genlite:machine_wide_char_2_136':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_136.png'
+    'char': '􆚈'
+  'genlite:machine_wide_char_3_136':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_136.png'
+    'char': '􆞈'
+  'genlite:machine_wide_char_0_137':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_137.png'
+    'char': '􆒉'
+  'genlite:machine_wide_char_1_137':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_137.png'
+    'char': '􆖉'
+  'genlite:machine_wide_char_2_137':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_137.png'
+    'char': '􆚉'
+  'genlite:machine_wide_char_3_137':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_137.png'
+    'char': '􆞉'
+  'genlite:machine_wide_char_0_138':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_138.png'
+    'char': '􆒊'
+  'genlite:machine_wide_char_1_138':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_138.png'
+    'char': '􆖊'
+  'genlite:machine_wide_char_2_138':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_138.png'
+    'char': '􆚊'
+  'genlite:machine_wide_char_3_138':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_138.png'
+    'char': '􆞊'
+  'genlite:machine_wide_char_0_139':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_139.png'
+    'char': '􆒋'
+  'genlite:machine_wide_char_1_139':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_139.png'
+    'char': '􆖋'
+  'genlite:machine_wide_char_2_139':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_139.png'
+    'char': '􆚋'
+  'genlite:machine_wide_char_3_139':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_139.png'
+    'char': '􆞋'
+  'genlite:machine_wide_char_0_140':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_140.png'
+    'char': '􆒌'
+  'genlite:machine_wide_char_1_140':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_140.png'
+    'char': '􆖌'
+  'genlite:machine_wide_char_2_140':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_140.png'
+    'char': '􆚌'
+  'genlite:machine_wide_char_3_140':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_140.png'
+    'char': '􆞌'
+  'genlite:machine_wide_char_0_141':
+    'height': 10
+    'ascent': 9
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_141.png'
+    'char': '􆒍'
+  'genlite:machine_wide_char_1_141':
+    'height': 10
+    'ascent': -24
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_141.png'
+    'char': '􆖍'
+  'genlite:machine_wide_char_2_141':
+    'height': 10
+    'ascent': -45
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_141.png'
+    'char': '􆚍'
+  'genlite:machine_wide_char_3_141':
+    'height': 10
+    'ascent': -63
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/char_141.png'
+    'char': '􆞍'
+  'genlite:machine_wide_generator':
+    'height': 90
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/generator.png'
+    'char': '􆌀'
+  'genlite:machine_wide_generator_alert':
+    'height': 90
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/generator_alert.png'
+    'char': '􆌂'
+  'genlite:machine_wide_core':
+    'height': 90
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/core.png'
+    'char': '􆌁'
+  'genlite:machine_wide_core_alert':
+    'height': 90
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/core_alert.png'
+    'char': '􆌃'
+  'genlite:machine_wide_eye_0':
+    'height': 12
+    'ascent': -62
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/eye_0.png'
+    'char': '􆌄'
+  'genlite:machine_wide_eye_1':
+    'height': 12
+    'ascent': -62
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/eye_1.png'
+    'char': '􆌅'
+  'genlite:machine_wide_progress_0':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_0.png'
+    'char': '􆌆'
+  'genlite:machine_wide_progress_1':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_1.png'
+    'char': '􆌇'
+  'genlite:machine_wide_progress_2':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_2.png'
+    'char': '􆌈'
+  'genlite:machine_wide_progress_3':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_3.png'
+    'char': '􆌉'
+  'genlite:machine_wide_progress_4':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_4.png'
+    'char': '􆌊'
+  'genlite:machine_wide_progress_5':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_5.png'
+    'char': '􆌋'
+  'genlite:machine_wide_progress_6':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_6.png'
+    'char': '􆌌'
+  'genlite:machine_wide_progress_7':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_7.png'
+    'char': '􆌍'
+  'genlite:machine_wide_progress_8':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_8.png'
+    'char': '􆌎'
+  'genlite:machine_wide_progress_9':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_9.png'
+    'char': '􆌏'
+  'genlite:machine_wide_progress_10':
+    'height': 8
+    'ascent': -46
+    'font': 'minecraft:default'
+    'file': 'genlite:font/machine_wide/progress_10.png'
+    'char': '􆌐'

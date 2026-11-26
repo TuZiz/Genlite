@@ -23,15 +23,15 @@ public final class FuelMenus implements Listener {
     private final FuelMenuRenderer renderer;
     private final FuelChestClicks clicks;
     private final Map<UUID,FuelSession> sessions=new ConcurrentHashMap<>();
-    public FuelMenus(YamlConfiguration config,MachineEngine engine,CraftItems items,Messages messages,InventoryTransfers transfers,
+    public FuelMenus(YamlConfiguration config,YamlConfiguration coreConfig,MachineEngine engine,CraftItems items,Messages messages,InventoryTransfers transfers,
                      GameTasks tasks,MachineText text,BiPredicate<Player,Machine> permission,BiConsumer<Player,UUID> back) {
         this.engine=engine;this.messages=messages;this.tasks=tasks;
-        this.permission=permission;this.back=back;renderer=new FuelMenuRenderer(config,engine,messages,text,items);
+        this.permission=permission;this.back=back;renderer=new FuelMenuRenderer(config,coreConfig,engine,messages,text,items);
         clicks=new FuelChestClicks(engine,items,messages,transfers,tasks);
     }
     private boolean allowed(Player p,FuelSession s) {
         Machine m=engine.snapshot().machines().get(s.machine);
-        return engine.ready() && m!=null && !m.collectorType() && permission.test(p,m);
+        return engine.ready() && m!=null && engine.rules().acceptsFuel(m) && permission.test(p,m);
     }
     private boolean current(Player p,FuelSession s) {
         return sessions.get(p.getUniqueId())==s && p.getOpenInventory().getTopInventory().getHolder()==s && allowed(p,s);

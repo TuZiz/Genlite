@@ -1,0 +1,27 @@
+# 四行燃料压制机的配方文字及输出按钮。两种模式均有独立的全息开关状态。
+schema-version: 1
+images:
+  'genlite:fuel_press_footer_local_on':
+    height: 90
+    ascent: 13
+    font: 'minecraft:default'
+    file: 'genlite:font/fuel_press/footer_local_on.png'
+    char: '􆈦'
+  'genlite:fuel_press_footer_local_off':
+    height: 90
+    ascent: 13
+    font: 'minecraft:default'
+    file: 'genlite:font/fuel_press/footer_local_off.png'
+    char: '􆈧'
+  'genlite:fuel_press_footer_core_on':
+    height: 90
+    ascent: 13
+    font: 'minecraft:default'
+    file: 'genlite:font/fuel_press/footer_core_on.png'
+    char: '􆈨'
+  'genlite:fuel_press_footer_core_off':
+    height: 90
+    ascent: 13
+    font: 'minecraft:default'
+    file: 'genlite:font/fuel_press/footer_core_off.png'
+    char: '􆈩'

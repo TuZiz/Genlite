@@ -1,0 +1,43 @@
+# 五行像素菜单；原生贴图176×108。
+'schema-version': 1
+'title': '<#FFFFFF><font:dreamskyblock_menus:space></font><font:dreamskyblock_menus:menus></font>'
+'rows': 5
+'layout':
+  - 'DDD      '
+  - 'DDD      '
+  - '         '
+  - '         '
+  - 'B        '
+'items':
+  'D':
+    'material': 'PAPER'
+    'name': '<#D7E7C1>石址'
+    'lore':
+      - '<#A8B89C>难度：新手'
+      - '<#A8B89C>类型：服务器常驻副本'
+      - ''
+      - '<#D7E7C1>掉落材料'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#B8C6CB:#8A9EA7>铁片</gradient>'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#E8C682:#C49746>铁环</gradient>'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#E59E73:#BA7045>铜丝</gradient>'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#99AEB7:#6E828A>铁架</gradient>'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#D4E4EA:#98AEB6>合金</gradient>'
+      - '<#FFFFFF><font:genlite:materials></font> <gradient:#F0A367:#C47135>普通燃料</gradient> <#8D99AE>[<#B0BEC5>煤炭级<#8D99AE>]'
+      - '<#FFFFFF><font:genlite:materials></font> <bold><gradient:#48CAE4:#52B788>初级升级单元</gradient></bold>'
+      - ''
+      - '<#D7E7C1>点击传送到石址'
+    'action':
+      'left': 'menu close
+
+        playerPerform "dungeon enter lost_altar"
+
+        true'
+    'item_model': 'dreamskyblock_menus:hitbox'
+  'B':
+    'material': 'PAPER'
+    'name': '<#D7E7C1>返回传送菜单'
+    'action':
+      'left': 'menu open "传送"
+
+        true'
+    'item_model': 'dreamskyblock_menus:hitbox'

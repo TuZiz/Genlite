@@ -59,9 +59,10 @@ final class DirectWithdrawals {
                 busy.remove(user);plugin.getLogger().log(Level.SEVERE,"Delivery uncertain; quarantined parcel="+parcel.id()+", player="+user,deliveryError);return;
             }
             engine.transact(d -> {
-                if(d.parcels.remove(parcel.id())!=null && source!=null && source.kind()==ContainerStock.Kind.COLLECTOR) {
+                if(d.parcels.remove(parcel.id())!=null && source!=null && (source.kind()==ContainerStock.Kind.COLLECTOR || source.kind()==ContainerStock.Kind.WAREHOUSE)) {
                     Machine machine=d.machines.get(source.id());
-                    if(machine!=null) d.count(machine.home(),"genlite.extract",parcel.amount());
+                    if(source.kind()==ContainerStock.Kind.WAREHOUSE) d.count(source.id(),"genlite.extract",parcel.amount());
+                    else if(machine!=null) d.count(machine.home(),"genlite.extract",parcel.amount());
                 }
                 return null;
             }).whenComplete((v,ackError) -> {

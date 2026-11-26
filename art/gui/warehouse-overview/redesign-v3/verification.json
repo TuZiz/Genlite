@@ -1,0 +1,135 @@
+{
+  "full": [
+    {
+      "text": "中央仓库",
+      "bounds": [
+        8,
+        5,
+        47,
+        15
+      ]
+    },
+    {
+      "text": "普通燃料",
+      "bounds": [
+        30,
+        19,
+        69,
+        29
+      ]
+    },
+    {
+      "text": "铁片",
+      "bounds": [
+        120,
+        19,
+        139,
+        29
+      ]
+    },
+    {
+      "text": "铜丝",
+      "bounds": [
+        30,
+        55,
+        49,
+        65
+      ]
+    },
+    {
+      "text": "铁环",
+      "bounds": [
+        120,
+        55,
+        139,
+        65
+      ]
+    },
+    {
+      "text": "铁架",
+      "bounds": [
+        30,
+        91,
+        49,
+        101
+      ]
+    },
+    {
+      "text": "木箱",
+      "bounds": [
+        120,
+        91,
+        139,
+        101
+      ]
+    },
+    {
+      "text": "全局仓库",
+      "bounds": [
+        107,
+        114,
+        146,
+        124
+      ]
+    },
+    {
+      "text": "物品栏",
+      "bounds": [
+        8,
+        128,
+        37,
+        138
+      ]
+    }
+  ],
+  "sparse": [
+    {
+      "text": "中央仓库",
+      "bounds": [
+        8,
+        5,
+        47,
+        15
+      ]
+    },
+    {
+      "text": "普通燃料",
+      "bounds": [
+        30,
+        19,
+        69,
+        29
+      ]
+    },
+    {
+      "text": "全局仓库",
+      "bounds": [
+        107,
+        114,
+        146,
+        124
+      ]
+    },
+    {
+      "text": "物品栏",
+      "bounds": [
+        8,
+        128,
+        37,
+        138
+      ]
+    }
+  ],
+  "logical_size": [
+    176,
+    222
+  ],
+  "upper_size": [
+    176,
+    128
+  ],
+  "scale": 4,
+  "runtime_modified": false,
+  "inventory_source": "unchanged existing vanilla preview",
+  "status": "preview; no in-game validation"
+}

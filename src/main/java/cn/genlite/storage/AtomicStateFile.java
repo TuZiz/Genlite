@@ -20,7 +20,7 @@ public final class AtomicStateFile {
         if (!Files.exists(file)) return WorldState.empty();
         try {
             WorldState state = gson.fromJson(Files.readString(file), WorldState.class);
-            if (state == null || state.schemaVersion()!=1) throw new IOException("Unsupported schema-version in " + file);
+            if (state == null || state.schemaVersion()!=1 && state.schemaVersion()!=2) throw new IOException("Unsupported schema-version in " + file);
             return state;
         } catch (RuntimeException e) { throw new IOException("Invalid state file " + file + "; original preserved", e); }
     }
@@ -36,6 +36,22 @@ public final class AtomicStateFile {
     }
     public void backupBeforeRetirement() throws IOException {
         Path backup=file.resolveSibling(file.getFileName()+".before-smelter-retirement.bak");
+        if(Files.exists(file) && !Files.exists(backup)) Files.copy(file,backup);
+    }
+    public void backupBeforeLogistics() throws IOException {
+        Path backup=file.resolveSibling(file.getFileName()+".before-logistics.bak");
+        if(Files.exists(file) && !Files.exists(backup)) Files.copy(file,backup);
+    }
+    public void backupBeforeCoreEnergy() throws IOException {
+        Path backup=file.resolveSibling(file.getFileName()+".before-core-energy.bak");
+        if(Files.exists(file) && !Files.exists(backup)) Files.copy(file,backup);
+    }
+    public void backupBeforeWarehouse() throws IOException {
+        Path backup=file.resolveSibling(file.getFileName()+".before-playervault.bak");
+        if(Files.exists(file) && !Files.exists(backup)) Files.copy(file,backup);
+    }
+    public void backupBeforeAutoSales() throws IOException {
+        Path backup=file.resolveSibling(file.getFileName()+".before-auto-sell.bak");
         if(Files.exists(file) && !Files.exists(backup)) Files.copy(file,backup);
     }
 }

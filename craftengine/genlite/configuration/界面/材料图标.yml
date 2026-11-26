@@ -1,0 +1,45 @@
+# Lore材料图标；复用CE物品纹理，独立字体避免影响既有字形。
+'schema-version': 1
+'images':
+  'genlite:material_lore_mechanical_parts':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/mechanical_parts.png'
+    'char': ''
+  'genlite:material_lore_gear':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/gear.png'
+    'char': ''
+  'genlite:material_lore_copper_coil':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/copper_coil.png'
+    'char': ''
+  'genlite:material_lore_machine_frame':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/machine_frame.png'
+    'char': ''
+  'genlite:material_lore_refined_alloy':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/refined_alloy.png'
+    'char': ''
+  'genlite:material_lore_fuel':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/fuel.png'
+    'char': ''
+  'genlite:material_lore_basic_upgrade_unit':
+    'height': 9
+    'ascent': 8
+    'font': 'genlite:materials'
+    'file': 'genlite:item/basic_upgrade_unit.png'
+    'char': ''

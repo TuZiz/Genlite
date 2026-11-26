@@ -1,0 +1,10 @@
+default-menu: 'genlite:warehouse-preview'
+resource-pack:
+  archive: true
+  compression-level: 6
+  merge:
+    sources: []
+  self-host:
+    enabled: false
+    send-on-join: false
+    send-after-build: false

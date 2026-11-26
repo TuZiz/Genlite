@@ -34,10 +34,14 @@ public final class ItemNames {
     public String resolve(String value) {
         String id=ids.get(value);
         if(id!=null) return id;
+        if(cn.genlite.domain.FuelPress.STRAW.equals(value)) return value;
+        if("燃料压制机".equals(value)) return "genlite:fuel_press";
         if(value!=null && value.matches("(genlite|minecraft):[a-z0-9_]+")) return value;
         throw new IllegalArgumentException("Unknown item name: "+value+"; check 物品名称.yml:items");
     }
-    public String name(String id) {return names.getOrDefault(id,id);}
+    public String name(String id) {
+        return names.getOrDefault(id, "genlite:fuel_press".equals(id) ? "燃料压制机" : id);
+    }
     public String machine(String value) {
         String id=value.contains(":") || ids.containsKey(value)?resolve(value):"genlite:"+value;
         if(!id.startsWith("genlite:")) throw new IllegalArgumentException("Invalid machine: "+value);

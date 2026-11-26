@@ -1,0 +1,1234 @@
+# 离线外观预览；库存为示例，存取按钮不执行真实业务。
+'id': 'genlite:warehouse-preview'
+'entry': 'home'
+'permission': 'genlite.use'
+'state':
+  'selected': '机械零件'
+  'notice': ''
+'pages':
+  'home':
+    'mode': 'canvas'
+    'title': ''
+    'width': 480
+    'height': 306
+    'elements':
+    - 'id': 'panel'
+      'type': 'image'
+      'x': 0
+      'y': 0
+      'width': 480
+      'height': 306
+      'asset': 'rafter:warehouse/panel'
+      'fit': 'contain'
+    - 'id': 'title'
+      'type': 'text'
+      'x': 20
+      'y': 12
+      'text':
+        'format': 'literal'
+        'value': '中央仓库'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 20
+    - 'id': 'subtitle'
+      'type': 'text'
+      'x': 20
+      'y': 38
+      'text':
+        'format': 'literal'
+        'value': '共享存储  /  12 种物品'
+        'color': '#8E9C91'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'global'
+      'type': 'text'
+      'x': 364
+      'y': 23
+      'text':
+        'format': 'literal'
+        'value': '全局仓库'
+        'color': '#BAC3B4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close'
+      'type': 'text'
+      'x': 446
+      'y': 22
+      'text':
+        'format': 'literal'
+        'value': '×'
+        'color': '#A7B1A4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close-hit'
+      'type': 'hit-area'
+      'x': 438
+      'y': 18
+      'width': 24
+      'height': 27
+      'actions':
+      - 'type': 'close'
+    - 'id': 'selected-0'
+      'type': 'image'
+      'x': 20
+      'y': 63
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '机械零件'
+    - 'id': 'icon-0'
+      'type': 'image'
+      'x': 32
+      'y': 72
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/mechanical_parts'
+      'fit': 'contain'
+    - 'id': 'name-0'
+      'type': 'text'
+      'x': 76
+      'y': 72
+      'text':
+        'format': 'literal'
+        'value': '机械零件'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-0'
+      'type': 'text'
+      'x': 76
+      'y': 90
+      'text':
+        'format': 'literal'
+        'value': '12,480'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-0'
+      'type': 'text'
+      'x': 201
+      'y': 92
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-0'
+      'type': 'hit-area'
+      'x': 20
+      'y': 63
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '机械零件'
+    - 'id': 'selected-1'
+      'type': 'image'
+      'x': 246
+      'y': 63
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '铜线圈'
+    - 'id': 'icon-1'
+      'type': 'image'
+      'x': 258
+      'y': 72
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/copper_coil'
+      'fit': 'contain'
+    - 'id': 'name-1'
+      'type': 'text'
+      'x': 302
+      'y': 72
+      'text':
+        'format': 'literal'
+        'value': '铜线圈'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-1'
+      'type': 'text'
+      'x': 302
+      'y': 90
+      'text':
+        'format': 'literal'
+        'value': '3,264'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-1'
+      'type': 'text'
+      'x': 427
+      'y': 92
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-1'
+      'type': 'hit-area'
+      'x': 246
+      'y': 63
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '铜线圈'
+    - 'id': 'selected-2'
+      'type': 'image'
+      'x': 20
+      'y': 120
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '齿轮'
+    - 'id': 'icon-2'
+      'type': 'image'
+      'x': 32
+      'y': 129
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/gear'
+      'fit': 'contain'
+    - 'id': 'name-2'
+      'type': 'text'
+      'x': 76
+      'y': 129
+      'text':
+        'format': 'literal'
+        'value': '齿轮'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-2'
+      'type': 'text'
+      'x': 76
+      'y': 147
+      'text':
+        'format': 'literal'
+        'value': '896'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-2'
+      'type': 'text'
+      'x': 201
+      'y': 149
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-2'
+      'type': 'hit-area'
+      'x': 20
+      'y': 117
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '齿轮'
+    - 'id': 'selected-3'
+      'type': 'image'
+      'x': 246
+      'y': 120
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '机器框架'
+    - 'id': 'icon-3'
+      'type': 'image'
+      'x': 258
+      'y': 129
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/machine_frame'
+      'fit': 'contain'
+    - 'id': 'name-3'
+      'type': 'text'
+      'x': 302
+      'y': 129
+      'text':
+        'format': 'literal'
+        'value': '机器框架'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-3'
+      'type': 'text'
+      'x': 302
+      'y': 147
+      'text':
+        'format': 'literal'
+        'value': '128'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-3'
+      'type': 'text'
+      'x': 427
+      'y': 149
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-3'
+      'type': 'hit-area'
+      'x': 246
+      'y': 117
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '机器框架'
+    - 'id': 'selected-4'
+      'type': 'image'
+      'x': 20
+      'y': 177
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '存储模块'
+    - 'id': 'icon-4'
+      'type': 'image'
+      'x': 32
+      'y': 186
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/storage_module'
+      'fit': 'contain'
+    - 'id': 'name-4'
+      'type': 'text'
+      'x': 76
+      'y': 186
+      'text':
+        'format': 'literal'
+        'value': '存储模块'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-4'
+      'type': 'text'
+      'x': 76
+      'y': 204
+      'text':
+        'format': 'literal'
+        'value': '64'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-4'
+      'type': 'text'
+      'x': 201
+      'y': 206
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-4'
+      'type': 'hit-area'
+      'x': 20
+      'y': 180
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '存储模块'
+    - 'id': 'selected-5'
+      'type': 'image'
+      'x': 246
+      'y': 177
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '普通燃料[煤炭级]'
+    - 'id': 'icon-5'
+      'type': 'image'
+      'x': 258
+      'y': 186
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/fuel'
+      'fit': 'contain'
+    - 'id': 'name-5'
+      'type': 'text'
+      'x': 302
+      'y': 186
+      'text':
+        'format': 'literal'
+        'value': '普通燃料[煤炭级]'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-5'
+      'type': 'text'
+      'x': 302
+      'y': 204
+      'text':
+        'format': 'literal'
+        'value': '2,048'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-5'
+      'type': 'text'
+      'x': 427
+      'y': 206
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-5'
+      'type': 'hit-area'
+      'x': 246
+      'y': 180
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '普通燃料[煤炭级]'
+    - 'id': 'previous'
+      'type': 'text'
+      'x': 22
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '<'
+        'color': '#819286'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'page'
+      'type': 'text'
+      'x': 56
+      'y': 271
+      'text':
+        'format': 'literal'
+        'value': '1 / 2'
+        'color': '#B4BFAE'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'next'
+      'type': 'text'
+      'x': 108
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '>'
+        'color': '#BCC7AF'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'next-hit'
+      'type': 'hit-area'
+      'x': 99
+      'y': 261
+      'width': 27
+      'height': 27
+      'actions':
+      - 'type': 'open-page'
+        'page': 'next'
+    - 'id': 'selection'
+      'type': 'text'
+      'x': 146
+      'y': 271
+      'text':
+        'format': 'literal'
+        'color': '#94A88F'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'selected'
+    - 'id': 'deposit'
+      'type': 'text'
+      'x': 302
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '存入同类'
+        'color': '#C4CDBB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'withdraw'
+      'type': 'text'
+      'x': 392
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '取出一组'
+        'color': '#F1E5BB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'deposit-hit'
+      'type': 'hit-area'
+      'x': 282
+      'y': 261
+      'width': 79
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：存入同类物品'
+    - 'id': 'withdraw-hit'
+      'type': 'hit-area'
+      'x': 372
+      'y': 261
+      'width': 88
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：取出一组物品'
+    - 'id': 'notice'
+      'type': 'text'
+      'x': 20
+      'y': 291
+      'text':
+        'format': 'literal'
+        'color': '#738578'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'notice'
+  'next':
+    'mode': 'canvas'
+    'title': ''
+    'width': 480
+    'height': 306
+    'elements':
+    - 'id': 'panel'
+      'type': 'image'
+      'x': 0
+      'y': 0
+      'width': 480
+      'height': 306
+      'asset': 'rafter:warehouse/panel'
+      'fit': 'contain'
+    - 'id': 'title'
+      'type': 'text'
+      'x': 20
+      'y': 12
+      'text':
+        'format': 'literal'
+        'value': '中央仓库'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 20
+    - 'id': 'subtitle'
+      'type': 'text'
+      'x': 20
+      'y': 38
+      'text':
+        'format': 'literal'
+        'value': '共享存储  /  12 种物品'
+        'color': '#8E9C91'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'global'
+      'type': 'text'
+      'x': 364
+      'y': 23
+      'text':
+        'format': 'literal'
+        'value': '全局仓库'
+        'color': '#BAC3B4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close'
+      'type': 'text'
+      'x': 446
+      'y': 22
+      'text':
+        'format': 'literal'
+        'value': '×'
+        'color': '#A7B1A4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close-hit'
+      'type': 'hit-area'
+      'x': 438
+      'y': 18
+      'width': 24
+      'height': 27
+      'actions':
+      - 'type': 'close'
+    - 'id': 'selected-0'
+      'type': 'image'
+      'x': 20
+      'y': 63
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '精炼合金'
+    - 'id': 'icon-0'
+      'type': 'image'
+      'x': 32
+      'y': 72
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/refined_alloy'
+      'fit': 'contain'
+    - 'id': 'name-0'
+      'type': 'text'
+      'x': 76
+      'y': 72
+      'text':
+        'format': 'literal'
+        'value': '精炼合金'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-0'
+      'type': 'text'
+      'x': 76
+      'y': 90
+      'text':
+        'format': 'literal'
+        'value': '768'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-0'
+      'type': 'text'
+      'x': 201
+      'y': 92
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-0'
+      'type': 'hit-area'
+      'x': 20
+      'y': 63
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '精炼合金'
+    - 'id': 'selected-1'
+      'type': 'image'
+      'x': 246
+      'y': 63
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '工业芯片'
+    - 'id': 'icon-1'
+      'type': 'image'
+      'x': 258
+      'y': 72
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/industrial_chip'
+      'fit': 'contain'
+    - 'id': 'name-1'
+      'type': 'text'
+      'x': 302
+      'y': 72
+      'text':
+        'format': 'literal'
+        'value': '工业芯片'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-1'
+      'type': 'text'
+      'x': 302
+      'y': 90
+      'text':
+        'format': 'literal'
+        'value': '240'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-1'
+      'type': 'text'
+      'x': 427
+      'y': 92
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-1'
+      'type': 'hit-area'
+      'x': 246
+      'y': 63
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '工业芯片'
+    - 'id': 'selected-2'
+      'type': 'image'
+      'x': 20
+      'y': 120
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '能量电池'
+    - 'id': 'icon-2'
+      'type': 'image'
+      'x': 32
+      'y': 129
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/energy_cell'
+      'fit': 'contain'
+    - 'id': 'name-2'
+      'type': 'text'
+      'x': 76
+      'y': 129
+      'text':
+        'format': 'literal'
+        'value': '能量电池'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-2'
+      'type': 'text'
+      'x': 76
+      'y': 147
+      'text':
+        'format': 'literal'
+        'value': '96'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-2'
+      'type': 'text'
+      'x': 201
+      'y': 149
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-2'
+      'type': 'hit-area'
+      'x': 20
+      'y': 117
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '能量电池'
+    - 'id': 'selected-3'
+      'type': 'image'
+      'x': 246
+      'y': 120
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '基础升级单元'
+    - 'id': 'icon-3'
+      'type': 'image'
+      'x': 258
+      'y': 129
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/basic_upgrade_unit'
+      'fit': 'contain'
+    - 'id': 'name-3'
+      'type': 'text'
+      'x': 302
+      'y': 129
+      'text':
+        'format': 'literal'
+        'value': '基础升级单元'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-3'
+      'type': 'text'
+      'x': 302
+      'y': 147
+      'text':
+        'format': 'literal'
+        'value': '32'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-3'
+      'type': 'text'
+      'x': 427
+      'y': 149
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-3'
+      'type': 'hit-area'
+      'x': 246
+      'y': 117
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '基础升级单元'
+    - 'id': 'selected-4'
+      'type': 'image'
+      'x': 20
+      'y': 177
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '远古核心'
+    - 'id': 'icon-4'
+      'type': 'image'
+      'x': 32
+      'y': 186
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/ancient_core'
+      'fit': 'contain'
+    - 'id': 'name-4'
+      'type': 'text'
+      'x': 76
+      'y': 186
+      'text':
+        'format': 'literal'
+        'value': '远古核心'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-4'
+      'type': 'text'
+      'x': 76
+      'y': 204
+      'text':
+        'format': 'literal'
+        'value': '8'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-4'
+      'type': 'text'
+      'x': 201
+      'y': 206
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-4'
+      'type': 'hit-area'
+      'x': 20
+      'y': 180
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '远古核心'
+    - 'id': 'selected-5'
+      'type': 'image'
+      'x': 246
+      'y': 177
+      'width': 214
+      'height': 49
+      'asset': 'rafter:warehouse/selected'
+      'fit': 'contain'
+      'visible':
+        'type': 'state-equals'
+        'state': 'selected'
+        'value': '魔力碎片'
+    - 'id': 'icon-5'
+      'type': 'image'
+      'x': 258
+      'y': 186
+      'width': 32
+      'height': 32
+      'asset': 'rafter:warehouse/mana_shard'
+      'fit': 'contain'
+    - 'id': 'name-5'
+      'type': 'text'
+      'x': 302
+      'y': 186
+      'text':
+        'format': 'literal'
+        'value': '魔力碎片'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'count-5'
+      'type': 'text'
+      'x': 302
+      'y': 204
+      'text':
+        'format': 'literal'
+        'value': '1,536'
+        'color': '#DBCA8E'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'unit-5'
+      'type': 'text'
+      'x': 427
+      'y': 206
+      'text':
+        'format': 'literal'
+        'value': '个'
+        'color': '#7F9386'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'row-5'
+      'type': 'hit-area'
+      'x': 246
+      'y': 180
+      'width': 214
+      'height': 45
+      'actions':
+      - 'type': 'set-state'
+        'state': 'selected'
+        'value': '魔力碎片'
+    - 'id': 'previous'
+      'type': 'text'
+      'x': 22
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '<'
+        'color': '#819286'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'page'
+      'type': 'text'
+      'x': 56
+      'y': 271
+      'text':
+        'format': 'literal'
+        'value': '2 / 2'
+        'color': '#B4BFAE'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'next'
+      'type': 'text'
+      'x': 108
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '>'
+        'color': '#BCC7AF'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'previous-hit'
+      'type': 'hit-area'
+      'x': 18
+      'y': 261
+      'width': 27
+      'height': 27
+      'actions':
+      - 'type': 'open-page'
+        'page': 'home'
+    - 'id': 'selection'
+      'type': 'text'
+      'x': 146
+      'y': 271
+      'text':
+        'format': 'literal'
+        'color': '#94A88F'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'selected'
+    - 'id': 'deposit'
+      'type': 'text'
+      'x': 302
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '存入同类'
+        'color': '#C4CDBB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'withdraw'
+      'type': 'text'
+      'x': 392
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '取出一组'
+        'color': '#F1E5BB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'deposit-hit'
+      'type': 'hit-area'
+      'x': 282
+      'y': 261
+      'width': 79
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：存入同类物品'
+    - 'id': 'withdraw-hit'
+      'type': 'hit-area'
+      'x': 372
+      'y': 261
+      'width': 88
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：取出一组物品'
+    - 'id': 'notice'
+      'type': 'text'
+      'x': 20
+      'y': 291
+      'text':
+        'format': 'literal'
+        'color': '#738578'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'notice'
+  'empty':
+    'mode': 'canvas'
+    'title': ''
+    'width': 480
+    'height': 306
+    'elements':
+    - 'id': 'panel'
+      'type': 'image'
+      'x': 0
+      'y': 0
+      'width': 480
+      'height': 306
+      'asset': 'rafter:warehouse/empty'
+      'fit': 'contain'
+    - 'id': 'title'
+      'type': 'text'
+      'x': 20
+      'y': 12
+      'text':
+        'format': 'literal'
+        'value': '中央仓库'
+        'color': '#E5E7D9'
+        'font': 'fusion_pixel'
+        'font-size': 20
+    - 'id': 'subtitle'
+      'type': 'text'
+      'x': 20
+      'y': 38
+      'text':
+        'format': 'literal'
+        'value': '共享存储  /  暂无物品'
+        'color': '#8E9C91'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'global'
+      'type': 'text'
+      'x': 364
+      'y': 23
+      'text':
+        'format': 'literal'
+        'value': '全局仓库'
+        'color': '#BAC3B4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close'
+      'type': 'text'
+      'x': 446
+      'y': 22
+      'text':
+        'format': 'literal'
+        'value': '×'
+        'color': '#A7B1A4'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'close-hit'
+      'type': 'hit-area'
+      'x': 438
+      'y': 18
+      'width': 24
+      'height': 27
+      'actions':
+      - 'type': 'close'
+    - 'id': 'empty-title'
+      'type': 'text'
+      'x': 200
+      'y': 122
+      'text':
+        'format': 'literal'
+        'value': '仓库还是空的'
+        'color': '#CCD3C3'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'empty-help'
+      'type': 'text'
+      'x': 175
+      'y': 146
+      'text':
+        'format': 'literal'
+        'value': '生产的物品会在这里显示'
+        'color': '#87978A'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'previous'
+      'type': 'text'
+      'x': 22
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '<'
+        'color': '#819286'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'page'
+      'type': 'text'
+      'x': 56
+      'y': 271
+      'text':
+        'format': 'literal'
+        'value': '1 / 1'
+        'color': '#B4BFAE'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'next'
+      'type': 'text'
+      'x': 108
+      'y': 270
+      'text':
+        'format': 'literal'
+        'value': '>'
+        'color': '#BCC7AF'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'selection'
+      'type': 'text'
+      'x': 146
+      'y': 271
+      'text':
+        'format': 'literal'
+        'color': '#94A88F'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'selected'
+    - 'id': 'deposit'
+      'type': 'text'
+      'x': 302
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '存入同类'
+        'color': '#C4CDBB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'withdraw'
+      'type': 'text'
+      'x': 392
+      'y': 269
+      'text':
+        'format': 'literal'
+        'value': '取出一组'
+        'color': '#F1E5BB'
+        'font': 'fusion_pixel'
+        'font-size': 10
+    - 'id': 'deposit-hit'
+      'type': 'hit-area'
+      'x': 282
+      'y': 261
+      'width': 79
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：存入同类物品'
+    - 'id': 'withdraw-hit'
+      'type': 'hit-area'
+      'x': 372
+      'y': 261
+      'width': 88
+      'height': 27
+      'actions':
+      - 'type': 'set-state'
+        'state': 'notice'
+        'value': '预览：取出一组物品'
+    - 'id': 'notice'
+      'type': 'text'
+      'x': 20
+      'y': 291
+      'text':
+        'format': 'literal'
+        'color': '#738578'
+        'font': 'fusion_pixel'
+        'font-size': 10
+        'binding':
+          'type': 'state'
+          'key': 'notice'

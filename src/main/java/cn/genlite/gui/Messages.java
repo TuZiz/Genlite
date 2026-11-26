@@ -21,6 +21,7 @@ public final class Messages {
                 .children(component.children().stream().map(Messages::nonItalic).toList());
     }
     public Component text(String value) { return render(value,Map.of()); }
+    public java.util.List<String> lines(String key) { return language.getStringList(key); }
     public Component key(String key) {
         String value=language.getString(key);
         if (value==null) throw new IllegalStateException("lang/zh_cn.yml:"+key+" missing");

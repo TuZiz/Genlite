@@ -2,7 +2,7 @@
 #          中央仓库 (资源存储容器)
 #  点击物品取出；Shift 点击背包原版资源可存入
 # ==========================================
-schema-version: 2
+schema-version: 3
 
 # 菜单标题：延续金色主题，槽位占用使用青绿与浅灰区分
 title: '<#FFB75E>✦ <#FFD700><bold>中央仓库</bold> <#5C6B73>· <#A8FF78><used_slots><#7F8C8D>/<#89F7FE><slots>'
@@ -31,9 +31,9 @@ elements:
     action: stock
 
   X:
-    material: BARRIER
-    name: '<#FF6B6B>✖ <#FF8E8E><bold>关闭仓库</bold>'
+    material: ARROW
+    name: '<#E5CC97>返回中央仓库'
     lore:
       - ''
-      - ' <#FF6B6B>▶ <#FFD1D1>[点击] 关闭当前界面'
-    action: close
+      - '<#A7B8AB>点击返回六格仓库总览'
+    action: overview

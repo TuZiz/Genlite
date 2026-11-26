@@ -11,13 +11,14 @@ import java.util.*;
 
 /** Rendering runs on the viewing player's scheduler, through the shared non-italic renderer. */
 final class FuelMenuRenderer {
-    private final YamlConfiguration config;
+    private final YamlConfiguration generatorConfig,coreConfig;
     private final MachineEngine engine;
     private final Messages messages;
     private final MachineText text;
     private final CraftItems items;
-    FuelMenuRenderer(YamlConfiguration config,MachineEngine engine,Messages messages,MachineText text,CraftItems items) {
-        this.config=config;this.engine=engine;this.messages=messages;this.text=text;this.items=items;
+    FuelMenuRenderer(YamlConfiguration config,MachineEngine engine,Messages messages,MachineText text,CraftItems items) {this(config,config,engine,messages,text,items);}
+    FuelMenuRenderer(YamlConfiguration config,YamlConfiguration coreConfig,MachineEngine engine,Messages messages,MachineText text,CraftItems items) {
+        this.generatorConfig=config;this.coreConfig=coreConfig;this.engine=engine;this.messages=messages;this.text=text;this.items=items;
     }
     Map<String,Component> variables(Machine m,Rules rules) {
         var vars=text.variables(m,engine==null?Map.of(m.id(),m):engine.snapshot().machines(),engine==null?Set.of():engine.active());
@@ -26,6 +27,7 @@ final class FuelMenuRenderer {
         return vars;
     }
     void draw(FuelSession s,Machine m) {
+        var config=m.collectorType()?coreConfig:generatorConfig;
         var vars=variables(m,engine.rules());
         String shape=String.join("",config.getStringList("shape"));
         if(s.inventory==null) s.inventory=Bukkit.createInventory(s,shape.length(),messages.render(config.getString("title"),vars));

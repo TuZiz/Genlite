@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 63,
+    "supported_formats": [
+      63,
+      97
+    ],
+    "min_format": [
+      63,
+      0
+    ],
+    "max_format": [
+      97,
+      1
+    ],
+    "description": "Rafter Dialog menus"
+  }
+}

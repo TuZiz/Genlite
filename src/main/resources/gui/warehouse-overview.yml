@@ -1,0 +1,5155 @@
+# 六种物品每页，两列三行清单；点击取出，手持物品点击或 Shift 点击背包存入。
+# glyphs 与 CE 字体资源配套；修改 Shape 需要同步调整贴图和字体坐标。
+'schema-version': 5
+'title': '<#FFFFFF><surface>'
+'shape':
+- 'OCCC OCCC'
+- 'CCCC CCCC'
+- 'OCCC OCCC'
+- 'CCCC CCCC'
+- 'OCCC OCCC'
+- 'P  N GGGX'
+'elements':
+  'O':
+    'lore':
+    - '<#94A3B8>库存：<#F4D48B><count>'
+    - ''
+    - '<#A7B8AB>左键取 1 个 · 右键取 10 个'
+    - '<#A7B8AB>Shift 左键取一组 · Shift 右键取全部'
+    - '<#A7B8AB>手持物品点击存入 · 背包 Shift 点击存入'
+    'action': 'stock'
+    'empty':
+      'name': '<#A7B8AB>存入物品'
+      'lore':
+      - '<#A7B8AB>手持物品：左键存一叠 · 右键存 1 个'
+      - '<#A7B8AB>也可 Shift 点击背包物品存入'
+  'C':
+    'item': 'genlite:warehouse_ui_button'
+    'lore':
+    - '<#94A3B8>库存：<#F4D48B><count>'
+    - ''
+    - '<#A7B8AB>左键取 1 个 · 右键取 10 个'
+    - '<#A7B8AB>Shift 左键取一组 · Shift 右键取全部'
+    - '<#A7B8AB>手持物品点击存入 · 背包 Shift 点击存入'
+    'action': 'stock'
+  'P':
+    'item': 'genlite:warehouse_ui_button'
+    'name': '<#F2DFAB>上一页'
+    'action': 'previous'
+    'lore':
+    - '<#A7B8AB>第 <page> / <pages> 页'
+    'disabled':
+      'name': '<#89957F>已是第一页'
+      'lore':
+      - '<#A7B8AB>第 <page> / <pages> 页'
+  'G':
+    'item': 'genlite:warehouse_ui_button'
+    'name': '<#F2DFAB>全局仓库'
+    'action': 'global'
+    'lore':
+    - '<#A7B8AB>打开原有仓库管理界面'
+    - '<#A7B8AB>存取物品；与当前页面共用库存'
+  'X':
+    'item': 'genlite:warehouse_ui_button'
+    'name': '<#DF8E76>关闭仓库'
+    'action': 'close'
+  'N':
+    'item': 'genlite:warehouse_ui_button'
+    'name': '<#F2DFAB>下一页'
+    'action': 'next'
+    'lore':
+    - '<#A7B8AB>第 <page> / <pages> 页'
+    'disabled':
+      'name': '<#89957F>已是最后一页'
+      'lore':
+      - '<#A7B8AB>第 <page> / <pages> 页'
+'glyphs':
+  'background': ''
+  'empty-background': ''
+  'separators': ''
+  'previous':
+    'enabled': ''
+    'disabled': ''
+  'next':
+    'enabled': ''
+    'disabled': ''
+  'numbers':
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  'labels':
+    'genlite:cobblestone_generator':
+      'chars': ''
+      'width': 49
+    'genlite:timber_generator':
+      'chars': ''
+      'width': 49
+    'genlite:iron_generator':
+      'chars': ''
+      'width': 39
+    'genlite:resource_collector':
+      'chars': ''
+      'width': 39
+    'genlite:fuel':
+      'chars': ''
+      'width': 39
+    'genlite:binding_tool':
+      'chars': ''
+      'width': 39
+    'genlite:basic_upgrade_unit':
+      'chars': ''
+      'width': 39
+    'genlite:mechanical_parts':
+      'chars': ''
+      'width': 19
+    'genlite:gear':
+      'chars': ''
+      'width': 19
+    'genlite:copper_coil':
+      'chars': ''
+      'width': 19
+    'genlite:machine_frame':
+      'chars': ''
+      'width': 19
+    'genlite:energy_cell':
+      'chars': ''
+      'width': 29
+    'genlite:storage_module':
+      'chars': ''
+      'width': 19
+    'genlite:mana_shard':
+      'chars': ''
+      'width': 39
+    'genlite:ancient_core':
+      'chars': ''
+      'width': 39
+    'genlite:industrial_chip':
+      'chars': ''
+      'width': 19
+    'genlite:refined_alloy':
+      'chars': ''
+      'width': 19
+    'minecraft:cobblestone':
+      'chars': ''
+      'width': 19
+    'minecraft:oak_log':
+      'chars': ''
+      'width': 39
+    'minecraft:iron_ingot':
+      'chars': ''
+      'width': 19
+    'minecraft:raw_iron':
+      'chars': ''
+      'width': 19
+    'minecraft:chest':
+      'chars': ''
+      'width': 19
+    'minecraft:stick':
+      'chars': ''
+      'width': 19
+    'minecraft:acacia_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_button':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_door':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_leaves':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_log':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_planks':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:acacia_wood':
+      'chars': ''
+      'width': 39
+    'minecraft:activator_rail':
+      'chars': ''
+      'width': 39
+    'minecraft:allay_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:allium':
+      'chars': ''
+      'width': 29
+    'minecraft:amethyst_block':
+      'chars': ''
+      'width': 39
+    'minecraft:amethyst_cluster':
+      'chars': ''
+      'width': 39
+    'minecraft:amethyst_shard':
+      'chars': ''
+      'width': 49
+    'minecraft:ancient_debris':
+      'chars': ''
+      'width': 39
+    'minecraft:andesite':
+      'chars': ''
+      'width': 29
+    'minecraft:andesite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:andesite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:andesite_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:angler_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:anvil':
+      'chars': ''
+      'width': 19
+    'minecraft:apple':
+      'chars': ''
+      'width': 19
+    'minecraft:archer_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:armadillo_scute':
+      'chars': ''
+      'width': 39
+    'minecraft:armadillo_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:armor_stand':
+      'chars': ''
+      'width': 29
+    'minecraft:arms_up_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:arrow':
+      'chars': ''
+      'width': 9
+    'minecraft:attached_melon_stem':
+      'chars': ''
+      'width': 49
+    'minecraft:attached_pumpkin_stem':
+      'chars': ''
+      'width': 49
+    'minecraft:axolotl_bucket':
+      'chars': ''
+      'width': 39
+    'minecraft:axolotl_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:azalea':
+      'chars': ''
+      'width': 39
+    'minecraft:azalea_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:azure_bluet':
+      'chars': ''
+      'width': 49
+    'minecraft:baked_potato':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_block':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_button':
+      'chars': ''
+      'width': 29
+    'minecraft:bamboo_chest_raft':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_door':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_fence':
+      'chars': ''
+      'width': 29
+    'minecraft:bamboo_fence_gate':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:bamboo_mosaic':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_mosaic_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:bamboo_mosaic_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:bamboo_planks':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_pressure_plate':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_raft':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_sapling':
+      'chars': ''
+      'width': 19
+    'minecraft:bamboo_shelf':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_sign':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_slab':
+      'chars': ''
+      'width': 29
+    'minecraft:bamboo_stairs':
+      'chars': ''
+      'width': 29
+    'minecraft:bamboo_trapdoor':
+      'chars': ''
+      'width': 39
+    'minecraft:bamboo_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:bamboo_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:barrel':
+      'chars': ''
+      'width': 19
+    'minecraft:barrier':
+      'chars': ''
+      'width': 19
+    'minecraft:basalt':
+      'chars': ''
+      'width': 29
+    'minecraft:bat_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:beacon':
+      'chars': ''
+      'width': 19
+    'minecraft:bedrock':
+      'chars': ''
+      'width': 19
+    'minecraft:bee_nest':
+      'chars': ''
+      'width': 19
+    'minecraft:bee_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:beef':
+      'chars': ''
+      'width': 29
+    'minecraft:beehive':
+      'chars': ''
+      'width': 19
+    'minecraft:beetroot':
+      'chars': ''
+      'width': 29
+    'minecraft:beetroot_seeds':
+      'chars': ''
+      'width': 39
+    'minecraft:beetroot_soup':
+      'chars': ''
+      'width': 29
+    'minecraft:beetroots':
+      'chars': ''
+      'width': 29
+    'minecraft:bell':
+      'chars': ''
+      'width': 9
+    'minecraft:big_dripleaf':
+      'chars': ''
+      'width': 49
+    'minecraft:big_dripleaf_stem':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_boat':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_button':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_door':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_log':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_sapling':
+      'chars': ''
+      'width': 39
+    'minecraft:birch_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:birch_wood':
+      'chars': ''
+      'width': 29
+    'minecraft:black_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:black_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:black_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:black_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:black_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:black_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:black_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:black_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:black_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:black_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:black_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:black_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:black_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:black_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:black_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:black_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:blackstone':
+      'chars': ''
+      'width': 19
+    'minecraft:blackstone_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:blackstone_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:blackstone_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:blade_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:blast_furnace':
+      'chars': ''
+      'width': 19
+    'minecraft:blaze_powder':
+      'chars': ''
+      'width': 29
+    'minecraft:blaze_rod':
+      'chars': ''
+      'width': 29
+    'minecraft:blaze_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:blue_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_ice':
+      'chars': ''
+      'width': 19
+    'minecraft:blue_orchid':
+      'chars': ''
+      'width': 19
+    'minecraft:blue_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:blue_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:blue_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:bogged_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:bolt_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:bone':
+      'chars': ''
+      'width': 19
+    'minecraft:bone_block':
+      'chars': ''
+      'width': 19
+    'minecraft:bone_meal':
+      'chars': ''
+      'width': 19
+    'minecraft:book':
+      'chars': ''
+      'width': 9
+    'minecraft:bookshelf':
+      'chars': ''
+      'width': 19
+    'minecraft:bordure_indented_banner_pattern':
+      'chars': ''
+      'width': 49
+    'minecraft:bow':
+      'chars': ''
+      'width': 9
+    'minecraft:bowl':
+      'chars': ''
+      'width': 9
+    'minecraft:brain_coral':
+      'chars': ''
+      'width': 39
+    'minecraft:brain_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:brain_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:brain_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:bread':
+      'chars': ''
+      'width': 19
+    'minecraft:breeze_rod':
+      'chars': ''
+      'width': 29
+    'minecraft:breeze_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:brewer_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:brewing_stand':
+      'chars': ''
+      'width': 29
+    'minecraft:brick':
+      'chars': ''
+      'width': 19
+    'minecraft:brick_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:brick_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:brick_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:bricks':
+      'chars': ''
+      'width': 29
+    'minecraft:brown_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:brown_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_mushroom':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_mushroom_block':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:brown_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:brown_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:brush':
+      'chars': ''
+      'width': 19
+    'minecraft:bubble_column':
+      'chars': ''
+      'width': 29
+    'minecraft:bubble_coral':
+      'chars': ''
+      'width': 39
+    'minecraft:bubble_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:bubble_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:bubble_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:bucket':
+      'chars': ''
+      'width': 19
+    'minecraft:budding_amethyst':
+      'chars': ''
+      'width': 49
+    'minecraft:bundle':
+      'chars': ''
+      'width': 29
+    'minecraft:burn_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:bush':
+      'chars': ''
+      'width': 29
+    'minecraft:cactus':
+      'chars': ''
+      'width': 29
+    'minecraft:cactus_flower':
+      'chars': ''
+      'width': 39
+    'minecraft:cake':
+      'chars': ''
+      'width': 19
+    'minecraft:calcite':
+      'chars': ''
+      'width': 29
+    'minecraft:calibrated_sculk_sensor':
+      'chars': ''
+      'width': 49
+    'minecraft:camel_husk_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:camel_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:campfire':
+      'chars': ''
+      'width': 19
+    'minecraft:candle':
+      'chars': ''
+      'width': 19
+    'minecraft:candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:carrot':
+      'chars': ''
+      'width': 27
+    'minecraft:carrot_on_a_stick':
+      'chars': ''
+      'width': 49
+    'minecraft:carrots':
+      'chars': ''
+      'width': 27
+    'minecraft:cartography_table':
+      'chars': ''
+      'width': 29
+    'minecraft:carved_pumpkin':
+      'chars': ''
+      'width': 39
+    'minecraft:cat_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:cauldron':
+      'chars': ''
+      'width': 29
+    'minecraft:cave_spider_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:cave_vines':
+      'chars': ''
+      'width': 39
+    'minecraft:cave_vines_plant':
+      'chars': ''
+      'width': 49
+    'minecraft:chain_command_block':
+      'chars': ''
+      'width': 49
+    'minecraft:chainmail_boots':
+      'chars': ''
+      'width': 39
+    'minecraft:chainmail_chestplate':
+      'chars': ''
+      'width': 39
+    'minecraft:chainmail_helmet':
+      'chars': ''
+      'width': 39
+    'minecraft:chainmail_leggings':
+      'chars': ''
+      'width': 39
+    'minecraft:charcoal':
+      'chars': ''
+      'width': 19
+    'minecraft:cherry_boat':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_button':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_door':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_log':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_sapling':
+      'chars': ''
+      'width': 39
+    'minecraft:cherry_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:cherry_wood':
+      'chars': ''
+      'width': 29
+    'minecraft:chest_minecart':
+      'chars': ''
+      'width': 39
+    'minecraft:chicken':
+      'chars': ''
+      'width': 29
+    'minecraft:chicken_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:chipped_anvil':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_bookshelf':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_cinnabar':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_copper':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_deepslate':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_nether_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_polished_blackstone':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_quartz_block':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_red_sandstone':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_resin_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_sandstone':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_stone_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_sulfur':
+      'chars': ''
+      'width': 39
+    'minecraft:chiseled_tuff':
+      'chars': ''
+      'width': 49
+    'minecraft:chiseled_tuff_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:chorus_flower':
+      'chars': ''
+      'width': 29
+    'minecraft:chorus_fruit':
+      'chars': ''
+      'width': 29
+    'minecraft:chorus_plant':
+      'chars': ''
+      'width': 39
+    'minecraft:cinnabar':
+      'chars': ''
+      'width': 19
+    'minecraft:cinnabar_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cinnabar_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:cinnabar_brick_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:cinnabar_bricks':
+      'chars': ''
+      'width': 29
+    'minecraft:cinnabar_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:cinnabar_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:cinnabar_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:clay':
+      'chars': ''
+      'width': 19
+    'minecraft:clay_ball':
+      'chars': ''
+      'width': 29
+    'minecraft:clock':
+      'chars': ''
+      'width': 19
+    'minecraft:closed_eyeblossom':
+      'chars': ''
+      'width': 49
+    'minecraft:coal':
+      'chars': ''
+      'width': 19
+    'minecraft:coal_block':
+      'chars': ''
+      'width': 29
+    'minecraft:coal_ore':
+      'chars': ''
+      'width': 29
+    'minecraft:coarse_dirt':
+      'chars': ''
+      'width': 19
+    'minecraft:coast_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:cobbled_deepslate':
+      'chars': ''
+      'width': 49
+    'minecraft:cobbled_deepslate_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cobbled_deepslate_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:cobbled_deepslate_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:cobblestone_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:cobblestone_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:cobblestone_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:cobweb':
+      'chars': ''
+      'width': 29
+    'minecraft:cocoa':
+      'chars': ''
+      'width': 29
+    'minecraft:cocoa_beans':
+      'chars': ''
+      'width': 29
+    'minecraft:cod':
+      'chars': ''
+      'width': 29
+    'minecraft:cod_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:cod_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:command_block':
+      'chars': ''
+      'width': 39
+    'minecraft:command_block_minecart':
+      'chars': ''
+      'width': 49
+    'minecraft:comparator':
+      'chars': ''
+      'width': 49
+    'minecraft:compass':
+      'chars': ''
+      'width': 29
+    'minecraft:composter':
+      'chars': ''
+      'width': 29
+    'minecraft:conduit':
+      'chars': ''
+      'width': 39
+    'minecraft:cooked_beef':
+      'chars': ''
+      'width': 19
+    'minecraft:cooked_chicken':
+      'chars': ''
+      'width': 29
+    'minecraft:cooked_cod':
+      'chars': ''
+      'width': 29
+    'minecraft:cooked_mutton':
+      'chars': ''
+      'width': 29
+    'minecraft:cooked_porkchop':
+      'chars': ''
+      'width': 29
+    'minecraft:cooked_rabbit':
+      'chars': ''
+      'width': 29
+    'minecraft:cooked_salmon':
+      'chars': ''
+      'width': 29
+    'minecraft:cookie':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_axe':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_bars':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_block':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_boots':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_bulb':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_chain':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_chest':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_chestplate':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_door':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_golem_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:copper_golem_statue':
+      'chars': ''
+      'width': 39
+    'minecraft:copper_grate':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_helmet':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_hoe':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_horse_armor':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_ingot':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_lantern':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_leggings':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_nautilus_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:copper_nugget':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_ore':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_pickaxe':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_shovel':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_spear':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_sword':
+      'chars': ''
+      'width': 19
+    'minecraft:copper_torch':
+      'chars': ''
+      'width': 29
+    'minecraft:copper_trapdoor':
+      'chars': ''
+      'width': 39
+    'minecraft:copper_wall_torch':
+      'chars': ''
+      'width': 49
+    'minecraft:cornflower':
+      'chars': ''
+      'width': 29
+    'minecraft:cow_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:cracked_deepslate_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:cracked_deepslate_tiles':
+      'chars': ''
+      'width': 49
+    'minecraft:cracked_nether_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:cracked_polished_blackstone_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:cracked_stone_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:crafter':
+      'chars': ''
+      'width': 29
+    'minecraft:crafting_table':
+      'chars': ''
+      'width': 29
+    'minecraft:creaking_heart':
+      'chars': ''
+      'width': 39
+    'minecraft:creaking_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:creeper_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:creeper_head':
+      'chars': ''
+      'width': 49
+    'minecraft:creeper_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:creeper_wall_head':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_button':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_door':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_fungus':
+      'chars': ''
+      'width': 29
+    'minecraft:crimson_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_hyphae':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_nylium':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_roots':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_stem':
+      'chars': ''
+      'width': 39
+    'minecraft:crimson_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:crimson_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:crossbow':
+      'chars': ''
+      'width': 9
+    'minecraft:crying_obsidian':
+      'chars': ''
+      'width': 49
+    'minecraft:cut_copper':
+      'chars': ''
+      'width': 39
+    'minecraft:cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:cut_red_sandstone':
+      'chars': ''
+      'width': 49
+    'minecraft:cut_red_sandstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cut_sandstone':
+      'chars': ''
+      'width': 39
+    'minecraft:cut_sandstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:cyan_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:cyan_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:cyan_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:damaged_anvil':
+      'chars': ''
+      'width': 49
+    'minecraft:dandelion':
+      'chars': ''
+      'width': 29
+    'minecraft:danger_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_button':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_door':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_leaves':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_log':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_planks':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_oak_wood':
+      'chars': ''
+      'width': 39
+    'minecraft:dark_prismarine':
+      'chars': ''
+      'width': 39
+    'minecraft:dark_prismarine_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:dark_prismarine_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:daylight_detector':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_brain_coral':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_brain_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_brain_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_brain_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_bubble_coral':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_bubble_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_bubble_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_bubble_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_bush':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_fire_coral':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_fire_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_fire_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_fire_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_horn_coral':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_horn_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_horn_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_horn_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_tube_coral':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_tube_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_tube_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:dead_tube_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:debug_stick':
+      'chars': ''
+      'width': 29
+    'minecraft:decorated_pot':
+      'chars': ''
+      'width': 39
+    'minecraft:deepslate':
+      'chars': ''
+      'width': 29
+    'minecraft:deepslate_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_brick_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:deepslate_coal_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_copper_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_diamond_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_emerald_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_gold_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_iron_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_lapis_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_redstone_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_tile_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_tile_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_tile_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:deepslate_tiles':
+      'chars': ''
+      'width': 39
+    'minecraft:detector_rail':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond':
+      'chars': ''
+      'width': 19
+    'minecraft:diamond_axe':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_block':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_boots':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_chestplate':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_helmet':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_hoe':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_horse_armor':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_leggings':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_nautilus_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:diamond_ore':
+      'chars': ''
+      'width': 39
+    'minecraft:diamond_pickaxe':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_shovel':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_spear':
+      'chars': ''
+      'width': 29
+    'minecraft:diamond_sword':
+      'chars': ''
+      'width': 29
+    'minecraft:diorite':
+      'chars': ''
+      'width': 29
+    'minecraft:diorite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:diorite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:diorite_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:dirt':
+      'chars': ''
+      'width': 19
+    'minecraft:dirt_path':
+      'chars': ''
+      'width': 19
+    'minecraft:disc_fragment_5':
+      'chars': ''
+      'width': 39
+    'minecraft:dispenser':
+      'chars': ''
+      'width': 29
+    'minecraft:dolphin_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:donkey_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:dragon_breath':
+      'chars': ''
+      'width': 19
+    'minecraft:dragon_egg':
+      'chars': ''
+      'width': 19
+    'minecraft:dragon_head':
+      'chars': ''
+      'width': 19
+    'minecraft:dragon_wall_head':
+      'chars': ''
+      'width': 49
+    'minecraft:dried_ghast':
+      'chars': ''
+      'width': 39
+    'minecraft:dried_kelp':
+      'chars': ''
+      'width': 29
+    'minecraft:dried_kelp_block':
+      'chars': ''
+      'width': 39
+    'minecraft:dripstone_block':
+      'chars': ''
+      'width': 39
+    'minecraft:dropper':
+      'chars': ''
+      'width': 29
+    'minecraft:drowned_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:dune_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:echo_shard':
+      'chars': ''
+      'width': 39
+    'minecraft:egg':
+      'chars': ''
+      'width': 19
+    'minecraft:elder_guardian_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:elytra':
+      'chars': ''
+      'width': 19
+    'minecraft:emerald':
+      'chars': ''
+      'width': 29
+    'minecraft:emerald_block':
+      'chars': ''
+      'width': 39
+    'minecraft:emerald_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:enchanted_book':
+      'chars': ''
+      'width': 29
+    'minecraft:enchanted_golden_apple':
+      'chars': ''
+      'width': 49
+    'minecraft:enchanting_table':
+      'chars': ''
+      'width': 29
+    'minecraft:end_crystal':
+      'chars': ''
+      'width': 39
+    'minecraft:end_gateway':
+      'chars': ''
+      'width': 49
+    'minecraft:end_portal':
+      'chars': ''
+      'width': 49
+    'minecraft:end_portal_frame':
+      'chars': ''
+      'width': 49
+    'minecraft:end_rod':
+      'chars': ''
+      'width': 29
+    'minecraft:end_stone':
+      'chars': ''
+      'width': 29
+    'minecraft:end_stone_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:end_stone_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:end_stone_brick_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:end_stone_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:ender_chest':
+      'chars': ''
+      'width': 29
+    'minecraft:ender_dragon_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:ender_eye':
+      'chars': ''
+      'width': 39
+    'minecraft:ender_pearl':
+      'chars': ''
+      'width': 39
+    'minecraft:enderman_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:endermite_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:evoker_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:experience_bottle':
+      'chars': ''
+      'width': 39
+    'minecraft:explorer_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:exposed_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:eye_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:farmland':
+      'chars': ''
+      'width': 19
+    'minecraft:feather':
+      'chars': ''
+      'width': 19
+    'minecraft:fermented_spider_eye':
+      'chars': ''
+      'width': 39
+    'minecraft:fern':
+      'chars': ''
+      'width': 9
+    'minecraft:field_masoned_banner_pattern':
+      'chars': ''
+      'width': 49
+    'minecraft:filled_map':
+      'chars': ''
+      'width': 19
+    'minecraft:fire':
+      'chars': ''
+      'width': 9
+    'minecraft:fire_charge':
+      'chars': ''
+      'width': 29
+    'minecraft:fire_coral':
+      'chars': ''
+      'width': 29
+    'minecraft:fire_coral_block':
+      'chars': ''
+      'width': 39
+    'minecraft:fire_coral_fan':
+      'chars': ''
+      'width': 39
+    'minecraft:fire_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:firefly_bush':
+      'chars': ''
+      'width': 49
+    'minecraft:firework_rocket':
+      'chars': ''
+      'width': 39
+    'minecraft:firework_star':
+      'chars': ''
+      'width': 39
+    'minecraft:fishing_rod':
+      'chars': ''
+      'width': 29
+    'minecraft:fletching_table':
+      'chars': ''
+      'width': 29
+    'minecraft:flint':
+      'chars': ''
+      'width': 19
+    'minecraft:flint_and_steel':
+      'chars': ''
+      'width': 29
+    'minecraft:flow_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:flow_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:flow_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:flower_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:flower_pot':
+      'chars': ''
+      'width': 19
+    'minecraft:flowering_azalea':
+      'chars': ''
+      'width': 49
+    'minecraft:flowering_azalea_leaves':
+      'chars': ''
+      'width': 49
+    'minecraft:fox_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:friend_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:frog_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:frogspawn':
+      'chars': ''
+      'width': 29
+    'minecraft:frosted_ice':
+      'chars': ''
+      'width': 19
+    'minecraft:furnace':
+      'chars': ''
+      'width': 19
+    'minecraft:furnace_minecart':
+      'chars': ''
+      'width': 39
+    'minecraft:ghast_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:ghast_tear':
+      'chars': ''
+      'width': 39
+    'minecraft:gilded_blackstone':
+      'chars': ''
+      'width': 39
+    'minecraft:glass':
+      'chars': ''
+      'width': 19
+    'minecraft:glass_bottle':
+      'chars': ''
+      'width': 29
+    'minecraft:glass_pane':
+      'chars': ''
+      'width': 29
+    'minecraft:glistering_melon_slice':
+      'chars': ''
+      'width': 49
+    'minecraft:globe_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:glow_berries':
+      'chars': ''
+      'width': 39
+    'minecraft:glow_ink_sac':
+      'chars': ''
+      'width': 39
+    'minecraft:glow_item_frame':
+      'chars': ''
+      'width': 49
+    'minecraft:glow_lichen':
+      'chars': ''
+      'width': 39
+    'minecraft:glow_squid_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:glowstone':
+      'chars': ''
+      'width': 19
+    'minecraft:glowstone_dust':
+      'chars': ''
+      'width': 29
+    'minecraft:goat_horn':
+      'chars': ''
+      'width': 29
+    'minecraft:goat_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:gold_block':
+      'chars': ''
+      'width': 19
+    'minecraft:gold_ingot':
+      'chars': ''
+      'width': 19
+    'minecraft:gold_nugget':
+      'chars': ''
+      'width': 19
+    'minecraft:gold_ore':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_apple':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_axe':
+      'chars': ''
+      'width': 19
+    'minecraft:golden_boots':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_carrot':
+      'chars': ''
+      'width': 37
+    'minecraft:golden_chestplate':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_dandelion':
+      'chars': ''
+      'width': 39
+    'minecraft:golden_helmet':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_hoe':
+      'chars': ''
+      'width': 19
+    'minecraft:golden_horse_armor':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_leggings':
+      'chars': ''
+      'width': 29
+    'minecraft:golden_nautilus_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:golden_pickaxe':
+      'chars': ''
+      'width': 19
+    'minecraft:golden_shovel':
+      'chars': ''
+      'width': 19
+    'minecraft:golden_spear':
+      'chars': ''
+      'width': 19
+    'minecraft:golden_sword':
+      'chars': ''
+      'width': 19
+    'minecraft:granite':
+      'chars': ''
+      'width': 29
+    'minecraft:granite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:granite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:granite_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:grass_block':
+      'chars': ''
+      'width': 29
+    'minecraft:gravel':
+      'chars': ''
+      'width': 19
+    'minecraft:gray_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:gray_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:gray_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:gray_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:green_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:green_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:green_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:green_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:green_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:green_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:green_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:green_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:green_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:green_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:green_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:green_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:green_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:green_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:green_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:green_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:grindstone':
+      'chars': ''
+      'width': 19
+    'minecraft:guardian_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:gunpowder':
+      'chars': ''
+      'width': 19
+    'minecraft:guster_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:guster_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:hanging_roots':
+      'chars': ''
+      'width': 19
+    'minecraft:happy_ghast_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:hay_block':
+      'chars': ''
+      'width': 29
+    'minecraft:heart_of_the_sea':
+      'chars': ''
+      'width': 39
+    'minecraft:heart_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:heartbreak_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:heavy_core':
+      'chars': ''
+      'width': 39
+    'minecraft:heavy_weighted_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:hoglin_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:honey_block':
+      'chars': ''
+      'width': 29
+    'minecraft:honey_bottle':
+      'chars': ''
+      'width': 29
+    'minecraft:honeycomb':
+      'chars': ''
+      'width': 19
+    'minecraft:honeycomb_block':
+      'chars': ''
+      'width': 29
+    'minecraft:hopper':
+      'chars': ''
+      'width': 19
+    'minecraft:hopper_minecart':
+      'chars': ''
+      'width': 39
+    'minecraft:horn_coral':
+      'chars': ''
+      'width': 39
+    'minecraft:horn_coral_block':
+      'chars': ''
+      'width': 49
+    'minecraft:horn_coral_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:horn_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:horse_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:host_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:howl_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:husk_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:ice':
+      'chars': ''
+      'width': 9
+    'minecraft:infested_chiseled_stone_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:infested_cobblestone':
+      'chars': ''
+      'width': 39
+    'minecraft:infested_cracked_stone_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:infested_deepslate':
+      'chars': ''
+      'width': 49
+    'minecraft:infested_mossy_stone_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:infested_stone':
+      'chars': ''
+      'width': 39
+    'minecraft:infested_stone_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:ink_sac':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_axe':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_bars':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_block':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_boots':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_chain':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_chestplate':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_door':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_golem_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:iron_helmet':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_hoe':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_horse_armor':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_leggings':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_nautilus_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:iron_nugget':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_ore':
+      'chars': ''
+      'width': 29
+    'minecraft:iron_pickaxe':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_shovel':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_spear':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_sword':
+      'chars': ''
+      'width': 19
+    'minecraft:iron_trapdoor':
+      'chars': ''
+      'width': 39
+    'minecraft:item_frame':
+      'chars': ''
+      'width': 49
+    'minecraft:jack_o_lantern':
+      'chars': ''
+      'width': 29
+    'minecraft:jigsaw':
+      'chars': ''
+      'width': 39
+    'minecraft:jukebox':
+      'chars': ''
+      'width': 29
+    'minecraft:jungle_boat':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_button':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_door':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_log':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_sapling':
+      'chars': ''
+      'width': 39
+    'minecraft:jungle_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:jungle_wood':
+      'chars': ''
+      'width': 29
+    'minecraft:kelp':
+      'chars': ''
+      'width': 19
+    'minecraft:kelp_plant':
+      'chars': ''
+      'width': 39
+    'minecraft:knowledge_book':
+      'chars': ''
+      'width': 39
+    'minecraft:ladder':
+      'chars': ''
+      'width': 19
+    'minecraft:lantern':
+      'chars': ''
+      'width': 19
+    'minecraft:lapis_block':
+      'chars': ''
+      'width': 39
+    'minecraft:lapis_lazuli':
+      'chars': ''
+      'width': 29
+    'minecraft:lapis_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:large_amethyst_bud':
+      'chars': ''
+      'width': 49
+    'minecraft:large_fern':
+      'chars': ''
+      'width': 29
+    'minecraft:lava':
+      'chars': ''
+      'width': 19
+    'minecraft:lava_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:lava_cauldron':
+      'chars': ''
+      'width': 49
+    'minecraft:lead':
+      'chars': ''
+      'width': 19
+    'minecraft:leaf_litter':
+      'chars': ''
+      'width': 29
+    'minecraft:leather':
+      'chars': ''
+      'width': 19
+    'minecraft:leather_boots':
+      'chars': ''
+      'width': 39
+    'minecraft:leather_chestplate':
+      'chars': ''
+      'width': 39
+    'minecraft:leather_helmet':
+      'chars': ''
+      'width': 39
+    'minecraft:leather_horse_armor':
+      'chars': ''
+      'width': 39
+    'minecraft:leather_leggings':
+      'chars': ''
+      'width': 39
+    'minecraft:lectern':
+      'chars': ''
+      'width': 19
+    'minecraft:lever':
+      'chars': ''
+      'width': 19
+    'minecraft:light':
+      'chars': ''
+      'width': 39
+    'minecraft:light_blue_banner':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_bed':
+      'chars': ''
+      'width': 39
+    'minecraft:light_blue_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_candle':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_dye':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_harness':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:light_blue_wool':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_banner':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_bed':
+      'chars': ''
+      'width': 39
+    'minecraft:light_gray_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_candle':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_dye':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_harness':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:light_gray_wool':
+      'chars': ''
+      'width': 49
+    'minecraft:light_weighted_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:lightning_rod':
+      'chars': ''
+      'width': 29
+    'minecraft:lilac':
+      'chars': ''
+      'width': 19
+    'minecraft:lily_of_the_valley':
+      'chars': ''
+      'width': 19
+    'minecraft:lily_pad':
+      'chars': ''
+      'width': 19
+    'minecraft:lime_banner':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_bed':
+      'chars': ''
+      'width': 39
+    'minecraft:lime_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_candle':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_dye':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_harness':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:lime_wool':
+      'chars': ''
+      'width': 49
+    'minecraft:lingering_potion':
+      'chars': ''
+      'width': 39
+    'minecraft:llama_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:lodestone':
+      'chars': ''
+      'width': 19
+    'minecraft:loom':
+      'chars': ''
+      'width': 29
+    'minecraft:mace':
+      'chars': ''
+      'width': 19
+    'minecraft:magenta_banner':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_bed':
+      'chars': ''
+      'width': 39
+    'minecraft:magenta_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_candle':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_dye':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_harness':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:magenta_wool':
+      'chars': ''
+      'width': 49
+    'minecraft:magma_block':
+      'chars': ''
+      'width': 29
+    'minecraft:magma_cream':
+      'chars': ''
+      'width': 29
+    'minecraft:magma_cube_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_boat':
+      'chars': ''
+      'width': 39
+    'minecraft:mangrove_button':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_door':
+      'chars': ''
+      'width': 39
+    'minecraft:mangrove_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:mangrove_log':
+      'chars': ''
+      'width': 39
+    'minecraft:mangrove_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:mangrove_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_propagule':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_roots':
+      'chars': ''
+      'width': 29
+    'minecraft:mangrove_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:mangrove_wood':
+      'chars': ''
+      'width': 29
+    'minecraft:map':
+      'chars': ''
+      'width': 29
+    'minecraft:medium_amethyst_bud':
+      'chars': ''
+      'width': 49
+    'minecraft:melon':
+      'chars': ''
+      'width': 19
+    'minecraft:melon_seeds':
+      'chars': ''
+      'width': 39
+    'minecraft:melon_slice':
+      'chars': ''
+      'width': 29
+    'minecraft:melon_stem':
+      'chars': ''
+      'width': 29
+    'minecraft:milk_bucket':
+      'chars': ''
+      'width': 19
+    'minecraft:minecart':
+      'chars': ''
+      'width': 19
+    'minecraft:miner_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:mojang_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:mooshroom_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:moss_block':
+      'chars': ''
+      'width': 29
+    'minecraft:moss_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:mossy_cobblestone':
+      'chars': ''
+      'width': 19
+    'minecraft:mossy_cobblestone_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:mossy_cobblestone_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:mossy_cobblestone_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:mossy_stone_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:mossy_stone_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:mossy_stone_brick_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:mossy_stone_bricks':
+      'chars': ''
+      'width': 29
+    'minecraft:mourner_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:moving_piston':
+      'chars': ''
+      'width': 49
+    'minecraft:mud':
+      'chars': ''
+      'width': 19
+    'minecraft:mud_brick_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:mud_brick_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:mud_brick_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:mud_bricks':
+      'chars': ''
+      'width': 19
+    'minecraft:muddy_mangrove_roots':
+      'chars': ''
+      'width': 49
+    'minecraft:mule_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:mushroom_stem':
+      'chars': ''
+      'width': 29
+    'minecraft:mushroom_stew':
+      'chars': ''
+      'width': 29
+    'minecraft:music_disc_11':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_13':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_5':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_blocks':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_bounce':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_cat':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_chirp':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_creator':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_creator_music_box':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_far':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_lava_chicken':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_mall':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_mellohi':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_otherside':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_pigstep':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_precipice':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_relic':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_stal':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_strad':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_tears':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_wait':
+      'chars': ''
+      'width': 39
+    'minecraft:music_disc_ward':
+      'chars': ''
+      'width': 39
+    'minecraft:mutton':
+      'chars': ''
+      'width': 29
+    'minecraft:mycelium':
+      'chars': ''
+      'width': 29
+    'minecraft:name_tag':
+      'chars': ''
+      'width': 29
+    'minecraft:nautilus_shell':
+      'chars': ''
+      'width': 39
+    'minecraft:nautilus_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_brick':
+      'chars': ''
+      'width': 29
+    'minecraft:nether_brick_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_brick_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:nether_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:nether_gold_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_portal':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_quartz_ore':
+      'chars': ''
+      'width': 49
+    'minecraft:nether_sprouts':
+      'chars': ''
+      'width': 29
+    'minecraft:nether_star':
+      'chars': ''
+      'width': 39
+    'minecraft:nether_wart':
+      'chars': ''
+      'width': 29
+    'minecraft:nether_wart_block':
+      'chars': ''
+      'width': 39
+    'minecraft:netherite_axe':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_block':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_boots':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_chestplate':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_helmet':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_hoe':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_horse_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_ingot':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_leggings':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_nautilus_armor':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_pickaxe':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_scrap':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_shovel':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_spear':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_sword':
+      'chars': ''
+      'width': 49
+    'minecraft:netherite_upgrade_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:netherrack':
+      'chars': ''
+      'width': 29
+    'minecraft:note_block':
+      'chars': ''
+      'width': 29
+    'minecraft:oak_boat':
+      'chars': ''
+      'width': 29
+    'minecraft:oak_button':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_door':
+      'chars': ''
+      'width': 29
+    'minecraft:oak_fence':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_sapling':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:oak_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:oak_wood':
+      'chars': ''
+      'width': 19
+    'minecraft:observer':
+      'chars': ''
+      'width': 29
+    'minecraft:obsidian':
+      'chars': ''
+      'width': 29
+    'minecraft:ocelot_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:ochre_froglight':
+      'chars': ''
+      'width': 49
+    'minecraft:ominous_bottle':
+      'chars': ''
+      'width': 39
+    'minecraft:ominous_trial_key':
+      'chars': ''
+      'width': 49
+    'minecraft:open_eyeblossom':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:orange_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:orange_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:orange_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:oxeye_daisy':
+      'chars': ''
+      'width': 19
+    'minecraft:oxidized_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:oxidized_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:packed_ice':
+      'chars': ''
+      'width': 19
+    'minecraft:packed_mud':
+      'chars': ''
+      'width': 19
+    'minecraft:painting':
+      'chars': ''
+      'width': 9
+    'minecraft:pale_hanging_moss':
+      'chars': ''
+      'width': 39
+    'minecraft:pale_moss_block':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_moss_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_button':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_door':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_leaves':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_log':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_planks':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:pale_oak_wood':
+      'chars': ''
+      'width': 39
+    'minecraft:panda_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:paper':
+      'chars': ''
+      'width': 9
+    'minecraft:parched_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:parrot_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:pearlescent_froglight':
+      'chars': ''
+      'width': 49
+    'minecraft:peony':
+      'chars': ''
+      'width': 19
+    'minecraft:petrified_oak_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:phantom_membrane':
+      'chars': ''
+      'width': 29
+    'minecraft:phantom_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:pig_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:piglin_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:piglin_brute_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:piglin_head':
+      'chars': ''
+      'width': 39
+    'minecraft:piglin_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:piglin_wall_head':
+      'chars': ''
+      'width': 49
+    'minecraft:pillager_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_banner':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_bed':
+      'chars': ''
+      'width': 39
+    'minecraft:pink_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_candle':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_carpet':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_dye':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_harness':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_petals':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:pink_wool':
+      'chars': ''
+      'width': 49
+    'minecraft:piston':
+      'chars': ''
+      'width': 19
+    'minecraft:piston_head':
+      'chars': ''
+      'width': 29
+    'minecraft:pitcher_crop':
+      'chars': ''
+      'width': 49
+    'minecraft:pitcher_plant':
+      'chars': ''
+      'width': 29
+    'minecraft:pitcher_pod':
+      'chars': ''
+      'width': 49
+    'minecraft:player_head':
+      'chars': ''
+      'width': 39
+    'minecraft:player_wall_head':
+      'chars': ''
+      'width': 49
+    'minecraft:plenty_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:podzol':
+      'chars': ''
+      'width': 29
+    'minecraft:pointed_dripstone':
+      'chars': ''
+      'width': 39
+    'minecraft:poisonous_potato':
+      'chars': ''
+      'width': 39
+    'minecraft:polar_bear_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_andesite':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_andesite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_andesite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_basalt':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone':
+      'chars': ''
+      'width': 39
+    'minecraft:polished_blackstone_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_brick_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_button':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_blackstone_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_cinnabar':
+      'chars': ''
+      'width': 39
+    'minecraft:polished_cinnabar_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_cinnabar_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_cinnabar_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_deepslate':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_deepslate_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_deepslate_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_deepslate_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_diorite':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_diorite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_diorite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_granite':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_granite_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_granite_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_sulfur':
+      'chars': ''
+      'width': 39
+    'minecraft:polished_sulfur_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_sulfur_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_sulfur_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_tuff':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_tuff_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_tuff_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:polished_tuff_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:popped_chorus_fruit':
+      'chars': ''
+      'width': 49
+    'minecraft:poppy':
+      'chars': ''
+      'width': 29
+    'minecraft:porkchop':
+      'chars': ''
+      'width': 29
+    'minecraft:potato':
+      'chars': ''
+      'width': 29
+    'minecraft:potatoes':
+      'chars': ''
+      'width': 29
+    'minecraft:potent_sulfur':
+      'chars': ''
+      'width': 39
+    'minecraft:potion':
+      'chars': ''
+      'width': 19
+    'minecraft:potted_acacia_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_allium':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_azalea_bush':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_azure_bluet':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_bamboo':
+      'chars': ''
+      'width': 39
+    'minecraft:potted_birch_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_blue_orchid':
+      'chars': ''
+      'width': 39
+    'minecraft:potted_brown_mushroom':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_cactus':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_cherry_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_closed_eyeblossom':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_cornflower':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_crimson_fungus':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_crimson_roots':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_dandelion':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_dark_oak_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_dead_bush':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_fern':
+      'chars': ''
+      'width': 29
+    'minecraft:potted_flowering_azalea_bush':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_golden_dandelion':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_jungle_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_lily_of_the_valley':
+      'chars': ''
+      'width': 39
+    'minecraft:potted_mangrove_propagule':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_oak_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_open_eyeblossom':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_orange_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_oxeye_daisy':
+      'chars': ''
+      'width': 39
+    'minecraft:potted_pale_oak_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_pink_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_poppy':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_red_mushroom':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_red_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_spruce_sapling':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_torchflower':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_warped_fungus':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_warped_roots':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_white_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:potted_wither_rose':
+      'chars': ''
+      'width': 49
+    'minecraft:powder_snow':
+      'chars': ''
+      'width': 19
+    'minecraft:powder_snow_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:powder_snow_cauldron':
+      'chars': ''
+      'width': 49
+    'minecraft:powered_rail':
+      'chars': ''
+      'width': 39
+    'minecraft:prismarine':
+      'chars': ''
+      'width': 29
+    'minecraft:prismarine_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:prismarine_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:prismarine_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:prismarine_crystals':
+      'chars': ''
+      'width': 39
+    'minecraft:prismarine_shard':
+      'chars': ''
+      'width': 39
+    'minecraft:prismarine_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:prismarine_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:prismarine_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:prize_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:pufferfish':
+      'chars': ''
+      'width': 19
+    'minecraft:pufferfish_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:pufferfish_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:pumpkin':
+      'chars': ''
+      'width': 19
+    'minecraft:pumpkin_pie':
+      'chars': ''
+      'width': 29
+    'minecraft:pumpkin_seeds':
+      'chars': ''
+      'width': 39
+    'minecraft:pumpkin_stem':
+      'chars': ''
+      'width': 29
+    'minecraft:purple_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:purple_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:purple_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:purple_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:purpur_block':
+      'chars': ''
+      'width': 29
+    'minecraft:purpur_pillar':
+      'chars': ''
+      'width': 29
+    'minecraft:purpur_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:purpur_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:quartz':
+      'chars': ''
+      'width': 39
+    'minecraft:quartz_block':
+      'chars': ''
+      'width': 29
+    'minecraft:quartz_bricks':
+      'chars': ''
+      'width': 29
+    'minecraft:quartz_pillar':
+      'chars': ''
+      'width': 29
+    'minecraft:quartz_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:quartz_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:rabbit':
+      'chars': ''
+      'width': 29
+    'minecraft:rabbit_foot':
+      'chars': ''
+      'width': 29
+    'minecraft:rabbit_hide':
+      'chars': ''
+      'width': 29
+    'minecraft:rabbit_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:rabbit_stew':
+      'chars': ''
+      'width': 29
+    'minecraft:rail':
+      'chars': ''
+      'width': 19
+    'minecraft:raiser_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:ravager_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:raw_copper':
+      'chars': ''
+      'width': 19
+    'minecraft:raw_copper_block':
+      'chars': ''
+      'width': 29
+    'minecraft:raw_gold':
+      'chars': ''
+      'width': 19
+    'minecraft:raw_gold_block':
+      'chars': ''
+      'width': 29
+    'minecraft:raw_iron_block':
+      'chars': ''
+      'width': 29
+    'minecraft:recovery_compass':
+      'chars': ''
+      'width': 39
+    'minecraft:red_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:red_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:red_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:red_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:red_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:red_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:red_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:red_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:red_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:red_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:red_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:red_mushroom':
+      'chars': ''
+      'width': 39
+    'minecraft:red_mushroom_block':
+      'chars': ''
+      'width': 49
+    'minecraft:red_nether_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:red_nether_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:red_nether_brick_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:red_nether_bricks':
+      'chars': ''
+      'width': 49
+    'minecraft:red_sand':
+      'chars': ''
+      'width': 19
+    'minecraft:red_sandstone':
+      'chars': ''
+      'width': 29
+    'minecraft:red_sandstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:red_sandstone_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:red_sandstone_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:red_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:red_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:red_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:red_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:red_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:red_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:redstone':
+      'chars': ''
+      'width': 29
+    'minecraft:redstone_block':
+      'chars': ''
+      'width': 29
+    'minecraft:redstone_lamp':
+      'chars': ''
+      'width': 29
+    'minecraft:redstone_ore':
+      'chars': ''
+      'width': 39
+    'minecraft:redstone_torch':
+      'chars': ''
+      'width': 39
+    'minecraft:redstone_wall_torch':
+      'chars': ''
+      'width': 49
+    'minecraft:redstone_wire':
+      'chars': ''
+      'width': 29
+    'minecraft:reinforced_deepslate':
+      'chars': ''
+      'width': 49
+    'minecraft:repeater':
+      'chars': ''
+      'width': 49
+    'minecraft:repeating_command_block':
+      'chars': ''
+      'width': 49
+    'minecraft:resin_block':
+      'chars': ''
+      'width': 29
+    'minecraft:resin_brick':
+      'chars': ''
+      'width': 29
+    'minecraft:resin_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:resin_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:resin_brick_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:resin_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:resin_clump':
+      'chars': ''
+      'width': 29
+    'minecraft:respawn_anchor':
+      'chars': ''
+      'width': 29
+    'minecraft:rib_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:rooted_dirt':
+      'chars': ''
+      'width': 39
+    'minecraft:rose_bush':
+      'chars': ''
+      'width': 29
+    'minecraft:rotten_flesh':
+      'chars': ''
+      'width': 19
+    'minecraft:saddle':
+      'chars': ''
+      'width': 9
+    'minecraft:salmon':
+      'chars': ''
+      'width': 29
+    'minecraft:salmon_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:salmon_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:sand':
+      'chars': ''
+      'width': 19
+    'minecraft:sandstone':
+      'chars': ''
+      'width': 19
+    'minecraft:sandstone_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:sandstone_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:sandstone_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:scaffolding':
+      'chars': ''
+      'width': 29
+    'minecraft:scrape_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:sculk':
+      'chars': ''
+      'width': 29
+    'minecraft:sculk_catalyst':
+      'chars': ''
+      'width': 49
+    'minecraft:sculk_sensor':
+      'chars': ''
+      'width': 49
+    'minecraft:sculk_shrieker':
+      'chars': ''
+      'width': 49
+    'minecraft:sculk_vein':
+      'chars': ''
+      'width': 39
+    'minecraft:sea_lantern':
+      'chars': ''
+      'width': 29
+    'minecraft:sea_pickle':
+      'chars': ''
+      'width': 29
+    'minecraft:seagrass':
+      'chars': ''
+      'width': 19
+    'minecraft:sentry_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:shaper_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:sheaf_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:shears':
+      'chars': ''
+      'width': 19
+    'minecraft:sheep_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:shelter_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:shield':
+      'chars': ''
+      'width': 19
+    'minecraft:short_dry_grass':
+      'chars': ''
+      'width': 39
+    'minecraft:short_grass':
+      'chars': ''
+      'width': 29
+    'minecraft:shroomlight':
+      'chars': ''
+      'width': 29
+    'minecraft:shulker_box':
+      'chars': ''
+      'width': 29
+    'minecraft:shulker_shell':
+      'chars': ''
+      'width': 29
+    'minecraft:shulker_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:silence_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:silverfish_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:skeleton_horse_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:skeleton_skull':
+      'chars': ''
+      'width': 39
+    'minecraft:skeleton_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:skeleton_wall_skull':
+      'chars': ''
+      'width': 49
+    'minecraft:skull_banner_pattern':
+      'chars': ''
+      'width': 39
+    'minecraft:skull_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:slime_ball':
+      'chars': ''
+      'width': 29
+    'minecraft:slime_block':
+      'chars': ''
+      'width': 29
+    'minecraft:slime_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:small_amethyst_bud':
+      'chars': ''
+      'width': 49
+    'minecraft:small_dripleaf':
+      'chars': ''
+      'width': 49
+    'minecraft:smithing_table':
+      'chars': ''
+      'width': 29
+    'minecraft:smoker':
+      'chars': ''
+      'width': 29
+    'minecraft:smooth_basalt':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_quartz':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_quartz_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_quartz_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_red_sandstone':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_red_sandstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_red_sandstone_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_sandstone':
+      'chars': ''
+      'width': 39
+    'minecraft:smooth_sandstone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_sandstone_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:smooth_stone':
+      'chars': ''
+      'width': 39
+    'minecraft:smooth_stone_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:sniffer_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:sniffer_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:snort_pottery_sherd':
+      'chars': ''
+      'width': 49
+    'minecraft:snout_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:snow':
+      'chars': ''
+      'width': 9
+    'minecraft:snow_block':
+      'chars': ''
+      'width': 19
+    'minecraft:snow_golem_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:snowball':
+      'chars': ''
+      'width': 19
+    'minecraft:soul_campfire':
+      'chars': ''
+      'width': 39
+    'minecraft:soul_fire':
+      'chars': ''
+      'width': 29
+    'minecraft:soul_lantern':
+      'chars': ''
+      'width': 39
+    'minecraft:soul_sand':
+      'chars': ''
+      'width': 29
+    'minecraft:soul_soil':
+      'chars': ''
+      'width': 29
+    'minecraft:soul_torch':
+      'chars': ''
+      'width': 39
+    'minecraft:soul_wall_torch':
+      'chars': ''
+      'width': 49
+    'minecraft:spawner':
+      'chars': ''
+      'width': 29
+    'minecraft:spectral_arrow':
+      'chars': ''
+      'width': 29
+    'minecraft:spider_eye':
+      'chars': ''
+      'width': 29
+    'minecraft:spider_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:spire_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:splash_potion':
+      'chars': ''
+      'width': 39
+    'minecraft:sponge':
+      'chars': ''
+      'width': 19
+    'minecraft:spore_blossom':
+      'chars': ''
+      'width': 29
+    'minecraft:spruce_boat':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_button':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_chest_boat':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_door':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_leaves':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_log':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_sapling':
+      'chars': ''
+      'width': 39
+    'minecraft:spruce_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:spruce_wood':
+      'chars': ''
+      'width': 29
+    'minecraft:spyglass':
+      'chars': ''
+      'width': 29
+    'minecraft:squid_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:sticky_piston':
+      'chars': ''
+      'width': 39
+    'minecraft:stone':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_axe':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_brick_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:stone_brick_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:stone_brick_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:stone_bricks':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_button':
+      'chars': ''
+      'width': 39
+    'minecraft:stone_hoe':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_pickaxe':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:stone_shovel':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:stone_spear':
+      'chars': ''
+      'width': 19
+    'minecraft:stone_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:stone_sword':
+      'chars': ''
+      'width': 19
+    'minecraft:stonecutter':
+      'chars': ''
+      'width': 29
+    'minecraft:stray_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:strider_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:string':
+      'chars': ''
+      'width': 9
+    'minecraft:stripped_acacia_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_acacia_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_bamboo_block':
+      'chars': ''
+      'width': 39
+    'minecraft:stripped_birch_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_birch_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_cherry_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_cherry_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_crimson_hyphae':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_crimson_stem':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_dark_oak_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_dark_oak_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_jungle_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_jungle_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_mangrove_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_mangrove_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_oak_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_oak_wood':
+      'chars': ''
+      'width': 39
+    'minecraft:stripped_pale_oak_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_pale_oak_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_spruce_log':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_spruce_wood':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_warped_hyphae':
+      'chars': ''
+      'width': 49
+    'minecraft:stripped_warped_stem':
+      'chars': ''
+      'width': 49
+    'minecraft:structure_block':
+      'chars': ''
+      'width': 39
+    'minecraft:structure_void':
+      'chars': ''
+      'width': 39
+    'minecraft:sugar':
+      'chars': ''
+      'width': 9
+    'minecraft:sugar_cane':
+      'chars': ''
+      'width': 19
+    'minecraft:sulfur':
+      'chars': ''
+      'width': 19
+    'minecraft:sulfur_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:sulfur_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:sulfur_brick_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:sulfur_bricks':
+      'chars': ''
+      'width': 29
+    'minecraft:sulfur_cube_bucket':
+      'chars': ''
+      'width': 39
+    'minecraft:sulfur_cube_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:sulfur_slab':
+      'chars': ''
+      'width': 39
+    'minecraft:sulfur_spike':
+      'chars': ''
+      'width': 39
+    'minecraft:sulfur_stairs':
+      'chars': ''
+      'width': 39
+    'minecraft:sulfur_wall':
+      'chars': ''
+      'width': 29
+    'minecraft:sunflower':
+      'chars': ''
+      'width': 29
+    'minecraft:suspicious_gravel':
+      'chars': ''
+      'width': 49
+    'minecraft:suspicious_sand':
+      'chars': ''
+      'width': 49
+    'minecraft:suspicious_stew':
+      'chars': ''
+      'width': 39
+    'minecraft:sweet_berries':
+      'chars': ''
+      'width': 29
+    'minecraft:sweet_berry_bush':
+      'chars': ''
+      'width': 39
+    'minecraft:tadpole_bucket':
+      'chars': ''
+      'width': 29
+    'minecraft:tadpole_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:tall_dry_grass':
+      'chars': ''
+      'width': 39
+    'minecraft:tall_grass':
+      'chars': ''
+      'width': 29
+    'minecraft:tall_seagrass':
+      'chars': ''
+      'width': 29
+    'minecraft:target':
+      'chars': ''
+      'width': 19
+    'minecraft:terracotta':
+      'chars': ''
+      'width': 19
+    'minecraft:test_block':
+      'chars': ''
+      'width': 39
+    'minecraft:test_instance_block':
+      'chars': ''
+      'width': 49
+    'minecraft:tide_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:tinted_glass':
+      'chars': ''
+      'width': 39
+    'minecraft:tipped_arrow':
+      'chars': ''
+      'width': 19
+    'minecraft:tnt':
+      'chars': ''
+      'width': 14
+    'minecraft:tnt_minecart':
+      'chars': ''
+      'width': 34
+    'minecraft:torch':
+      'chars': ''
+      'width': 19
+    'minecraft:torchflower':
+      'chars': ''
+      'width': 29
+    'minecraft:torchflower_crop':
+      'chars': ''
+      'width': 49
+    'minecraft:torchflower_seeds':
+      'chars': ''
+      'width': 49
+    'minecraft:totem_of_undying':
+      'chars': ''
+      'width': 39
+    'minecraft:trader_llama_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:trapped_chest':
+      'chars': ''
+      'width': 29
+    'minecraft:trial_key':
+      'chars': ''
+      'width': 39
+    'minecraft:trial_spawner':
+      'chars': ''
+      'width': 49
+    'minecraft:trident':
+      'chars': ''
+      'width': 29
+    'minecraft:tripwire':
+      'chars': ''
+      'width': 19
+    'minecraft:tripwire_hook':
+      'chars': ''
+      'width': 29
+    'minecraft:tropical_fish':
+      'chars': ''
+      'width': 29
+    'minecraft:tropical_fish_bucket':
+      'chars': ''
+      'width': 39
+    'minecraft:tropical_fish_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:tube_coral':
+      'chars': ''
+      'width': 29
+    'minecraft:tube_coral_block':
+      'chars': ''
+      'width': 39
+    'minecraft:tube_coral_fan':
+      'chars': ''
+      'width': 39
+    'minecraft:tube_coral_wall_fan':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff':
+      'chars': ''
+      'width': 29
+    'minecraft:tuff_brick_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff_brick_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff_brick_wall':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff_bricks':
+      'chars': ''
+      'width': 39
+    'minecraft:tuff_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:tuff_wall':
+      'chars': ''
+      'width': 39
+    'minecraft:turtle_egg':
+      'chars': ''
+      'width': 29
+    'minecraft:turtle_helmet':
+      'chars': ''
+      'width': 29
+    'minecraft:turtle_scute':
+      'chars': ''
+      'width': 39
+    'minecraft:turtle_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:twisting_vines':
+      'chars': ''
+      'width': 29
+    'minecraft:twisting_vines_plant':
+      'chars': ''
+      'width': 49
+    'minecraft:vault':
+      'chars': ''
+      'width': 19
+    'minecraft:verdant_froglight':
+      'chars': ''
+      'width': 49
+    'minecraft:vex_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:vex_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:villager_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:vindicator_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:vine':
+      'chars': ''
+      'width': 19
+    'minecraft:wall_torch':
+      'chars': ''
+      'width': 49
+    'minecraft:wandering_trader_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:ward_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:warden_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_button':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_door':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_fence':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_fence_gate':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_fungus':
+      'chars': ''
+      'width': 29
+    'minecraft:warped_fungus_on_a_stick':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_hyphae':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_nylium':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_planks':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_pressure_plate':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_roots':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_shelf':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_stem':
+      'chars': ''
+      'width': 39
+    'minecraft:warped_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_wall_hanging_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_wall_sign':
+      'chars': ''
+      'width': 49
+    'minecraft:warped_wart_block':
+      'chars': ''
+      'width': 39
+    'minecraft:water':
+      'chars': ''
+      'width': 9
+    'minecraft:water_bucket':
+      'chars': ''
+      'width': 19
+    'minecraft:water_cauldron':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_block':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_exposed_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_oxidized_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:waxed_weathered_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:wayfinder_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:weathered_chiseled_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_bars':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_bulb':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_chain':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_chest':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_door':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_golem_statue':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_grate':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_lantern':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_copper_trapdoor':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_cut_copper':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_cut_copper_slab':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_cut_copper_stairs':
+      'chars': ''
+      'width': 49
+    'minecraft:weathered_lightning_rod':
+      'chars': ''
+      'width': 49
+    'minecraft:weeping_vines':
+      'chars': ''
+      'width': 29
+    'minecraft:weeping_vines_plant':
+      'chars': ''
+      'width': 49
+    'minecraft:wet_sponge':
+      'chars': ''
+      'width': 29
+    'minecraft:wheat':
+      'chars': ''
+      'width': 19
+    'minecraft:wheat_seeds':
+      'chars': ''
+      'width': 39
+    'minecraft:white_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:white_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:white_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:white_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:white_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:white_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:white_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:white_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:white_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:white_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:white_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:white_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:white_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:white_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:white_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:white_tulip':
+      'chars': ''
+      'width': 49
+    'minecraft:white_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:wild_armor_trim_smithing_template':
+      'chars': ''
+      'width': 39
+    'minecraft:wildflowers':
+      'chars': ''
+      'width': 29
+    'minecraft:wind_charge':
+      'chars': ''
+      'width': 19
+    'minecraft:witch_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:wither_rose':
+      'chars': ''
+      'width': 39
+    'minecraft:wither_skeleton_skull':
+      'chars': ''
+      'width': 49
+    'minecraft:wither_skeleton_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:wither_skeleton_wall_skull':
+      'chars': ''
+      'width': 49
+    'minecraft:wither_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:wolf_armor':
+      'chars': ''
+      'width': 19
+    'minecraft:wolf_spawn_egg':
+      'chars': ''
+      'width': 39
+    'minecraft:wooden_axe':
+      'chars': ''
+      'width': 19
+    'minecraft:wooden_hoe':
+      'chars': ''
+      'width': 19
+    'minecraft:wooden_pickaxe':
+      'chars': ''
+      'width': 19
+    'minecraft:wooden_shovel':
+      'chars': ''
+      'width': 19
+    'minecraft:wooden_spear':
+      'chars': ''
+      'width': 19
+    'minecraft:wooden_sword':
+      'chars': ''
+      'width': 19
+    'minecraft:writable_book':
+      'chars': ''
+      'width': 29
+    'minecraft:written_book':
+      'chars': ''
+      'width': 19
+    'minecraft:yellow_banner':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_bed':
+      'chars': ''
+      'width': 29
+    'minecraft:yellow_bundle':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_candle':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_candle_cake':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_carpet':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_concrete':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_concrete_powder':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_dye':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_glazed_terracotta':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_harness':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_shulker_box':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_stained_glass':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_stained_glass_pane':
+      'chars': ''
+      'width': 49
+    'minecraft:yellow_terracotta':
+      'chars': ''
+      'width': 39
+    'minecraft:yellow_wool':
+      'chars': ''
+      'width': 39
+    'minecraft:zoglin_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:zombie_head':
+      'chars': ''
+      'width': 39
+    'minecraft:zombie_horse_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:zombie_nautilus_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:zombie_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:zombie_villager_spawn_egg':
+      'chars': ''
+      'width': 49
+    'minecraft:zombie_wall_head':
+      'chars': ''
+      'width': 49
+    'minecraft:zombified_piglin_spawn_egg':
+      'chars': ''
+      'width': 49
+  'fallback':
+    'chars': ''
+    'width': 19
+  'empty':
+    'char': ''
+    'width': 59

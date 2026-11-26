@@ -1,5 +1,6 @@
+level-wording-version: 1
 # ==========================================
-#          资源收集器独立配置
+#          物流核心独立配置
 #   修改后正常重启；文本使用 MiniMessage
 # ==========================================
 schema-version: 1
@@ -7,6 +8,9 @@ item-names-version: 1
 presentation-version: 1
 materials-version: 2
 storage-version: 2
+logistics-version: 1
+manual-binding-version: 1
+shared-energy-version: 1
 id: 普通收集器
 base-value: 18
 
@@ -21,16 +25,17 @@ hologram:
   height: 1.05
   scale: 0.65
   lines:
-    - '<machine>'
-    - '<status> <#5C6B73>| <#89F7FE>📦 <#C2E9FB>仓储：<#A8FF78><used_slots><#7F8C8D>/<#89F7FE><slots> 槽'
+    - '<machine> <#94A3B8>· <level>级'
+    - '<#C2E9FB>已绑定 <#A8FF78><bound_count> 台生成器'
+    - '<#C2E9FB>能量 <#FFF6B7><fuel> <#94A3B8>· <supply_status>'
 
-# x/z 相对坐标各 -4..3，恰好 8×8；高度差单位为格。
+# 以下为旧收集器范围记录；物流核心使用同岛同世界手动绑定，不限制距离。
 collection:
   min-offset: -4
   max-offset: 3
   max-height-difference: 4
 
-# 仓储固定 27 个普通物品格，每格最多 64 个。
+# 保留旧等级数据结构；核心不再保存产物，燃料容量由 logistics.yml 控制。
 levels:
   '1':
     value-multiplier: 1.0
@@ -49,19 +54,24 @@ levels:
     slots: 27
 
 # 目标等级及其所需材料，可按每种机器单独修改。
+# 2级起解锁统一供能；升级消耗来自副本的CE材料。
 upgrades:
   '2':
-    原石: 64
-    橡木原木: 16
+    铁片: 2
+    铁环: 1
+    铜丝: 2
+    木箱: 1
   '3':
-    铁锭: 32
-    橡木原木: 32
-    原石: 128
+    铁片: 4
+    铁环: 2
+    铜丝: 4
   '4':
-    铁锭: 96
-    箱子: 4
-    原石: 256
+    铁片: 8
+    铁环: 4
+    铜丝: 8
+    木箱: 2
   '5':
-    铁锭: 192
-    箱子: 8
-    原石: 512
+    铁片: 16
+    铁环: 8
+    铜丝: 16
+    木箱: 4

@@ -1,0 +1,3577 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/ancient_core_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/ancient_core_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/ancient_core_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/ancient_core_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/basic_upgrade_unit_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/basic_upgrade_unit_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/basic_upgrade_unit_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/basic_upgrade_unit_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/copper_coil_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/copper_coil_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/copper_coil_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/copper_coil_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_0_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/empty_252_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/energy_cell_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/energy_cell_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/energy_cell_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/energy_cell_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/fuel_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/fuel_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/fuel_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/fuel_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/gear_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/gear_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/gear_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/gear_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/industrial_chip_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/industrial_chip_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/industrial_chip_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/industrial_chip_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/machine_frame_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/machine_frame_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/machine_frame_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/machine_frame_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mana_shard_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mana_shard_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mana_shard_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mana_shard_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mechanical_parts_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mechanical_parts_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mechanical_parts_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/mechanical_parts_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_0_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/panel_252_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/refined_alloy_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/refined_alloy_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/refined_alloy_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/refined_alloy_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/selected_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/storage_module_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/storage_module_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/storage_module_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/warehouse/storage_module_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/118cf72434c179786d3e373e09234f5cc262f200b43a5991176ccf704487f65c_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/118cf72434c179786d3e373e09234f5cc262f200b43a5991176ccf704487f65c_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/118cf72434c179786d3e373e09234f5cc262f200b43a5991176ccf704487f65c_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/118cf72434c179786d3e373e09234f5cc262f200b43a5991176ccf704487f65c_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_0_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/176815021906c079df8e38f4840ad5394416d95fc791886cd7015e8405f65cbe_252_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/1f2488133cd4ca554a6ac53fc477d770a1fe04086f0cc34d95c65e596cd81fac_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3861343f030332816fa9b5b3f5cdc36d858346525ca2bb804f623b171012b1f2_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3da1d496df61266b058434bd121a504b716c30b7eb4aa6246f3b1d147aef4c92_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3da1d496df61266b058434bd121a504b716c30b7eb4aa6246f3b1d147aef4c92_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3da1d496df61266b058434bd121a504b716c30b7eb4aa6246f3b1d147aef4c92_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/3da1d496df61266b058434bd121a504b716c30b7eb4aa6246f3b1d147aef4c92_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/6b99e797829b8ed389bc95505594db28d8fcce371ef1b87740264559f39f4179_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/6b99e797829b8ed389bc95505594db28d8fcce371ef1b87740264559f39f4179_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/6b99e797829b8ed389bc95505594db28d8fcce371ef1b87740264559f39f4179_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/6b99e797829b8ed389bc95505594db28d8fcce371ef1b87740264559f39f4179_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/70f5cbb8e107da3d2a0c5d5310526f9b1976d532f2ebd242b9afcba62765e99a_0_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_54.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_63.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_72.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_81.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_90.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_99.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_108.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_117.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_126.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_135.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_144.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_153.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_162.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_171.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_180.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_189.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_198.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_207.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_216.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_225.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_234.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_243.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_252.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_261.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_270.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_279.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_288.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_0_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/792d179b35218a75cfe4262752f2f644437dcde8142a4d056d993814fc28182b_252_297.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/850fd42d45dcf9f60a9d58965a07cbd8039e5225991df9368d1df8a7cdd1b6d6_0_45.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/88c15ba00d1c217aea65a52417888c673b447fc8f2e3f620968a7d8b218dafbd_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/88c15ba00d1c217aea65a52417888c673b447fc8f2e3f620968a7d8b218dafbd_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/88c15ba00d1c217aea65a52417888c673b447fc8f2e3f620968a7d8b218dafbd_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/88c15ba00d1c217aea65a52417888c673b447fc8f2e3f620968a7d8b218dafbd_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8a72ccde7670d1acef2e4c6f2b878b6b3eee19fe0f7e6ca5c48494c84e386ba3_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8bf37365673e6a730f1af24d95d8908b5999934ada6dc090bf25b803581d3e05_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8bf37365673e6a730f1af24d95d8908b5999934ada6dc090bf25b803581d3e05_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8bf37365673e6a730f1af24d95d8908b5999934ada6dc090bf25b803581d3e05_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8bf37365673e6a730f1af24d95d8908b5999934ada6dc090bf25b803581d3e05_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/8e0d7d84474743eecde0171d36ebd49e24d0db70e4d9fa31beff6e014b095afa_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a58965c0f03aad19e501d807a3a128a5671f711d2c6573d03434c9bc786e06f5_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a58965c0f03aad19e501d807a3a128a5671f711d2c6573d03434c9bc786e06f5_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a58965c0f03aad19e501d807a3a128a5671f711d2c6573d03434c9bc786e06f5_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a58965c0f03aad19e501d807a3a128a5671f711d2c6573d03434c9bc786e06f5_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a59d174e0a5b6497acdb9501bcf6e0b3c1056dd9057e48fd32fe58de5d18f100_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a59d174e0a5b6497acdb9501bcf6e0b3c1056dd9057e48fd32fe58de5d18f100_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a59d174e0a5b6497acdb9501bcf6e0b3c1056dd9057e48fd32fe58de5d18f100_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/a59d174e0a5b6497acdb9501bcf6e0b3c1056dd9057e48fd32fe58de5d18f100_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/c5d95abc3f62d844442311f7f118b1129ffad7d2a0a6d24b9cf6389739f59954_0_36.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/e8a256c7bbe96c1b8a739ffac408f0230a89b89abc3340ab0796fe0fd0a53461_0_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/e8a256c7bbe96c1b8a739ffac408f0230a89b89abc3340ab0796fe0fd0a53461_0_9.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/e8a256c7bbe96c1b8a739ffac408f0230a89b89abc3340ab0796fe0fd0a53461_0_18.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rafter:font/images/_sized/e8a256c7bbe96c1b8a739ffac408f0230a89b89abc3340ab0796fe0fd0a53461_0_27.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

@@ -36,7 +36,7 @@ class PackedOutputTest {
             }
         }
     }
-    @Test void unavailableCollectorKeepsBindingButCannotReceiveResources() {
+    @Test void invalidBindingFallsBackOnRestoreOrNextTransfer() {
         for(String scenario:List.of("range","world","home","removed","missing")) {
             Machine collector=TestRules.machine("resource_collector",1,0);
             Machine original=TestRules.machine("cobblestone_generator",1,8).contents(8,0,7,Map.of())
@@ -47,10 +47,44 @@ class PackedOutputTest {
             Machine restored=restore(draft,original,pos,scenario.equals("home")?UUID.randomUUID():original.home());
             if(scenario.equals("removed")) draft.machines.put(collector.id(),collector.retirement(true));
             if(scenario.equals("missing")) draft.machines.remove(collector.id());
-            assertEquals(collector.id(),restored.collector());assertEquals(OutputMode.COLLECTOR,restored.mode());
+            if(scenario.equals("range") || scenario.equals("world") || scenario.equals("home")) {
+                assertEquals(OutputMode.DROP,restored.mode());assertNull(restored.collector());
+            }
             Production.transfer(draft,rules,Set.of(restored.id(),collector.id()));
-            assertEquals(7,draft.machines.get(restored.id()).buffer());
-            assertEquals("paused",Production.status(restored,rules,draft.machines,Set.of(restored.id(),collector.id())));
+            Machine current=draft.machines.get(restored.id());
+            assertEquals(OutputMode.DROP,current.mode());assertNull(current.collector());assertFalse(current.connected());
+            assertEquals(0,current.buffer());assertEquals(8,current.fuel());
+            assertTrue(draft.parcels.values().stream().anyMatch(p -> current.position().equals(p.dropPosition()) && p.amount()==7));
         }
+    }
+    @Test void collectorAlreadyDismantledBeforeRestoreFallsBackImmediately() {
+        Machine collector=TestRules.machine("resource_collector",1,0);
+        Machine original=TestRules.machine("cobblestone_generator",1,8).settings(1,false,false,true,collector.id());
+        var draft=new WorldState(1,Map.of(original.id(),original,collector.id(),collector.retirement(true)),Map.of()).draft();
+        Machine restored=restore(draft,original,TestRules.pos(1,64,0),original.home());
+        assertEquals(OutputMode.DROP,restored.mode());assertNull(restored.collector());
+    }
+    @Test void unloadedPausedOrFullCollectorRetainsBinding() {
+        for(String scenario:List.of("unloaded","paused","full")) {
+            Machine collector=TestRules.machine("resource_collector",1,0);
+            if(scenario.equals("paused")) collector=collector.settings(1,true,false,false,null);
+            if(scenario.equals("full")) collector=collector.contents(0,0,0,Map.of("minecraft:cobblestone",27*64));
+            Machine original=TestRules.machine("cobblestone_generator",1,8).contents(8,0,7,Map.of())
+                    .settings(1,false,false,true,collector.id());
+            var draft=new WorldState(1,Map.of(original.id(),original,collector.id(),collector),Map.of()).draft();
+            Machine restored=restore(draft,original,TestRules.pos(1,64,0),original.home());
+            Production.transfer(draft,rules,scenario.equals("unloaded")?Set.of(restored.id()):Set.of(restored.id(),collector.id()));
+            assertEquals(restored,draft.machines.get(restored.id()));
+            assertEquals(OutputMode.COLLECTOR,restored.mode());assertEquals(collector.id(),restored.collector());
+            assertEquals(7,restored.buffer());
+        }
+    }
+    @Test void existingPausedEmptyGeneratorAlsoReconcilesWithoutChangingManualPause() {
+        Machine original=TestRules.machine("cobblestone_generator",1,8).settings(1,true,false,true,UUID.randomUUID());
+        var draft=new WorldState(1,Map.of(original.id(),original),Map.of()).draft();
+        Production.transfer(draft,rules,Set.of());
+        Machine current=draft.machines.get(original.id());
+        assertEquals(OutputMode.DROP,current.mode());assertNull(current.collector());
+        assertTrue(current.paused());assertEquals(8,current.fuel());assertTrue(draft.parcels.isEmpty());
     }
 }

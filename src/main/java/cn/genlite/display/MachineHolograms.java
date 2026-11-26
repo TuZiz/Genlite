@@ -23,7 +23,7 @@ public final class MachineHolograms implements Listener,AutoCloseable {
     }
     public void update(Machine m,Location block,boolean present) {
         var config=text.display(m.type()).hologram();
-        if(closed || m.removed() || !present || !config.enabled() || !engine.snapshot().hologramsEnabled(m.home()) || config.lines().isEmpty()) {remove(m.id());return;}
+        if(closed || m.removed() || m.hologramHidden() || !present || !config.enabled() || !engine.snapshot().hologramsEnabled(m.home()) || config.lines().isEmpty()) {remove(m.id());return;}
         TextDisplay display=displays.get(m.id());
         if(display==null || !display.isValid()) {
             Location position=block.clone().add(0.5,config.height(),0.5);
@@ -37,7 +37,7 @@ public final class MachineHolograms implements Listener,AutoCloseable {
             });
             displays.put(m.id(),display);
         }
-        var rendered=text.hologram(m,engine.snapshot(),engine.active());
+        var rendered=text.hologram(m,engine.snapshot(),engine.active(),FuelPress.is(m)?engine.progress(m.id()):0);
         if(!rendered.equals(display.text())) display.text(rendered);
     }
     public void remove(UUID machine) {

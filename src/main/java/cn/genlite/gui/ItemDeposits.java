@@ -26,7 +26,7 @@ final class ItemDeposits {
         deposit(p,source,requested,-1,allowed,refresh);
     }
     void fromSlot(Player p,ContainerStock.Source source,int requested,int slot,BooleanSupplier allowed,Runnable refresh) {
-        if(slot<0 || slot>=36 || source.kind()!=ContainerStock.Kind.FUEL) return;
+        if(slot<0 || slot>=36 || (source.kind()!=ContainerStock.Kind.FUEL && source.kind()!=ContainerStock.Kind.WAREHOUSE && source.kind()!=ContainerStock.Kind.INPUT)) return;
         deposit(p,source,requested,slot,allowed,refresh);
     }
     private void deposit(Player p,ContainerStock.Source source,int requested,int slot,BooleanSupplier allowed,Runnable refresh) {
@@ -37,9 +37,14 @@ final class ItemDeposits {
             try {unit=items.build(p,id,1,0);} catch(Exception error) {messages.send(p,"unsupported-item");return;}
             if(!busy.add(user)) {messages.send(p,"busy");return;}
             ItemStack cursor=slot<0?p.getItemOnCursor():p.getInventory().getItem(slot);
-            boolean matches=source.kind()==ContainerStock.Kind.FUEL?items.matchesFuel(p,id,cursor):cursor!=null && !cursor.isEmpty() && cursor.isSimilar(unit);
+            boolean matches=source.kind()==ContainerStock.Kind.FUEL?items.matchesFuel(p,id,cursor):source.kind()==ContainerStock.Kind.INPUT?items.id(cursor).equals(id):cursor!=null && !cursor.isEmpty() && cursor.isSimilar(unit);
             if(!matches) {busy.remove(user);messages.send(p,source.kind()==ContainerStock.Kind.FUEL?"fuel-invalid":"unsupported-item");return;}
-            int capacity=source.kind()==ContainerStock.Kind.FUEL?engine.rules().fuelSpace(engine.snapshot().machines().get(source.id())):Integer.MAX_VALUE;
+            var machine=engine.snapshot().machines().get(source.id());
+            int capacity=switch(source.kind()) {
+                case FUEL -> engine.rules().fuelSpace(machine);
+                case INPUT -> FuelPress.CAPACITY-machine.input();
+                default -> Integer.MAX_VALUE;
+            };
             int count=Math.min(capacity,Math.min(requested,cursor.getAmount()));if(count<=0) {busy.remove(user);messages.send(p,"full");return;}
             ItemStack held=cursor.clone();held.setAmount(count);cursor=cursor.clone();cursor.setAmount(cursor.getAmount()-count);
             if(slot<0) p.setItemOnCursor(cursor);else p.getInventory().setItem(slot,cursor.isEmpty()?null:cursor);

@@ -1,0 +1,46 @@
+schema-version: 2
+# 两个槽位与像素面板对齐。中间进度只展示，不接收物品。
+title: '<#DFB77D>燃料压制机'
+shape:
+  - '         '
+  - ' I  D  O '
+  - '         '
+  - 'LLLLCCCCH'
+elements:
+  I:
+    item: 'nextdoorfarm:golden_rice_harvest' # 稻草
+    name: '<#EAC884>稻草'
+    lore:
+      - '<#D6CABB>左键放入整组，右键放入 1 份'
+      - '<#AA9D8B>空手点击可取回稻草'
+  O:
+    item: 'genlite:fuel' # 普通燃料[煤炭级]
+    name: '<#EAC884>普通燃料[煤炭级]'
+    lore:
+      - '<#D6CABB>左键取出整组，右键取出 1 个'
+      - '<#AA9D8B>Shift 点击取入背包'
+  D:
+    name: '<#EAC884>压制详情'
+    lore:
+      - '<status>'
+      - ''
+      - '<#D6CABB>每批 <#EAC884><batch_input> 稻草 <#A69886>→ <#EAC884><batch_output> 普通燃料'
+      - '<#D6CABB>耗时 <#EAC884><batch_seconds> 秒'
+      - '<#D6CABB>待压稻草 <#EAC884><input>/<capacity>'
+      - '<#D6CABB>可取燃料 <#EAC884><buffer>/<capacity>'
+  H:
+    enabled-name: '<#BDD894>关闭全息字'
+    disabled-name: '<#EDCB93>开启全息字'
+    lore:
+      - '<#D6CABB>点击切换这台压制机的机顶文字'
+  L:
+    name: '<#EAC884>本机暂存'
+    lore:
+      - '<#D6CABB>压制完成后，从本机取出燃料。'
+  C:
+    name: '<#BDD894>核心燃料仓'
+    lore:
+      - '<#D6CABB>将新产燃料送入已绑定的物流核心。'
+      - '<#AA9D8B>核心满仓或暂不可用时，本批留在本机。'
+pixel:
+  base: 1073664

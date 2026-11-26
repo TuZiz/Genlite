@@ -5,7 +5,9 @@
   <properties><maven.compiler.release>25</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><plugins.dir>C:/Users/32633/Desktop/leaf/plugins</plugins.dir></properties>
   <repositories><repository><id>papermc</id><url>https://repo.papermc.io/repository/maven-public/</url></repository></repositories>
   <dependencies>
-    <dependency><groupId>io.papermc.paper</groupId><artifactId>paper-api</artifactId><version>26.3.build.28-alpha</version><scope>provided</scope></dependency>
+    <dependency><groupId>net.milkbowl</groupId><artifactId>vault-local</artifactId><version>1.7</version><scope>system</scope><systemPath>${plugins.dir}/Vault.jar</systemPath></dependency>
+    <dependency><groupId>com.hiusers</groupId><artifactId>xerr-local</artifactId><version>2.3.0</version><scope>system</scope><systemPath>${plugins.dir}/Xerr-2.3.0.jar</systemPath></dependency>
+    <dependency><groupId>io.papermc.paper</groupId><artifactId>paper-api</artifactId><version>26.2.build.126-stable</version><scope>provided</scope></dependency>
     <dependency><groupId>net.momirealms</groupId><artifactId>craftengine-local</artifactId><version>26.9.2</version><scope>system</scope><systemPath>${plugins.dir}/craft-engine-paper-plugin-26.9.2.jar</systemPath></dependency>
     <dependency><groupId>ym</groupId><artifactId>dreamskyblock-local</artifactId><version>1.0-SNAPSHOT</version><scope>system</scope><systemPath>${plugins.dir}/DreamSkyblock-1.0-SNAPSHOT.jar</systemPath></dependency>
     <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.13.4</version><scope>test</scope></dependency>

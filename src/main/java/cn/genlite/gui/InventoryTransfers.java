@@ -6,6 +6,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.java.JavaPlugin;
 import java.util.*;
+import java.util.concurrent.CompletionException;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Function;
 import java.util.logging.Level;
@@ -28,11 +29,22 @@ public final class InventoryTransfers {
     public void take(Player p,ContainerStock.Source source,int limit,java.util.function.BooleanSupplier allowed,Runnable refresh) {direct.take(p,source,limit,allowed,refresh);}
     public void take(Player p,ContainerStock.Source source,int limit,java.util.function.BooleanSupplier allowed,Runnable refresh,boolean toCursor) {direct.take(p,source,limit,allowed,refresh,toCursor);}
     public void fromCursor(Player p,UUID machine,String item,int amount,java.util.function.BooleanSupplier allowed,Runnable refresh) {deposits.deposit(p,machine,item,amount,allowed,refresh);}
+    public void warehouseFromCursor(Player p,UUID home,String item,int amount,java.util.function.BooleanSupplier allowed,Runnable refresh) {
+        deposits.deposit(p,new ContainerStock.Source(ContainerStock.Kind.WAREHOUSE,home,item),amount,allowed,refresh);
+    }
+    public void warehouseFromSlot(Player p,UUID home,String item,int slot,java.util.function.BooleanSupplier allowed,Runnable refresh) {
+        deposits.fromSlot(p,new ContainerStock.Source(ContainerStock.Kind.WAREHOUSE,home,item),Integer.MAX_VALUE,slot,allowed,refresh);
+    }
     public void fuelFromCursor(Player p,UUID machine,String item,int amount,java.util.function.BooleanSupplier allowed,Runnable refresh) {
         deposits.deposit(p,new ContainerStock.Source(ContainerStock.Kind.FUEL,machine,item),amount,allowed,refresh);
     }
     public void fuelFromSlot(Player p,UUID machine,String item,int slot,java.util.function.BooleanSupplier allowed,Runnable refresh) {
         deposits.fromSlot(p,new ContainerStock.Source(ContainerStock.Kind.FUEL,machine,item),Integer.MAX_VALUE,slot,allowed,refresh);
+    }
+    void pressDeposit(Player p,UUID machine,int amount,int slot,java.util.function.BooleanSupplier allowed,Runnable refresh) {
+        var source=new ContainerStock.Source(ContainerStock.Kind.INPUT,machine,FuelPress.STRAW);
+        if(slot<0) deposits.deposit(p,source,amount,allowed,refresh);
+        else deposits.fromSlot(p,source,amount,slot,allowed,refresh);
     }
     public void recover(Player p) {direct.recover(p);}
 
@@ -60,7 +72,9 @@ public final class InventoryTransfers {
             pending.put(id,need-count);
         }
         engine.transact(action).whenComplete((value,error) -> {
-            if (error!=null) plugin.getLogger().log(Level.WARNING,"Player machine transaction rejected: player="+user+", refund="+costs,error);
+            if (error!=null && !isExpectedRejection(error)) {
+                plugin.getLogger().log(Level.WARNING,"Player machine transaction rejected: player="+user+", refund="+costs,error);
+            }
             tasks.player(player,() -> {
                 busy.remove(user);
                 if (error!=null) {
@@ -75,10 +89,16 @@ public final class InventoryTransfers {
         });
     }
     public void claim(Player player) {direct.recover(player);}
+    private static boolean isExpectedRejection(Throwable error) {
+        while (error instanceof CompletionException && error.getCause()!=null) {
+            error=error.getCause();
+        }
+        return error instanceof IllegalArgumentException && Set.of("collector-required","supply-locked","sale-unavailable","sale-buffer","fuel-press.bind-required").contains(error.getMessage()==null?"":error.getMessage());
+    }
     public static String errorKey(Throwable error) {
         while (error.getCause()!=null) error=error.getCause();
         String key=error.getMessage();
-        return Set.of("permission","locked","missing","busy","full","empty","max-level","range","invalid-shell","inventory-full","unsupported-item","collector-required").contains(key==null?"":key)?key:"unavailable";
+        return Set.of("permission","locked","missing","busy","full","empty","max-level","range","invalid-shell","inventory-full","unsupported-item","collector-required","supply-locked","sale-unavailable","sale-buffer","sale-recovery-invalid","fuel-press.bind-required").contains(key==null?"":key)?key:"unavailable";
     }
     public void clear() { busy.clear(); }
 }

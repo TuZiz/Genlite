@@ -43,12 +43,14 @@ public final class CollectorParticles implements Listener,AutoCloseable {
     private synchronized void start(Player viewer,CollectorTransfer receipt,long epoch) {
         if(closed || epoch!=generation || !tasks.alive() || !valid(viewer,receipt)) return;
         Machine source=engine.snapshot().machines().get(receipt.generator());
-        if(source==null || !dust.containsKey(source.type())) return;
+        if(source==null) return;
+        Particle.DustOptions color=dust.get(FuelPress.is(source)?"iron_generator":source.type());
+        if(color==null) return;
         Key key=new Key(viewer.getUniqueId(),receipt.generator());
         Flight previous=flights.get(key);
         if(previous!=null) previous.stop();
         if(flights.size()>=512 || flights.keySet().stream().filter(k -> k.viewer().equals(key.viewer())).count()>=32) return;
-        Flight flight=new Flight(key,viewer,receipt,dust.get(source.type()));flights.put(key,flight);
+        Flight flight=new Flight(key,viewer,receipt,color);flights.put(key,flight);
         ScheduledTask task=viewer.getScheduler().runAtFixedRate(plugin,t -> flight.frame(),flight::stop,1,1);
         flight.task=task;
         if(task==null || flight.cancelled || closed) flight.stop();

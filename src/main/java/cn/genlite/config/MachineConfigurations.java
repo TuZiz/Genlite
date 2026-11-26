@@ -66,6 +66,13 @@ public record MachineConfigurations(Rules rules, Map<String,MachineDisplay> disp
             CeItemOwnershipMigration.apply(directory.resolve(e.getValue()),doc);
             PresentationMigration.machine(directory.resolve(e.getValue()),doc,e.getKey());
             ChineseItemMigration.machine(directory.resolve(e.getValue()),doc,e.getKey(),names);
+            if(e.getKey().equals("resource_collector")) LogisticsPresentationMigration.apply(directory.resolve(e.getValue()),
+                    "genlite/"+e.getValue(),doc.yaml(),MachineConfigurations.class.getResourceAsStream("/genlite/"+e.getValue()));
+            if(e.getKey().equals("resource_collector")) ManualBindingMigration.apply(directory.resolve(e.getValue()),
+                    "genlite/"+e.getValue(),doc.yaml(),MachineConfigurations.class.getResourceAsStream("/genlite/"+e.getValue()));
+            SharedEnergyMigration.apply(directory.resolve(e.getValue()),"genlite/"+e.getValue(),doc.yaml(),
+                    MachineConfigurations.class.getResourceAsStream("/genlite/"+e.getValue()));
+            MachineLevelWording.apply(directory.resolve(e.getValue()),"genlite/"+e.getValue(),doc.yaml());
             types.put(e.getKey(),MachineDefinition.rules(doc,e.getKey(),names));displays.put(e.getKey(),MachineDefinition.display(doc));
         }
         return new MachineConfigurations(new Rules(types),displays);

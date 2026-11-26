@@ -1,32 +1,47 @@
+level-wording-version: 1
 # ==========================================
 #       生成器控制面板 (对称布局)
 #   顶部状态、两侧功能，底行中心关闭
 # ==========================================
 schema-version: 4
+shared-energy-version: 1
 item-names-version: 1
 presentation-version: 1
 upgrade-item-version: 1
 fuel-menu-version: 1
 fuel-chest-version: 1
 status-fuel-version: 1
+hologram-button-version: 1
+logistics-version: 1
 
 # 菜单标题：使用柔和金黄搭配青蓝等级标识
 title: '<machine>'
 
 shape:
-  - '####S####'
-  - '##F###O##'
-  - '###U#P###'
-  - '####X####'
+  - 'FFFF OOOO'
+  - 'FFFF OOOO'
+  - 'SSSSSSSSS'
+  - 'UUUPPP  H'
 
 elements:
+  H:
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
+    name: '<#89F7FE>全息字开关'
+    lore:
+      - '<#C2E9FB>本机显示：<#FFFFFF><hologram_visible>'
+      - '<#FFF9C4>点击开启 / 关闭'
+      - '<#90A4AE>仍受家园全息字总开关控制'
+    action: hologram
+
   '#':
     material: GRAY_STAINED_GLASS_PANE
     name: ''
     action: none
 
   S:
-    material: CLOCK
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
     name: '<#89F7FE>✦ <#E0F7FA><bold>机器状态</bold>'
     lore:
       - ''
@@ -35,15 +50,17 @@ elements:
       - ' <#89F7FE>▪ <#C2E9FB>单次产出：<#A8FF78><count>'
       - ' <#89F7FE>▪ <#C2E9FB>设施价值：<#FFD700><value>'
       - ''
-      - ' <#89F7FE>▪ <#C2E9FB>剩余燃料：<#FFF6B7><fuel> / <fuel_capacity> 能量'
+      - ' <#89F7FE>▪ <#C2E9FB>本机燃料：<#FFF6B7><fuel> / <fuel_capacity> 能量'
+      - ' <#89F7FE>▪ <#C2E9FB>能源来源：<fuel_source> <#94A3B8>· <available_energy> 能量'
       - ' <#89F7FE>▪ <#C2E9FB>预计还可生产：<#A8FF78><fuel_output> 个 <output_item>'
-      - ' <#90A4AE>仅按当前燃料估算，需满足原料与存储条件'
+      - ' <#90A4AE>按当前能源池估算，共用核心时会与其他机器共同消耗'
       - ''
       - ' <#FFDF00>▶ <#FFF9C4>[点击] 刷新面板数据'
     action: refresh
 
   F:
-    material: COAL
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
     name: '<#FFB75E>✦ <#FFD700><bold>燃料仓</bold>'
     lore:
       - '<#C2E9FB>打开燃料仓，放入或取回燃料'
@@ -51,30 +68,31 @@ elements:
     action: fuel
 
   O:
-    material: CHEST
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
     name: '<#A1C4FD>✦ <#C2E9FB><bold>输出模式</bold>'
     lore:
       - ''
       - ' <#A1C4FD>▪ <#E0F7FA>当前模式：<#FFFFFF><mode>'
-      - ' <#A1C4FD>▪ <#E0F7FA>绑定收集器：<#A8FF78><binding>'
+      - ' <#A1C4FD>▪ <#E0F7FA>接入核心：<#A8FF78><binding>'
       - ''
+      - '<sale_details>'
       - ' <#FFDF00>▶ <#FFF9C4>[左键] <#E0F7FA>切换输出模式'
       - ' <#FFDF00>▶ <#FFF9C4>[右键] <#E0F7FA>打开中央仓库'
     action: mode
 
-  U:
-    item: 初级升级单元
-    name: '<#A8FF78>✦ <#78FFD6><bold>升级生成器</bold>'
-    lore:
-      - ''
-      - ' <#A8FF78>▪ <#E0F7FA>当前等级：<#FFD700>Lv.<level> <#7F8C8D>(最高 Lv.5)'
-      - ' <#A8FF78>▪ <#90A4AE>满级后将无法继续升级'
-      - ''
-      - ' <#FFDF00>▶ <#FFF9C4>升级所需材料请查看下方提示：'
-    action: upgrade
+  'U':
+    'material': 'PAPER'
+    'model': 'genlite:machine_panel_blank'
+    'name': '<#78D6BE>升级生成器'
+    'lore':
+    - '<#94A3B8>当前等级 <#E8C878><level>级 <#94A3B8>→ <#E8C878><next_level>级'
+    - ''
+    'action': 'upgrade'
 
   P:
-    material: LEVER
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
     name: '<#F2CC60>✦ <#FFE082><bold>运行控制</bold>'
     lore:
       - ''
@@ -84,9 +102,341 @@ elements:
     action: pause
 
   X:
-    material: BARRIER
+    material: 'PAPER'
+    model: 'genlite:machine_panel_blank'
     name: '<#FF6B6B>✖ <#FF8E8E><bold>关闭菜单</bold>'
     lore:
       - ''
       - ' <#FF6B6B>▶ <#FFD1D1>[点击] 关闭当前界面'
     action: close
+
+
+  'f':
+    'name': '<#FFB75E>✦ <#FFD700><bold>燃料仓</bold>'
+    'lore':
+    - '<#C2E9FB>打开燃料仓，放入或取回燃料'
+    - '<#90A4AE>燃料与产出信息可在仓内玻璃板查看'
+    'action': 'fuel'
+    'item': 'genlite:fuel'
+
+  'o':
+    'name': '<#A1C4FD>✦ <#C2E9FB><bold>输出模式</bold>'
+    'lore':
+    - ''
+    - ' <#A1C4FD>▪ <#E0F7FA>当前模式：<#FFFFFF><mode>'
+    - ' <#A1C4FD>▪ <#E0F7FA>接入核心：<#A8FF78><binding>'
+    - ''
+    - '<sale_details>'
+    - ' <#FFDF00>▶ <#FFF9C4>[左键] <#E0F7FA>切换输出模式'
+    - ' <#FFDF00>▶ <#FFF9C4>[右键] <#E0F7FA>打开中央仓库'
+    'action': 'mode'
+    'material': 'CHEST'
+
+auto-sell-version: 2
+sale:
+  unit-price: '<#E8C878><sale_price> <#94A3B8>金币 / 个'
+  disabled-lore:
+    - '<#94A3B8>自动出售未启用'
+    - ''
+  locked-lore:
+    - '<#E8C878><sale_unlock_level>级解锁自动出售 <#94A3B8>· 无需物流核心'
+    - ''
+  available-lore:
+    - '<#94A3B8>自动出售：<sale_state>'
+    - '<#94A3B8>回收单价：<sale_quote>'
+    - '<#94A3B8>收款玩家：<#CBD5E1><sale_payee>'
+    - '<#94A3B8>本机累计：<#E8C878><sale_income> <#94A3B8>金币'
+    - '<#94A3B8>待入账：<#E8C878><sale_pending> <#94A3B8>金币'
+    - '<#64748B>仅出售新产物，燃料消耗不变'
+    - ''
+machine-panel-version: 10
+
+'pixel':
+  'background': '􆌀'
+  'base': 1074176
+  'characters': '#''-./0123456789:?ABCEL[]_abcdefghiklmnoprstuvwxy一个中产享仓余供停入全共关出击初剩动升原可台右器地复央定少岛已库式心恢成掉收料方普暂木本机材查核流点燃物生看石秒级绑统继续缺能自落行解输运通量铁锁键闭集启开×储每计预DF售算结万亿千橡止锭'
+  'widths':
+  - 4
+  - 3
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 8
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 4
+  - 9
+  - 9
+  - 9
+  - 9
+  - 4
+  - 4
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  - 9
+  'labels':
+    'status':
+      'running': '运行中'
+      'paused': '已暂停'
+      'no_fuel': '缺少燃料'
+      'sale_pending': '结算中'
+      'sale_unavailable': '出售暂停'
+      'disabled': '供能已关'
+    'names':
+      'cobblestone_generator': '原石生成器'
+      'timber_generator': '木材生成器'
+      'iron_generator': '铁生成器'
+      'resource_collector': '物流核心'
+    'source':
+      'core': '核心供能'
+      'local': '本机供能'
+    'mode':
+      'drop': '原地掉落'
+      'collector': '自动入库'
+      'warehouse': '自动入库'
+      'auto_sell': '自动出售'
+    'control':
+      'paused': '继续'
+      'running': '暂停'
+  'lines':
+    'name':
+      'text': '<panel_name>'
+      'x': 13
+      'row': 0
+      'width': 59
+      'color': '#352C25'
+      'alert-color': '#352C25'
+    'level':
+      'text': '<level>级'
+      'x': 75
+      'row': 0
+      'width': 25
+      'color': '#352C25'
+      'alert-color': '#352C25'
+      'align': 'center'
+    'state':
+      'text': '<panel_status>'
+      'x': 124
+      'row': 0
+      'width': 44
+      'color': '#FAEED7'
+      'alert-color': '#FAEED7'
+      'align': 'center'
+    'fuel-count':
+      'text': '<panel_fuel>'
+      'x': 31
+      'row': 1
+      'width': 45
+      'color': '#615449'
+      'alert-color': '#615449'
+    'output-mode':
+      'text': '<panel_mode>'
+      'x': 105
+      'row': 1
+      'width': 44
+      'color': '#84532E'
+      'alert-color': '#84532E'
+    'batch':
+      'text': '<output_item>×<count> / <seconds>秒'
+      'x': 13
+      'row': 2
+      'width': 90
+      'color': '#352C25'
+      'alert-color': '#352C25'
+    'upgrade':
+      'text': '升级'
+      'x': 8
+      'row': 3
+      'width': 50
+      'color': '#352C25'
+      'alert-color': '#352C25'
+      'align': 'center'
+    'control':
+      'text': '<panel_control>'
+      'x': 63
+      'row': 3
+      'width': 50
+      'color': '#FFF0D7'
+      'alert-color': '#FFF0D7'
+      'align': 'center'
+  'alert-background': '􆌂'
+  'material-icons':
+    'genlite:basic_upgrade_unit': '􆄀'
+    'genlite:mechanical_parts': '􆄁'
+    'genlite:gear': '􆄂'
+    'genlite:copper_coil': '􆄃'
+    'genlite:storage_module': '􆄄'
+  'upgrade-cost-line': '<#FFFFFF><icon> <item> <#94A3B8>×<#E8C878><amount> <#64748B>（已有 <owned><#64748B>）'
+  'upgrade':
+    'effects-title': '<#CBD5E1>升级效果'
+    'effects':
+      'interval': '<#94A3B8>生产间隔 <#E8C878><before_seconds>秒 <#94A3B8>→ <#E8C878><after_seconds>秒'
+      'output': '<#94A3B8>单次产出 <#E8C878><before_count>个 <#94A3B8>→ <#E8C878><after_count>个'
+      'fuel': '<#94A3B8>燃料容量 <#E8C878><before_capacity>个 <#94A3B8>→ <#E8C878><after_capacity>个'
+      'value': '<#94A3B8>设施价值 <#E8C878><before_value> <#94A3B8>→ <#E8C878><after_value>'
+      'auto-sell': '<#78D6BE>解锁自动出售，产出按系统回收价换金币'
+      'unlock': '<#78D6BE>解锁共享燃料与统一供能'
+    'materials-title': '<#CBD5E1>所需材料'
+    'owned-enough': '<#8BCB88><owned>'
+    'owned-missing': '<#E58A82><owned>'
+    'ready': '<#8BCB88>点击升级'
+    'insufficient': '<#E58A82>材料不足'
+    'max-lore':
+    - '<#E8C878>当前等级 <level>级'
+    - ''
+    - '<#94A3B8>已达最高等级'
+    'material-order':
+    - 'genlite:basic_upgrade_unit'
+    - 'genlite:mechanical_parts'
+    - 'genlite:gear'
+    - 'genlite:copper_coil'
+    - 'genlite:storage_module'
+  'eye':
+    'x': 152
+    'advance': 18
+    'shown': '􆌄'
+    'hidden': '􆌅'
+  'progress':
+    'x': 105
+    'advance': 59
+    'frames':
+    - '􆌆'
+    - '􆌇'
+    - '􆌈'
+    - '􆌉'
+    - '􆌊'
+    - '􆌋'
+    - '􆌌'
+    - '􆌍'
+    - '􆌎'
+    - '􆌏'
+    - '􆌐'
+  'fuel-summary':
+    'core': '<amount>能量'
+    'exact': '可产<amount>个'
+    'compact': '可产<amount>'
+  'stride': 256

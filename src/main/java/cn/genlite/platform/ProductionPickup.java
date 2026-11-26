@@ -29,7 +29,16 @@ public final class ProductionPickup implements Listener {
     @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true)
     public void merge(ItemMergeEvent e) {
         var key=new NamespacedKey(plugin,"quest-output");
-        if(e.getEntity().getPersistentDataContainer().has(key) || e.getTarget().getPersistentDataContainer().has(key)) e.setCancelled(true);
+        var homeKey=new NamespacedKey(plugin,"quest-home");
+        var source=e.getEntity().getPersistentDataContainer();
+        var target=e.getTarget().getPersistentDataContainer();
+        if(!mergeAllowed(source.has(key),source.get(homeKey,PersistentDataType.STRING),
+                target.has(key),target.get(homeKey,PersistentDataType.STRING))) e.setCancelled(true);
+    }
+    /** Vanilla handles stack compatibility/capacity; provenance must remain valid on either surviving entity. */
+    static boolean mergeAllowed(boolean sourceOutput,String sourceHome,boolean targetOutput,String targetHome) {
+        if(!sourceOutput && !targetOutput) return true;
+        return sourceOutput && targetOutput && sourceHome!=null && sourceHome.equals(targetHome);
     }
     @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true)
     public void pickup(EntityPickupItemEvent e) {

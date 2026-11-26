@@ -19,6 +19,7 @@ public final class GenlitePlugin extends JavaPlugin {
     private IslandAccess dream;
     private MachineMenus menus;
     private MachineListener listener;
+    private OrphanMachines orphans;
     private MachineInteractions interactions;
     private InventoryTransfers transfers;
     private MachinePresence presence;
@@ -26,12 +27,17 @@ public final class GenlitePlugin extends JavaPlugin {
     private ShellDrops drops;
     private CraftItems items;
     private MachineHolograms holograms;
+    private MachineHud machineHud;
     private CollectorParticles collectorParticles;
     private ContainerMenus warehouse;
     private HomeHologramControl homeHolograms;
+    private cn.genlite.integration.WarehouseDeliveryPump warehouseDelivery;
+    private cn.genlite.integration.AutoSalePump autoSales;
     /** Invero node reads only immutable cached state; no world or file access. */
     public boolean hologramsEnabled(java.util.UUID player) {return homeHolograms!=null && homeHolograms.enabled(player);}
     public boolean hologramsReady() {return engine!=null && engine.ready() && homeHolograms!=null;}
+    public boolean saleNoticesReady(java.util.UUID player) {return autoSales!=null && autoSales.notices().ready(player);}
+    public boolean saleNoticesEnabled(java.util.UUID player) {return autoSales!=null && autoSales.notices().enabled(player);}
     private final ExecutorService startup=Executors.newSingleThreadExecutor(r -> new Thread(r,"Genlite-config-io"));
     @Override public void onEnable() {
         tasks=new GameTasks(this);
@@ -46,24 +52,31 @@ public final class GenlitePlugin extends JavaPlugin {
     private void assemble(PluginFiles files) {
         dream=getServer().getPluginManager().isPluginEnabled("DreamSkyblock")?new DreamBridge(this):IslandAccess.unavailable();
         engine=new MachineEngine(new AtomicStateFile(files.storage()),files.rules(),getLogger());
-        var actions=new MachineActions(files.rules(),dream::member);
+        var actions=new MachineActions(files.rules(),dream::member,engine::salePrices);
         var messages=new Messages(files.language());
         var text=new MachineText(files.rules(),files.displays(),messages, id -> {
             var definition=net.momirealms.craftengine.bukkit.api.CraftEngineItems.byId(id);
             if(definition==null) throw new IllegalStateException("CraftEngine missing item "+id);
             return definition.buildBukkitItem().effectiveName();
         });
+        text.salePrices(engine::salePrices);
         items=new CraftItems(this,files.itemNames());
+        autoSales=new cn.genlite.integration.AutoSalePump(this,engine,tasks,messages);
+        text.saleSettling(autoSales.settlement()::routine);
+        warehouseDelivery=new cn.genlite.integration.WarehouseDeliveryPump(this,engine,items,tasks);
         transfers=new InventoryTransfers(this,tasks,engine,items,messages,dream::member);
         warehouse=new ContainerMenus(files.menus(),engine,dream,items,messages,transfers,tasks,text);
-        menus=new MachineMenus(files.menus(),engine,actions,dream,items,messages,transfers,text,warehouse,tasks);
         holograms=new MachineHolograms(this,engine,text);
+        machineHud=new MachineHud(this,engine,files.machineHud(),new MachineHudText(files.machineHud(),text,messages));
+        machineHud.start();
         collectorParticles=new CollectorParticles(this,tasks,engine,files.collectorParticles());
         drops=new ShellDrops(this,tasks,engine,items);
         presence=new MachinePresence(this,tasks,engine,actions,dream,holograms,drops);
+        menus=new MachineMenus(files.menus(),engine,actions,dream,items,messages,transfers,text,warehouse,tasks,presence);
         dismantling=new MachineDismantling(this,tasks,engine,actions,presence,messages);
-        listener=new MachineListener(this,tasks,engine,actions,dream,items,messages,menus,dismantling);
-        interactions=new MachineInteractions(engine,actions,dream,items,messages,menus,transfers,dismantling);
+        orphans=new OrphanMachines(this,engine,dream,messages);
+        listener=new MachineListener(this,tasks,engine,actions,dream,items,messages,menus,dismantling,orphans,presence);
+        interactions=new MachineInteractions(engine,actions,dream,items,messages,menus,transfers,dismantling,orphans);
         getServer().getPluginManager().registerEvents(listener,this);
         getServer().getPluginManager().registerEvents(interactions,this);
         getServer().getPluginManager().registerEvents(menus,this);
@@ -71,9 +84,12 @@ public final class GenlitePlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(holograms,this);
         getServer().getPluginManager().registerEvents(collectorParticles,this);
         getServer().getPluginManager().registerEvents(warehouse,this);
+        getServer().getPluginManager().registerEvents(warehouse.overview(),this);
         getServer().getPluginManager().registerEvents(new AutomaticDeliveryListener(tasks,transfers),this);
         homeHolograms=new HomeHologramControl(this,tasks,engine,dream,presence,messages);
         var command=new GenliteCommand(items,messages,transfers,engine,warehouse,homeHolograms);
+        command.sales(new AutoSaleCommands(engine,autoSales.settlement(),messages,tasks));
+        command.noticeToggle(autoSales.notices()::toggle);
         getCommand("genlite").setExecutor(command);getCommand("genlite").setTabCompleter(command);
         getServer().getServicesManager().register(cn.genlite.api.GenliteQuestApi.class,new cn.genlite.api.GenliteQuestApi() {
             public boolean ready() {return engine.ready();}
@@ -83,13 +99,16 @@ public final class GenlitePlugin extends JavaPlugin {
                 return m==null || m.removed()?null:new cn.genlite.api.GenliteQuestApi.TeachingMachine(m.home(),m.type(),m.level());
             }
             public java.util.Map<String,Long> teachingSnapshot() {
-                var result=new java.util.HashMap<String,Long>(engine.snapshot().questCounters());
-                for(var machine:engine.snapshot().machines().values()) {
+                var snapshot=engine.snapshot();
+                var result=new java.util.HashMap<String,Long>(snapshot.questCounters());
+                snapshot.machines().values().forEach(machine -> result.put(machine.home()+"|genlite.connected",0L));
+                for(var machine:snapshot.machines().values()) {
                     if(machine.removed()) continue;
                     String prefix=machine.home()+"|";
                     result.merge(prefix+"genlite.level:"+machine.type(),(long)machine.level(),Math::max);
                     result.put(prefix+"genlite.placed:"+machine.type(),1L);
                     if(machine.collectorType()) result.put(prefix+"genlite.collector",1L);
+                    else if(machine.collector()!=null && LogisticsNetwork.valid(machine,snapshot.machines().get(machine.collector()),engine.rules())) result.merge(prefix+"genlite.connected",1L,Long::sum);
                 }
                 return java.util.Map.copyOf(result);
             }
@@ -103,20 +122,25 @@ public final class GenlitePlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new cn.genlite.platform.ProductionPickup(this,engine,dream::member),this);
         engine.start().whenComplete((v,error) -> {
             if(error!=null) {getLogger().log(Level.SEVERE,"Genlite state load failed; refusing to overwrite saved data",error);tasks.global(() -> getServer().getPluginManager().disablePlugin(this));return;}
-            tasks.global(() -> tasks.repeat(() -> {dream.refresh(engine);presence.refresh();drops.refresh();warehouse.refresh();menus.fuel().refresh();collectorParticles.refresh();}));
+            tasks.global(() -> {autoSales.refresh();warehouseDelivery.refresh();tasks.repeat(() -> {autoSales.refresh();warehouseDelivery.refresh();dream.refresh(engine);presence.refresh();drops.refresh();warehouse.refresh();menus.refresh();menus.fuel().refresh();collectorParticles.refresh();});});
         });
         getLogger().info("Genlite 1.0.0; Minecraft="+getServer().getMinecraftVersion()+"; Java="+System.getProperty("java.version")+
-                "; CraftEngine="+getServer().getPluginManager().getPlugin("CraftEngine").getPluginMeta().getVersion()+"; config schema=1; output text/menu schema=3; genlite/ files=4; warehouseSlots="+files.rules().warehouseSlots()+"; modes=DROP/COLLECTOR/WAREHOUSE; async durable storage");
+                "; CraftEngine="+getServer().getPluginManager().getPlugin("CraftEngine").getPluginMeta().getVersion()+"; config schema=1; output text/menu schema=3; genlite/ files=4; warehouseSlots="+files.rules().warehouseSlots()+"; modes=DROP/COLLECTOR/WAREHOUSE/AUTO_SELL; async durable storage");
         getLogger().info("DreamSkyblock membership/value API required for island operation. This plugin uses region/entity schedulers; installed DreamSkyblock currently declares Folia unsupported.");
         getLogger().info("Collector particles: enabled="+files.collectorParticles().enabled()+"; collector-particles.yml schema=1");
     }
     @Override public void onDisable() {
+        if(autoSales!=null) autoSales.close();
+        if(warehouseDelivery!=null) warehouseDelivery.close();
+        if(interactions!=null) interactions.clear();
+        if(machineHud!=null) machineHud.close();
         if(collectorParticles!=null) collectorParticles.close();
         if(holograms!=null) holograms.close();
         if(warehouse!=null) warehouse.clear();
         if(menus!=null) menus.fuel().clear();
         if(tasks!=null) tasks.close();
-        if(interactions!=null) interactions.clear();if(menus!=null) menus.clear();if(transfers!=null) transfers.clear();
+        if(orphans!=null) orphans.clear();
+        if(menus!=null) menus.clear();if(transfers!=null) transfers.clear();
         if(presence!=null) presence.clear();if(dismantling!=null) dismantling.clear();if(drops!=null) drops.clear();if(dream!=null) dream.clear();
         getServer().getServicesManager().unregisterAll(this);
         if(engine!=null) engine.close();startup.shutdown();

@@ -1,0 +1,15 @@
+{
+  "contract-version": 18,
+  "menus": {
+    "genlite:warehouse-preview": {
+      "args": {},
+      "state": {
+        "selected": "机械零件",
+        "notice": ""
+      },
+      "data": {},
+      "sources": {},
+      "unresolved-bindings": "explicit-stubs-required"
+    }
+  }
+}

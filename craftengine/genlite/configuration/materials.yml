@@ -2,13 +2,12 @@ items:
   genlite:binding_tool:  # 绑定工具
     material: iron_pickaxe
     data:
-      item_name: '<bold><gradient:#48CAE4:#0096C7>绑定工具</gradient></bold>'
+      item_name: '<italic:false><#48CAE4>绑定工具'
       lore:
-        - '<dark_gray>▪ <gray>功能工具'
-        - ''
-        - '<#72EFDD>✦ <#94A3B8>功能: <white>将生成器与对应节点进行绑定'
-        - ''
-        - '<#64748B>※ 详细绑定操作请参阅生成器使用指引'
+        - '<italic:false><#94A3B8>手动连接生成器与物流核心'
+        - '<italic:false><#72EFDD>先右键生成器，再右键物流核心'
+        - '<italic:false><#94A3B8>也可先选择核心，再右键生成器'
+        - '<italic:false><#64748B>仅限同岛同世界，不限制距离与高度'
       hide_tooltip:
         - attribute_modifiers
     model: genlite:item/binding_tool

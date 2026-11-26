@@ -1,0 +1,225 @@
+# 三行燃料压制界面。独立眼睛字形位于零起算第 26 格。
+'schema-version': 1
+'images':
+  'genlite:fuel_press_frame_1':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_1.png'
+    'char': '􆈁'
+  'genlite:fuel_press_frame_2':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_2.png'
+    'char': '􆈂'
+  'genlite:fuel_press_frame_3':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_3.png'
+    'char': '􆈃'
+  'genlite:fuel_press_frame_4':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_4.png'
+    'char': '􆈄'
+  'genlite:fuel_press_frame_5':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_5.png'
+    'char': '􆈅'
+  'genlite:fuel_press_frame_6':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_6.png'
+    'char': '􆈆'
+  'genlite:fuel_press_frame_7':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_7.png'
+    'char': '􆈇'
+  'genlite:fuel_press_frame_8':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_8.png'
+    'char': '􆈈'
+  'genlite:fuel_press_frame_9':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_9.png'
+    'char': '􆈉'
+  'genlite:fuel_press_frame_10':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_10.png'
+    'char': '􆈊'
+  'genlite:fuel_press_frame_11':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_11.png'
+    'char': '􆈋'
+  'genlite:fuel_press_frame_12':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_12.png'
+    'char': '􆈌'
+  'genlite:fuel_press_frame_13':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_13.png'
+    'char': '􆈍'
+  'genlite:fuel_press_frame_14':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_14.png'
+    'char': '􆈎'
+  'genlite:fuel_press_frame_15':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_15.png'
+    'char': '􆈏'
+  'genlite:fuel_press_frame_16':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_16.png'
+    'char': '􆈐'
+  'genlite:fuel_press_frame_17':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_17.png'
+    'char': '􆈑'
+  'genlite:fuel_press_frame_18':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_18.png'
+    'char': '􆈒'
+  'genlite:fuel_press_frame_19':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_19.png'
+    'char': '􆈓'
+  'genlite:fuel_press_frame_20':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_20.png'
+    'char': '􆈔'
+  'genlite:fuel_press_frame_21':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_21.png'
+    'char': '􆈕'
+  'genlite:fuel_press_frame_22':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_22.png'
+    'char': '􆈖'
+  'genlite:fuel_press_frame_23':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_23.png'
+    'char': '􆈗'
+  'genlite:fuel_press_frame_24':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_24.png'
+    'char': '􆈘'
+  'genlite:fuel_press_frame_25':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_25.png'
+    'char': '􆈙'
+  'genlite:fuel_press_frame_26':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_26.png'
+    'char': '􆈚'
+  'genlite:fuel_press_frame_27':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_27.png'
+    'char': '􆈛'
+  'genlite:fuel_press_frame_28':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_28.png'
+    'char': '􆈜'
+  'genlite:fuel_press_frame_29':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_29.png'
+    'char': '􆈝'
+  'genlite:fuel_press_frame_30':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_30.png'
+    'char': '􆈞'
+  'genlite:fuel_press_frame_31':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_31.png'
+    'char': '􆈟'
+  'genlite:fuel_press_frame_32':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_32.png'
+    'char': '􆈠'
+  'genlite:fuel_press_frame_33':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_33.png'
+    'char': '􆈡'
+  'genlite:fuel_press_frame_34':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_34.png'
+    'char': '􆈢'
+  'genlite:fuel_press_frame_35':
+    'height': 72
+    'ascent': 13
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/frame_35.png'
+    'char': '􆈣'
+  'genlite:fuel_press_eye_on':
+    'height': 13
+    'ascent': -44
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/eye_on.png'
+    'char': '􆈤'
+  'genlite:fuel_press_eye_off':
+    'height': 13
+    'ascent': -44
+    'font': 'minecraft:default'
+    'file': 'genlite:font/fuel_press/eye_off.png'
+    'char': '􆈥'

@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [],
+  "properties": {
+    "args": {
+      "type": "object"
+    },
+    "state": {
+      "type": "object"
+    },
+    "form": {
+      "type": "object"
+    },
+    "stubs": {
+      "type": "object"
+    },
+    "errors": {
+      "type": "object"
+    },
+    "origin": {
+      "type": "string"
+    },
+    "origin-popup": {
+      "type": "string"
+    },
+    "popup": {
+      "type": "string"
+    }
+  }
+}
